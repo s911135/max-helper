@@ -1,121 +1,121 @@
 {
-  "updated_at": "2026-12-16 10:15:05",
+  "updated_at": "2026-12-16 10:30:05",
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 25.15,
-      "change_text": "▼ 1.8 (6.67%)",
+      "price": 24.75,
+      "change_text": "▼ 2.2 (8.16%)",
       "trend": "down",
-      "volume": 38574
+      "volume": 46259
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 83.45,
-      "change_text": "▼ 1.55 (1.82%)",
+      "price": 83.65,
+      "change_text": "▼ 1.35 (1.58%)",
       "trend": "down",
-      "volume": 136532
+      "volume": 151149
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 30.19,
-      "change_text": "▼ 0.61 (1.98%)",
+      "price": 30.29,
+      "change_text": "▼ 0.51 (1.65%)",
       "trend": "down",
-      "volume": 7650
+      "volume": 8131
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 12.29,
-      "change_text": "▼ 0.22 (1.75%)",
+      "price": 12.32,
+      "change_text": "▼ 0.19 (1.51%)",
       "trend": "down",
-      "volume": 116552
+      "volume": 124158
     },
     {
       "code": "1802",
       "name": "台玻",
-      "price": 50.1,
-      "change_text": "▼ 4.0 (7.39%)",
+      "price": 50.5,
+      "change_text": "▼ 3.6 (6.65%)",
       "trend": "down",
-      "volume": 91698
+      "volume": 98906
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 141.5,
-      "change_text": "▼ 6.5 (4.39%)",
+      "price": 144.0,
+      "change_text": "▼ 4.0 (2.7%)",
       "trend": "down",
-      "volume": 13811
+      "volume": 16345
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 435.5,
-      "change_text": "▼ 48.0 (9.92%)",
+      "price": 436.5,
+      "change_text": "▼ 47.0 (9.72%)",
       "trend": "down",
-      "volume": 3058
+      "volume": 3625
     }
   ],
   "news": [
     {
-      "id": "n_4811235094607803734",
+      "id": "n_6987613047688544687",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:15 更新",
-      "title": "台股跌逾1200點、3萬5大關沒了！ 市值蒸發4兆元 相當於一家鴻海 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNZHBfdWRHVGJZcUMydUJSazNHOGh1UEJ6cXVnd25hMW1fbVVvTklzNUtRNUlWUVhtMGZLbmFKTUVhODFUZ2Q4Mk41ODBCQTFLQmhlOFVLancxS2xNNi1kTzA0ZmxsSzRGaXNvM0hac2syRy1CTDdGdVF3THY0VXNJT0Q4dTlQMzVYQzAzdHlNYzdlMmJqc0lBMFduRnNlQlpxTFFvY19sei1lMlViZENDMkdjUExNU1ZHeUZKWGd3R0M1OGstWkhHeC01bjRNRjlWWTNzQ2ZtS3lfMkVUWnJKYUEzOXFXVnhDYzJRNFZhdWk1X1FCMkZKUmlGT1ZIWXFocC14eHFMNGxxYVFTVktVcldjYVNGNGdubUJFZ1oyRUlsR0UzS0QzTlptVmJIWGhCZEE5UVNyZmRoNFRiMU1ua0lzVzNkMFdXNkNpWVdHa3ZHcTZtS1dkMFZUMXRuckl1YnJVMURjOU4xczFESHc3UG5SRjlTc3lJMUk4NnAtNHlQRkNhS3Z6Tnlaekt4eGZxdnhn?oc=5",
-      "oneliner": "重點：台股跌逾1200點、3萬5大關沒了！ 市值蒸發4兆元 相當於一家鴻海 - Yahoo股市",
+      "time": "10:30 更新",
+      "title": "台股跌逾1200點！市值蒸發4兆元 相當於一家鴻海+中信金 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNX2hKdzN6YWVjdG83WVhPZkE3V0hYbU9TWFJ2MVhMTXFCbVZVS09kSmJQbW05UGRBR0xTSFZyd3RObEtHbVVnVEhKY0hTQlIzTGl1TVRQZlU4dFMycS1pS1VLemZMNVFtWlM2dGM5UDRPSUo1R3dJWnliUGZYUWdGQ0kxWVdYZXlKMVFza2thUHlqamZJS1RVbGRBWjY2MnJWUHZrZmw2Vzd3Z0hVaHRSNlZqWmNUVDJvbDl3cGpKU2Z3UWpZZ19QblFlRElwb2hmUEYyMF9vQkJRNWVpYS14RV9QTXNJT1VEWi1mYjlwaVlBVV9vcVB1eDBJX3gtbTRNWU05STVQS2tCM0ZpT1FsRVNVWXJLcVhsUTFjZUFGV2hoOXJNOUY4XzhZZkhPZ2RQa1JOTWUtU3J2MXFiVEtPVE44RUp5WU92Sk5zOGd6bUx2MGRJTkt0eGM0QzRsWUE1ajVqNHhLY1NvXzg?oc=5",
+      "oneliner": "重點：台股跌逾1200點！市值蒸發4兆元 相當於一家鴻海+中信金 - Yahoo股市",
       "bullets": [
-        "台股跌逾1200點、3萬5大關沒了！ 市值蒸發4兆元 相當於一家鴻海&nbsp;&nbsp;Yahoo股市【Yahoo早...",
+        "台股跌逾1200點！市值蒸發4兆元 相當於一家鴻海+中信金&nbsp;&nbsp;Yahoo股市【Yahoo早盤】破前低...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_1991031424716056102",
+      "id": "n_3499087717472473894",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:15 更新",
-      "title": "盧山讚小貓熊照顧好 蔣萬安笑回：上海到台北不會水土不服 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bd3JnZG9OaXZCYW9WSHFNQmxjOVVTaDFPWFdPb1FpQ1VLZklXRlhoUFdmX3BSUzJucVFDdjNGMWJ6MThTcHNXYm01RU16Ry1pTW1B0gFYQVVfeXFMT3l2QlVDQkV2ZzNNRXZJbGhGMVhSdlNtYjltT0VxMVd0bkd2ejdycVdHQzdHYmZuc3dManhMOEtZUGhray0yUTg4aHBlQ2RucWVNNnRrMXJobA?oc=5",
-      "oneliner": "重點：盧山讚小貓熊照顧好 蔣萬安笑回：上海到台北不會水土不服 - UDN",
+      "time": "10:30 更新",
+      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5TnY5VnZpdVFlVW5JUmwyVGFTd1Rqbm5JQlZDUmpDdjVRTVR2c1h6SHNiMFhtNFZEQWM4b1hjRTlvMWZBVjYyV9IBTEFVX3lxTFBsZmRxYmYtd09aZ3dfdmFlWnZxcXdNblR1alJtZFlvRkhQbV9xdzFtbDVIVlROZjllbDVDWTByRERqbVRCbEJCWFExTGQ?oc=5",
+      "oneliner": "重點：雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
       "bullets": [
-        "盧山讚小貓熊照顧好 蔣萬安笑回：上海到台北不會水土不服&nbsp;&nbsp;UDN快訊／16年首例！陶晶瑩現身雙城論壇...",
+        "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了&nbsp;&nbsp;三立新聞雙城論壇林奕華呼籲兩岸用對話代替放話 ...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_4448105727295307727",
+      "id": "n_6417211187919802170",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:15 更新",
-      "title": "涉詐助理費移送士檢！汪志冰被問不語原因 僅回「不能說話」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtTmUzMXVaeXpWTm5mR3RuOHpsMlkyZjRST0ZvLVV0REIyR1dpSlRNZTNmM2ZadHNUTUdfcmVaTWp5VzB6dGNxcNIBTEFVX3lxTFBuWnROd0RXNF9nOWwyNTZReUZ4bDJwOFFLRlJ0RGx4dW1Fa3YwQnA5dUVqR3lmYkhYOWdVb1pqWUtFRFVfQnVYeUJhVEs?oc=5",
-      "oneliner": "重點：涉詐助理費移送士檢！汪志冰被問不語原因 僅回「不能說話」 - 三立新聞",
+      "time": "10:30 更新",
+      "title": "就職恐生變！涉詐助理費2千萬 7連霸台北市議員汪志冰聲押禁見 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94dUROby1lV3NCSFVnQ1FVcVZmY2xWWlA1MncyRTlNUndtTG8yWXJNR0NoVDExSVpWWXZTYlVkYkd1ODcySXRDWlJQWlp3ek9z0gFWQVVfeXFMTklzcXR6MDhlZjhXR3EwTEYtRzN3NHBnRlo4MHk4OGZJVlVXaTV6NldWbS1HSGlfZXRXVTlLNUJMVTJjcnRLR0xOdjNIX21IWmxLMThPaEE?oc=5",
+      "oneliner": "重點：就職恐生變！涉詐助理費2千萬 7連霸台北市議員汪志冰聲押禁見 - UDN",
       "bullets": [
-        "涉詐助理費移送士檢！汪志冰被問不語原因 僅回「不能說話」&nbsp;&nbsp;三立新聞汪志冰遭聲押禁見！7連霸北市議員...",
+        "就職恐生變！涉詐助理費2千萬 7連霸台北市議員汪志冰聲押禁見&nbsp;&nbsp;UDN汪志冰遭聲押禁見！7連霸北市議...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_1004787407962730274",
+      "id": "n_4169151009292757134",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:15 更新",
+      "time": "10:30 更新",
       "title": "「川習四會」開始！新華社：習近平與川普會晤 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kOUVuZzd1MzNuZ3lIdDdjRVRRZ09ZMmt0dHVuQ3BZc3RwX1R0MGN0Y015SG9DQzdFWkZCTk1LX3h3Q0tvend3UnVJS2drQ21P0gFWQVVfeXFMUEhucnBLUENGeEpIbFhtR2tMQVZ2V2lBamFjRUIwMVVoSXg4bXl1TnJWQUJ6LVNLSDc3Y2Q0b1hmbTRDWmVOaHFoV1EwSjlRV00wcTlLN0E?oc=5",
       "oneliner": "重點：「川習四會」開始！新華社：習近平與川普會晤 - UDN",
       "bullets": [
-        "「川習四會」開始！新華社：習近平與川普會晤&nbsp;&nbsp;UDN內幕》川習四會如「四沖福建茶」只剩澀味 國安官員...",
+        "「川習四會」開始！新華社：習近平與川普會晤&nbsp;&nbsp;UDNG20峰會》習近平提三主張維護供應鏈- 日報&n...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_1708862622654078019",
+      "id": "n_6399741846134079192",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:15 更新",
+      "time": "10:30 更新",
       "title": "川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FZlZiRGZOZXJqdEplY25ocm42WkxDWGR5TXRQTWN5RWpmbVIya05rMTcteWZrV0tVcEVqWFRSbkhBU0tMMFd2ejZZRzdpaks1eHFwSDNRR1g4M3VLd19Z?oc=5",
       "oneliner": "重點：川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際 - 中央社 CNA",
@@ -125,15 +125,15 @@
       ]
     },
     {
-      "id": "n_3889761098921464255",
+      "id": "n_8263161095694803394",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:15 更新",
+      "time": "10:30 更新",
       "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
       "oneliner": "重點：首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
       "bullets": [
-        "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下&nbsp;&nbsp;UDN冷氣團報到倒數！專家示警這...",
+        "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下&nbsp;&nbsp;UDN強冷空氣本週「這天」報到！...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
