@@ -1,108 +1,95 @@
 {
-  "updated_at": "2026-12-16 12:15:05",
+  "updated_at": "2026-12-16 12:30:05",
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 26.2,
-      "change_text": "▼ 0.75 (2.78%)",
+      "price": 26.15,
+      "change_text": "▼ 0.8 (2.96%)",
       "trend": "down",
-      "volume": 73247
+      "volume": 75906
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 85.85,
-      "change_text": "▲ 0.85 (1.0%)",
+      "price": 86.1,
+      "change_text": "▲ 1.1 (1.29%)",
       "trend": "up",
-      "volume": 219736
+      "volume": 224852
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 31.3,
-      "change_text": "▲ 0.5 (1.62%)",
+      "price": 31.4,
+      "change_text": "▲ 0.6 (1.94%)",
       "trend": "up",
-      "volume": 10207
+      "volume": 10452
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 12.64,
-      "change_text": "▲ 0.13 (1.03%)",
+      "price": 12.69,
+      "change_text": "▲ 0.18 (1.43%)",
       "trend": "up",
-      "volume": 189052
+      "volume": 192810
     },
     {
       "code": "1802",
       "name": "台玻",
-      "price": 53.8,
-      "change_text": "▼ 0.3 (0.55%)",
-      "trend": "down",
-      "volume": 170243
+      "price": 54.2,
+      "change_text": "▲ 0.1 (0.18%)",
+      "trend": "up",
+      "volume": 174081
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 156.0,
-      "change_text": "▲ 8.0 (5.4%)",
+      "price": 157.5,
+      "change_text": "▲ 9.5 (6.41%)",
       "trend": "up",
-      "volume": 31161
+      "volume": 32332
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 484.0,
-      "change_text": "▲ 0.5 (0.1%)",
+      "price": 490.0,
+      "change_text": "▲ 6.5 (1.34%)",
       "trend": "up",
-      "volume": 5780
+      "volume": 6077
     }
   ],
   "news": [
     {
-      "id": "n_3392365186180412340",
+      "id": "n_5447416557897257572",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:15 更新",
-      "title": "影／破天荒接下雙城論壇主持棒…陶晶瑩曝原因：資深台北市民身分參與 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lWkFTREEzQ015NVM1UXRwczJEbUdVTEcySmVFN29ua0RwbGxJaG5KdG5QTnV2QjA3RVkxUU9xMkVvT2F6NzVQMUVuN0NvTUxTZmMw0gFYQVVfeXFMUDNFR0RHNkp0TlZWbFB0NGpDUkFQVk5yY2lTR3RjaC16VXlJN2lZWEpfbXFjVFdNQlYzYUFiZkNBNW9oWHRvYjN1OFN5Rm5CNTEzeFdzNU5pVQ?oc=5",
-      "oneliner": "重點：影／破天荒接下雙城論壇主持棒…陶晶瑩曝原因：資深台北市民身分參與 - UDN",
-      "bullets": [
-        "影／破天荒接下雙城論壇主持棒…陶晶瑩曝原因：資深台北市民身分參與&nbsp;&nbsp;UDN蔣萬安以「暗戀桃花源」喻雙...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_2197048916731280702",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "12:15 更新",
+      "time": "12:30 更新",
       "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
       "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "bullets": [
-        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA汪志冰犯罪手法出爐！ 找親友當...",
+        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA國民黨北市議員汪志冰慘了！涉詐...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_3128249687541296370",
+      "id": "n_6712017884893393618",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:15 更新",
-      "title": "週末挑戰首波冷氣團！跳水式降溫「30度→濕冷13度」 狂降破10度時間曝 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPZFFLTmNSaXV6VDJTcVdISHp3a1NRc0tBREdZSXFWdzJ1MVFlWm9TMWR1VmxBRTRaZ19MUVEzYWgtS0pmVE5zb0YzaFg3MVFiaEdRRkI1bElMdEltLW5XTlBCeTlkMGozZlBIRWNFMENTQTZSN2hTWUlSSEZHeXBnTWpwaUpfeUc3SHVQM1lJSDVNS0l5MEJmVm51aHMxbXBZNjB3ZHhOTVppRXptZGdJYnhMeDhXU2NYVGZKOVhPZkZ1SWh2QUNhUGF4UmxFY01mcUZJYjhGbndKVjZEN0NGQTJ1M2ZZVzRDRm5zTUZNcnhUdWxfWGNoTVpNRDQ4a3lVS09fdGhSNEdOeFFLMjRPVE5uSnZoX1N3elUxZUJuNnZkTWVCYlhVbl9BX29GQ1NzNWN6dDRpVTRneHhXX3ZoRE5LazV2WWhDbC0zWGNqVmZFYTZUSlhybmh1WVJEVjRMTDAxOF9td2trejQtekI3RTRrWDlpbnhGRXExcDlER19yNENhcVprUVYzR3M?oc=5",
-      "oneliner": "重點：週末挑戰首波冷氣團！跳水式降溫「30度→濕冷13度」 狂降破10度時間曝 - Yahoo新聞",
+      "time": "12:30 更新",
+      "title": "影／上海副市長盧山曝堅持雙城論壇17載原因 「事情辦得實實在在」 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95N1lOOTBXSktsZFZMTVZyTWdHRHlVYVVmOGphbHl5WlFLVEtxaU1EU2FXV2FvZ1N4UVl4R2lIdmUtaDM5VkJFQTBfWEdEZ05pMFpj0gFYQVVfeXFMTnIwYVlIZ3o2REdRRVVuUU0zbXVPZmM2LVZ4NDd4clpibGw3OE01dkREMEZKTTFYcGtLTmExcWV6Q2R3aF9fSDFaeEcyT2RJOTRjdlZ5Mk91eg?oc=5",
+      "oneliner": "重點：影／上海副市長盧山曝堅持雙城論壇17載原因 「事情辦得實實在在」 - udn",
       "bullets": [
-        "週末挑戰首波冷氣團！跳水式降溫「30度→濕冷13度」 狂降破10度時間曝&nbsp;&nbsp;Yahoo新聞今日短暫好...",
+        "影／上海副市長盧山曝堅持雙城論壇17載原因 「事情辦得實實在在」&nbsp;&nbsp;udn蔣萬安以「暗戀桃花源」喻雙...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_119225337627276475",
+      "id": "n_8839276072288570042",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:15 更新",
+      "time": "12:30 更新",
       "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
       "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
@@ -112,28 +99,41 @@
       ]
     },
     {
-      "id": "n_1542165596553736750",
+      "id": "n_6816199051545237354",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:15 更新",
-      "title": "小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wUVViZThicnhOZUYydUlNZEZubUliQjJ3d2NVRjZvYTAwZlZYSVVfa3VWRW9weWdWUzdSV2dzXzhSdlZ6VVJUONIBTEFVX3lxTE5Xald4M2ZycG01ZUVhRC1xSW5MVVZZaFFtdjlQcFFBOUFpOHBaN3hPU2Vxd3liZEFvaWJ5RldXS3lsY0ZhVzk5Q3VqZDc?oc=5",
-      "oneliner": "重點：小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」 - 三立新聞",
+      "time": "12:30 更新",
+      "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
+      "oneliner": "重點：首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
       "bullets": [
-        "小水滴狂刷留言！沈伯洋直播45分鐘 吸16.3萬人觀看「抖內破270萬」&nbsp;&nbsp;三立新聞沈伯洋直播突出事...",
+        "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下&nbsp;&nbsp;UDN今日短暫好天氣！全台明變天...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_836396727748079920",
+      "id": "n_4638091735779075976",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:15 更新",
-      "title": "神秘川習四會閉門2小時未結束！紐時翻出過往2次餐敘都出大事 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvX2pNMVR2MWFtUWVzaktnUi1RVjF3MjQxOTlaT0xReHdCMUE2ck1hWmQ0RUxTbjNJSWFzZEo3ZVBlODZoOTdNOFdYQmc1ckly0gFWQVVfeXFMUHh1MHNxa3VsUW16QTdLVzN1MTFDVEhEYmc5RGg1Z0ZWZGptMmhQTl9ZSUtQMWV0SjhQRW9ZSElzVkxXVEN5Vmt5bkJxRnFhMXlCSHhDMHc?oc=5",
-      "oneliner": "重點：神秘川習四會閉門2小時未結束！紐時翻出過往2次餐敘都出大事 - UDN",
+      "time": "12:30 更新",
+      "title": "川普習近平密談近3小時落幕！2026年相處時間創美中領袖歷史紀錄 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkaC0tclpISnlybUR1czdMb3BwYUp5UlB6dVh3U1FOTXlKeC0yM21mNDhsRC1QM25EUEtqbWV3SGxtdzROTHhTcGhTS0RmZzBq0gFWQVVfeXFMTUdOQkVaRlY0Vndfa2gzdDAwU2Z4SXFGb3BER2dSc3FiZ05BaVNCLW5MSXB2YjF0SXhkbnpremZTdHl5TkRna1JuTWZCRUZDMFB2dmpEcnc?oc=5",
+      "oneliner": "重點：川普習近平密談近3小時落幕！2026年相處時間創美中領袖歷史紀錄 - UDN",
       "bullets": [
-        "神秘川習四會閉門2小時未結束！紐時翻出過往2次餐敘都出大事&nbsp;&nbsp;UDN習近平發表G20峰會演說 稱AI...",
+        "川普習近平密談近3小時落幕！2026年相處時間創美中領袖歷史紀錄&nbsp;&nbsp;UDN川習G20場邊晚宴為時2個...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_9122453723069254955",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "12:30 更新",
+      "title": "小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wUVViZThicnhOZUYydUlNZEZubUliQjJ3d2NVRjZvYTAwZlZYSVVfa3VWRW9weWdWUzdSV2dzXzhSdlZ6VVJUONIBTEFVX3lxTE5Xald4M2ZycG01ZUVhRC1xSW5MVVZZaFFtdjlQcFFBOUFpOHBaN3hPU2Vxd3liZEFvaWJ5RldXS3lsY0ZhVzk5Q3VqZDc?oc=5",
+      "oneliner": "重點：小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」 - 三立新聞",
+      "bullets": [
+        "小水滴狂刷留言！沈伯洋直播45分鐘 吸16.3萬人觀看「抖內破270萬」&nbsp;&nbsp;三立新聞直播抖內又衝35...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
