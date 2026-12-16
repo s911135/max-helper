@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 01:00:08",
+  "updated_at": "2026-12-17 01:15:20",
   "deals": [
     {
       "store": "全聯",
@@ -200,17 +200,6 @@
       "price_text": "門市/活動半價起"
     },
     {
-      "store": "台中/苗栗",
-      "cat": "local",
-      "name": "星巴克咖啡買一送一！單杯不到70元，「1縣市」新門市贈品",
-      "unit_price": 35.0,
-      "pay_tag": "門市現折價",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hVW8yZW5ZSVBhbk5ZSkV1X2kta0dORWxVcUNXTlVVTTFZQ2FlRDlaWjZweXVTbk1zZXJEVEZyNFZaaFFxdHFELWp4a0tXQ2Qz?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $35.0 / 件"
-    },
-    {
       "store": "7-11",
       "cat": "cvs",
       "name": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2",
@@ -257,11 +246,22 @@
     {
       "store": "Uber Eats",
       "cat": "delivery",
+      "name": "10月外送優惠懶人包！foodpanda、Uber Ea",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "含運實算6折內",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JdU1aUUthdkhvakFTcUx4c3loUW4weDY5Mk5hcmMwYjRuN3c5cmU1dkFzbi12YnZlQmhsYWVORDdwc29LSGt4THo2bFFVRkZzVWxRdWF0SFAybGUt0gFiQVVfeXFMT0RuM2tvNXVLdzhsUG42UDhfNzM0RWgxOHB5dnhaQm9NQU1WZVFVZXZNampSVG5LdW5TZmJlN0E2YUpQWDBTX2thSGI5dERpYjdnM2d4YWRzMlRFbDVTbHMxTEE?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "Uber Eats",
+      "cat": "delivery",
       "name": "2026外送優惠碼》10月Foodpanda、Ubere",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmoyT2dOMENjN0N6MEp0UjFBVEs5d2hVWU4xS1EyU3dsRDNuZHl3QTNXa1hNOXRvSGdXU1h1WnVKdUJ2MEVCemlaMGxxd2dkYzV5VVNPeXk2U1BhWnVGcUMtdXJjdUI2OWJVVmk4bC1fUThSRWQ0dXRWMWJYUEZ4bE9HaFdnY1k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     }
@@ -338,87 +338,81 @@
   ],
   "news": [
     {
-      "id": "n_6075346704085067973",
+      "id": "n_3802256970506265311",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "01:00 更新",
-      "title": "川普真說「不支持賴清德」？矢板明夫拆解新華社話術：劍指2028大選",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675121",
-      "oneliner": "川普真的說不支持賴清德？專家揪出這是中共話術啦！",
+      "source": "Google焦點",
+      "time": "01:15 更新",
+      "title": "G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSmhraTRtbDV0aTFkdTI2M0dpYTVhQ0ZGNDlMWi1zaXZ1Y05OMGpYZXhnVmk2NGlZSTRHWnJXa3EtenFRTVowX2lYSms3aW9w?oc=5",
+      "oneliner": "重點：G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球 - UDN",
       "bullets": [
-        "川習會後新華社發文，宣稱川普不支持台灣獨立。",
-        "矢板明夫分析這根本是中共老招，目的是干擾2028大選。",
-        "大家看新聞真的要小心，不要被官媒帶風向騙了。"
+        "G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球&nbsp;&nbsp;U...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2233567981594258869",
+      "id": "n_6438835411321854334",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "01:00 更新",
-      "title": "2027投資必看！命理師揭「大老闆6面相」 跟對他們賺翻",
-      "url": "https://ent.ltn.com.tw/news/breakingnews/5675080",
-      "oneliner": "2027年想投資賺大錢？命理師教你看大老闆面相來跟單！",
+      "source": "Google焦點",
+      "time": "01:15 更新",
+      "title": "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDVFFNMklnMEdTV3NNYm1BRzE2d2gxMTFlT3VUbkJ0UF9WLTBqMzlmd282YW9wQ2F0UUNKOUtVaWJpWFFUaTlaM0szX2VlQ3VPbk0w0gFYQVVfeXFMT1BfdVpwTmNjS3BwcWhUX0lSVi1od2VWVWVhOFNLOHBBaERQWWlhRW1XWXhZZzBUQVktMzN5M3NqWGxKeUhQRU9BWFUxeFBCY1ctTUVVZXBVNQ?oc=5",
+      "oneliner": "重點：鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
       "bullets": [
-        "挺過2026市場震盪，2027投資選股話題超多。",
-        "命理師簡少年說，老闆的長相跟運勢會影響公司成敗。",
-        "買股票除了看財報，跟對領導人的風格也是一種指標。"
+        "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容&nbsp;&nbsp;UDN國民黨立院黨團決議推動明...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2120031664699801466",
+      "id": "n_6337565542439163144",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "01:00 更新",
-      "title": "「鄭盧會」未觸及2028敏感議題 為下次會面預留空間",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675130",
-      "oneliner": "藍營鄭麗文南下找盧秀燕聊天，避談2028保留合作空間。",
+      "source": "Google焦點",
+      "time": "01:15 更新",
+      "title": "全台暴跌探10℃　首波挑戰強烈大陸冷氣團！最冷時刻曝 - ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uMkk3NlR0aER2R1FuWlA2QUl2d1ZxUE1hNXR5ZXdpcWllUTVIMjFLZ2VsNkQzYTFvUzFzWGlacmtRMFF4SXo2Z0lYTDROU0dmZS1mWXJfMl92bVRCQ1HSAUtBVV95cUxQazFUSGU3c0RHOWFIUUpIUE9VWGhLZk1KZDZPUTZxcUVoQTE2RmR1RXZxWHZQTWFCTXRmT1JocXIyTHlBRGE1X1J4ZnM?oc=5",
+      "oneliner": "重點：全台暴跌探10℃　首波挑戰強烈大陸冷氣團！最冷時刻曝 - ETtoday新聞雲",
       "bullets": [
-        "國民黨主席鄭麗文敗選後積極下鄉，順便談立委補選。",
-        "她特地跑去台中找盧秀燕，兩個人相談甚歡氣氛很好。",
-        "這次會面刻意避開敏感話題，替下次碰面先留點空間。"
+        "全台暴跌探10℃ 首波挑戰強烈大陸冷氣團！最冷時刻曝&nbsp;&nbsp;ETtoday新聞雲明天天氣全台有雨 入冬首...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_1840559592799878359",
+      "id": "n_8209199578444291831",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "01:00 更新",
-      "title": "川普稱澤倫斯基不想終戰 馬克宏挺烏拒投降式和平",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675126",
-      "oneliner": "川普說烏克蘭不想停戰，馬克宏跳出來反嗆說這不對！",
+      "source": "Google焦點",
+      "time": "01:15 更新",
+      "title": "政治獻金案挨罰240萬！柯文哲律師聲請「停止訴訟」　監察院：不會和解 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WM1F4dkdRQjI4Si1UeWFBVXJhaDhYc0UwU3V6SlV0dFNLWjNkODVJWlVnc0hsUkI5TFNGOEdQcXIzX1JMTHZ1MtIBTEFVX3lxTE4zVVppTmRNbzFPSTVhOXd6LWZucWZOV3Jta1ZyNElEcGhrSkNjMHozVElGMWtGeGdGMzZoQmxPbEdvSGloejRPaGdabVE?oc=5",
+      "oneliner": "重點：政治獻金案挨罰240萬！柯文哲律師聲請「停止訴訟」　監察院：不會和解 - 三立新聞",
       "bullets": [
-        "川普公開說烏克蘭不想透過談判來結束戰爭。",
-        "法國總統馬克宏立刻反擊，說這種說法很不恰當。",
-        "馬克宏強調烏克蘭很想和平，但絕不是那種投降式的和平。"
+        "政治獻金案挨罰240萬！柯文哲律師聲請「停止訴訟」 監察院：不會和解&nbsp;&nbsp;三立新聞政治獻金案柯文哲抗罰...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_3251196263080692699",
+      "id": "n_1659882490356426272",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "01:00 更新",
-      "title": "誰規避監督？沈伯洋反擊：藍白都拒絕向公督盟交出兼職資料喔",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675089",
-      "oneliner": "藍白猛打沈伯洋兼職，沈反咬藍白自己也不肯交資料！",
+      "source": "Google焦點",
+      "time": "01:15 更新",
+      "title": "蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUkpIc2V0SEtzR1pweFR4NU9qQzlWTmRXSVBWcFpnNjVnSVRSbkt0ZGpzSnNoNkp3b2VqRUViakV2UkFWY3ZlTnl6R0s1S01KMXlFNXNvN2M5d1U?oc=5",
+      "oneliner": "重點：蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論 - 鏡週刊Mirror Media",
       "bullets": [
-        "大選剛結束，藍白陣營猛烈砲轟民進黨立委沈伯洋。",
-        "民眾黨發函查沈伯洋資料，反嗆清白就不用怕被查。",
-        "沈伯洋也反擊回去，說藍白自己也拒絕向公督盟交兼職資料。"
+        "蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論&nbsp;&nbsp;鏡週刊Mirror Medi...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_4719068140102724183",
+      "id": "n_7615083090124116355",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "01:00 更新",
-      "title": "陸軍參謀官冒名擅改5公文代價大！法院判罰20萬+記過調地",
-      "url": "https://news.ltn.com.tw/news/society/breakingnews/5675116",
-      "oneliner": "陸軍參謀官偷改5份公文被抓包，下場超慘被判罰20萬！",
+      "source": "Google焦點",
+      "time": "01:15 更新",
+      "title": "涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNElzVDlwT1N0bE1Ha29jVG9NVmJiNXc2dlpSalRXV3Atc3ExN01xR1p2dWxTRk5QZjR3eWpmTlNoRE5IUTViMTFxNUliZkduemVOOW5oRmZzRFJKSjdOYlBnbTk1cGRjbWfSAW9BVV95cUxQcnlzRXJJd3JqTzNsRTVBTG1SS2JXQllxdktfV001VUlwM1pxNk9FYUFsMWpCMlZvZWwwd0dMNktGZDBLOTd4RXV6Y1FvNGNZVzh4MEk0UndKV1FMbS00SnhNUFpGZEhVZ1FNUVB6YmM?oc=5",
+      "oneliner": "重點：涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押 - 自由時報",
       "bullets": [
-        "陸軍八軍團胡姓參謀官假冒長官帳號，偷改5份公文展期。",
-        "主管發現後立刻提告，法院審理後認定觸犯公務員罪行。",
-        "胡男最後不但被記過調職，還要繳交高達20萬元的罰金。"
+        "涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押&nbsp;&nbsp;自由時報汪志冰涉貪遭押 張育萌：好像知道為...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
   ]
