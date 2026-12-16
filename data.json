@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:15:08",
+  "updated_at": "2026-12-17 06:30:20",
   "deals": [
     {
       "store": "全聯",
@@ -99,6 +99,61 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1Y5bzh4dHV3akFWUlBYa0NrSXFFcUEtcnpzOUNWWW94eG1jM2pkdzhFNXVvRTRXZlBDZHFHcGZaZ1Y1aGw3WUZOaUtZM3d4V191cUFpcHhkNl9zbWlPNUxJM05hQzVfRUJrcURYZU9LdDFfSjBreER6ZXRUZmt2S0R1OC0tckFhYXhiZEcyeC1RbENJdFNBQ1BJeFcxUDVtMjBGbzVLWmtTYjBsUUNMU2hGVHR4VnEtZVBsejkwTDBVb3c?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1",
+      "unit_price": 23.3,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVBGTmhjLTc0ejhuQzVBUEdCdVh1UWhzZDdOek1HeWNzN0Z0dWJyRkJ4dUlEVlMwa3ZnS2YyZUpHRUludjdDeHc2ek00bkIycUNBcXVnV3pJeTlJdzltaThtSzkwNkszMElWTndweHNuOUtNSWlxSTRHbEdlTEdzR0ZURXR4SjhhLXZ5eEhkMA?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $23.3 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "超商雙12霜淇淋買一送一！7-11、全家口味優惠速看 最",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXSFkxUkpPMDZYcV82Tk1Mc1JhMUcyRy1KTUw3Z0VhQTh4dmw2RkQ4T0JHT0JxM1NyTmtPZm9aOGk3T3hoSjlPdHFaTVk?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "雙12超商優惠開搶！咖啡買12送12、冰品買一送一，全家",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWjRndFYxWWNrZ2FMNjVqck5hZXNZSUhQclBjSEloTnA1aE5rWEFkOTA0RlJaZjJHODFIX0tmdFZPNTE2ZnhIWTlTdjdBemxPR1VhQTJsRTFWVkE?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
     },
     {
       "store": "foodpanda",
@@ -209,61 +264,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54U1NmeDJoVlJXRHNOLUtTNmJVODRhdmhsSmdNLTEyS1VZYi1oVGlmaXFpNHpQZDQ1NF9NRzBoeGN3VG1LV1dRclFWTFQ1NFFleUE?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
-      "name": "2026年12月優惠懶人包｜外送平台、速食品牌、超商超市",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iM3VDY3h4eXBfU0xxSDIzdXJPeVRBekhHemNLaTd5am1ldmxmN2VLSDZ5QUpnVHpzY2dqMFgwZk56UWl2c253RjZpMC1VQQ?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "foodpanda",
-      "cat": "delivery",
-      "name": "UberEats12月優惠》2026最新隱藏優惠碼、外送",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kLTc3eUZHOVlPS1JDWTk3QjRWOEpNdFRnR3RLYThCQ2dzS1JnM01HaXNqemxkZHctSmxlOUtmUzY5MTdtbldUTnJ6Z0YxZw?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "foodpanda",
-      "cat": "delivery",
-      "name": "香港迪士尼樂園Black Friday限時優惠 酒店房價",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQczJCZVBNX0hIY2tieGcwZ2Y5ZkNMdTc2bE9id3RzNmJHeV92Q0hIUTRpQUJDaDZxTXR6VTA2SGtaZldRVG02M2JpMXA2OElZSFM0S21PRFNaODJmOHdSdVBmTHpodDR5OEdqaUIwQmZ2ODF2aG1R?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "foodpanda",
-      "cat": "delivery",
-      "name": "Klook 優惠碼》2026/12月最新折扣碼(卡優專屬",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MSVFYVFVpVURLTHZFdm42cWxTQktReVpfRWwtS1A2bXZCQUJJU21pc1l5WF9RbnVTUWJ0MGprTkpUNU1zYkFfa0x1YmdVTGIzdDRTM3huVF9wTFN2?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "台中/苗栗",
-      "cat": "local",
-      "name": "端午連假免費入園！６月全台樂園景點優惠懶人包：門票５元起",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oRl9rbEs5T2M0YXY3TndFdDJiYU9jZ0RrYzZ6WThxc2JqRU15bHNEdE5mblNKMFJtU1RHdWV0T09jWEtTdjFQX2hmQXYxelVRNi1V?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
     }
   ],
   "indices": {
@@ -338,87 +338,81 @@
   ],
   "news": [
     {
-      "id": "n_6310545433521588872",
+      "id": "n_8104827880166631419",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:15 更新",
-      "title": "鄭盧定調 立委補選後再談總統選舉 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MDJSNWE5OEhUVmtaQXdxSldKVlVwczEwN2RoRTF0eElVOERzYXBpU2VpSmNhY01UYTRGcUQ0MWJlajJwM0Y5dm52NmkwNXY5bzNv0gFYQVVfeXFMTWVOTUhoZWhTYndERk9zUzVTQTM0Q1pWMXBCR3I3TmhZNnJjNDk3OVR0MGpNM09mY3lyeGFqNmRlYmNWbmRDVjNtX3o3WGt2a2owUmFLTC1Oag?oc=5",
-      "oneliner": "國民黨內共識出爐，立委補選結束後再來談總統人選。",
+      "time": "06:30 更新",
+      "title": "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDVFFNMklnMEdTV3NNYm1BRzE2d2gxMTFlT3VUbkJ0UF9WLTBqMzlmd282YW9wQ2F0UUNKOUtVaWJpWFFUaTlaM0szX2VlQ3VPbk0w0gFYQVVfeXFMT1BfdVpwTmNjS3BwcWhUX0lSVi1od2VWVWVhOFNLOHBBaERQWWlhRW1XWXhZZzBUQVktMzN5M3NqWGxKeUhQRU9BWFUxeFBCY1ctTUVVZXBVNQ?oc=5",
+      "oneliner": "重點：鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
       "bullets": [
-        "藍營黨團敲定明年3月中旬前要生出總統參選人。",
-        "強調制度不能因人設事，要走完黨內程序。",
-        "目標還是要展現誠意，看看能不能推動藍白合。"
+        "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容&nbsp;&nbsp;UDN國民黨立院黨團決議推動明...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_1113011728608309022",
+      "id": "n_4069187368557348367",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:15 更新",
-      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "川習會談完氣氛融洽，北京說川普願意賣更多晶片給他們。",
-      "bullets": [
-        "川習晚宴達成合作共識，美中關係再度引起關注。",
-        "陸方放話說川普不支持賴清德，被陸委會打臉是假消息。",
-        "學者分析這又是對岸的政治話術，想影響台灣選情。"
-      ]
-    },
-    {
-      "id": "n_461233741903210481",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "06:15 更新",
+      "time": "06:30 更新",
       "title": "白營要台北大學「限期給沈伯洋研究資料」 本人反擊：藍白拒交「真雙標」 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQWHFZNHY4eVk4RHJOdlBiWjNKRDZ2YWpkNUMzdWFOMmNjVmRpM291WTk5eU9JaHpZb2g3bkx1OHpEdWp1RFE0b01pOWtEa2RYZkFkcnpxYy1Pa2laUDg0S2NSdmdSWDJBTnJJOW1GQm81QUJqNUxsbXEzMUlXcTVKZlVrWUJIaUU3V2VpUlE5cGlpNFZfTkRKUGl3Zk9ERlQ2OVdWNVhnQTAxdTJ4VUNqd2VObEozelh5RHV0TFl5SVEzUk9MZWlHa1A3YkRSSXc4VWsyZTJsZXVHV1h4M2VQRUZiSDluaWtmbGpRNUZMQTFGcEtBUEdZcER3S3NaNnViX3VEa2RRR2dZR04tSlVNdGV0VkNzRVNnV0NYRlR3cWR2OWdSbGdlQUdoWjYtUkduLWtHcy1scVF5MzFmTGQyYVpvelZtNGVPNzhER1NvbFh4RzBURmNHanJvZ0g4MExVcUtuVVF2RmVMMlVzZUlqUVR3R0VaYnBsaGN2aWNfQlFTTzVQTEV2cXBlWG1IbEFVd2lCdl9FX1BrTFV6Y3M1SXFUaUZzb2Fx?oc=5",
-      "oneliner": "民眾黨要求北大交出沈伯洋資料，反被酸雙標又法盲。",
+      "oneliner": "重點：白營要台北大學「限期給沈伯洋研究資料」 本人反擊：藍白拒交「真雙標」 - Yahoo新聞",
       "bullets": [
-        "民眾黨發函給台北大學，要他們限期交出沈伯洋的兼職資料。",
-        "沈伯洋高EQ反擊，指出藍白自己過去都不肯乖乖交資料。",
-        "大票網友跟律師都跳出來狂酸民眾黨根本不懂裝懂。"
+        "白營要台北大學「限期給沈伯洋研究資料」 本人反擊：藍白拒交「真雙標」&nbsp;&nbsp;Yahoo新聞民眾黨發函北大...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2707725186516330234",
+      "id": "n_4050651196165100326",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:15 更新",
+      "time": "06:30 更新",
       "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
-      "oneliner": "主持雙城論壇被網友罵翻，蔣萬安跳出來力挺陶晶瑩。",
+      "oneliner": "重點：主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
       "bullets": [
-        "陶晶瑩去主持雙城論壇遭大批網友出征，蔣萬安公開表示不認同。",
-        "蔣萬安在論壇上強調台北是移民大本營，希望兩岸和平對話。",
-        "市長認為只要軍機對峙少一點，對大家都是好事。"
+        "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征&nbsp;&nbsp;三立新聞唱和\"兩岸一家親\"? 蔣萬安...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2608795811250509151",
+      "id": "n_268213127332150937",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:15 更新",
+      "time": "06:30 更新",
+      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
+      "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "bullets": [
+        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網川普不支持賴清德想法？陸委會轟造假、...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_3621686278340717611",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "06:30 更新",
       "title": "入冬最強冷空氣來了？吳德榮：最低溫跌破8度 可能成首波冷氣團 | 天氣預報 | 生活 - NOWnews今日新聞",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlWmVSaXNBaks1dzBQajNPenlra3czYlBzdGx5c3JUS0ZCTlp5dzdPZktyX1g0QU9yODlPWGxCQmtEbzQwbDhZOUpOTE8?oc=5",
-      "oneliner": "入冬最強冷空氣這幾天殺到，低溫可能直接跌破8度！",
+      "oneliner": "重點：入冬最強冷空氣來了？吳德榮：最低溫跌破8度 可能成首波冷氣團 | 天氣預報 | 生活 - NOWnews今日新聞",
       "bullets": [
-        "專家提醒入冬首波大陸冷氣團即將報到，全台會明顯變天。",
-        "週末開始水氣變多又濕又冷，低溫一路下探。",
-        "這波寒流威力很強，高山地區甚至有機會看到下雪。"
+        "入冬最強冷空氣來了？吳德榮：最低溫跌破8度 可能成首波冷氣團 | 天氣預報 | 生活&nbsp;&nbsp;NOWnew...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2673625476220357129",
+      "id": "n_6732530856652808277",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:15 更新",
+      "time": "06:30 更新",
       "title": "涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNElzVDlwT1N0bE1Ha29jVG9NVmJiNXc2dlpSalRXV3Atc3ExN01xR1p2dWxTRk5QZjR3eWpmTlNoRE5IUTViMTFxNUliZkduemVOOW5oRmZzRFJKSjdOYlBnbTk1cGRjbWfSAW9BVV95cUxQcnlzRXJJd3JqTzNsRTVBTG1SS2JXQllxdktfV001VUlwM1pxNk9FYUFsMWpCMlZvZWwwd0dMNktGZDBLOTd4RXV6Y1FvNGNZVzh4MEk0UndKV1FMbS00SnhNUFpGZEhVZ1FNUVB6YmM?oc=5",
-      "oneliner": "國民黨北市議員汪志冰捲入詐領助理費案，遭法院裁定羈押。",
+      "oneliner": "重點：涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押 - 自由時報",
       "bullets": [
-        "資深議員汪志冰涉嫌詐領大筆助理費，深夜被移送複訊。",
-        "檢調深入追查後，法院最後裁定將她羈押禁見。",
-        "連請來的辯護律師大有來頭也擋不住，雙胞家人接應落空。"
+        "涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押&nbsp;&nbsp;自由時報汪志冰涉詐領助理費1100萬元 法...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
   ]
