@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-16 10:00:07",
+  "updated_at": "2026-12-16 10:01:38",
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 24.75,
-      "change_text": "▼ 2.2 (8.16%)",
+      "price": 24.8,
+      "change_text": "▼ 2.15 (7.97%)",
       "trend": "down",
-      "volume": 32662
+      "volume": 34050
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 82.7,
-      "change_text": "▼ 2.3 (2.7%)",
+      "price": 82.8,
+      "change_text": "▼ 2.2 (2.58%)",
       "trend": "down",
-      "volume": 118929
+      "volume": 121003
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 29.85,
-      "change_text": "▼ 0.95 (3.08%)",
+      "price": 29.93,
+      "change_text": "▼ 0.87 (2.82%)",
       "trend": "down",
-      "volume": 7070
+      "volume": 7118
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 12.18,
-      "change_text": "▼ 0.33 (2.63%)",
+      "price": 12.2,
+      "change_text": "▼ 0.31 (2.47%)",
       "trend": "down",
-      "volume": 106378
+      "volume": 107144
     },
     {
       "code": "1802",
       "name": "台玻",
-      "price": 49.25,
-      "change_text": "▼ 4.85 (8.96%)",
+      "price": 49.4,
+      "change_text": "▼ 4.7 (8.68%)",
       "trend": "down",
-      "volume": 84309
+      "volume": 85069
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 138.5,
-      "change_text": "▼ 9.5 (6.41%)",
+      "price": 139.0,
+      "change_text": "▼ 9.0 (6.08%)",
       "trend": "down",
-      "volume": 11536
+      "volume": 11661
     },
     {
       "code": "8046",
@@ -55,54 +55,54 @@
       "price": 435.5,
       "change_text": "▼ 48.0 (9.92%)",
       "trend": "down",
-      "volume": 2430
+      "volume": 2437
     }
   ],
   "news": [
     {
-      "id": "n_2546907822327628492",
+      "id": "n_3925289279932093468",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
-      "title": "台積電失守2000元！台股重挫820點 「2檔無人機」逆勢攻漲停 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNVEZGR0xmRl90bG5rcmVSeURRVlFqei1zT21TZ2tlbEdSd0RMMkZocldxRTBBb19lVW9WajNUU29VVjQtVFhrZmQ5VTlKSjlDQWFTNS1uNGtZYnJTU2ZWN000RjQ2TW1mZm5jZFhPNmItM01xWUFtSlNlYmtudkdNUmVoaFlyT2FKTmkzMHRWYnJXYlVGaFN3ajFCeWFXZHp0cHBickQ2RmExTE9nYVhKRS1WOVF5Wk9pR3RkNTkzQXhkMldlbG5GU29RZWdiQzNBRE14ZmR2eUlHdzNnVDhhUkF6S0kza2F4Z1JlX0t4bjRzMklSTjhhN2tOTXgyYUZJQU04OTE3WGUtLUFEVXlTd0FIZ3F3cS1SdFVaUmFlN0xMbmx3Z2hIT1JERXJUSWZ5ak1teUcyV1p2OXk1M3lsQWUtYmVHSWNDUGRLMXB5QlZOSW1BX0RrLUF3?oc=5",
-      "oneliner": "重點：台積電失守2000元！台股重挫820點 「2檔無人機」逆勢攻漲停 - Yahoo股市",
+      "time": "10:01 更新",
+      "title": "【Yahoo早盤】破前低！台股重挫逾1200點失守3萬5 分析師呂漢威：留意尾盤承接力道 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQeVBuTTg4TkdaX0xwRlp1bVkwdnNoamE4SVBaR1hLRFJ2WmRPWF9Fc0VhY0I0aWhPakNERDk0OHcwbGlzeTh1MGpmZmVoeGpBYU1wWEZmZkJUNFMycWthR0Fra3Ayek9PclUtenRQUk92akF2djRta1lacDRYaW9ONnhaQmxNX3VIUndlZldFUF9vV0ZGbjAydktjMXBwVGdWWTBORXhTdkRCUlNTVnpZVUh2enlvbUk4S2N3ODFjRHJTZnNZS3p5ZGltMElpQ2Q1MXpMYzJDanhwWFFFeER5N2dQRlFOcHBIT2VNY1pkZVRwb3Jjb0FkdXl1ejZGQ090V3d1WVRZMFh4MEFLc1NSU3hlNkw3WXV3RHI1Q3Nxa1p6dC16T1ByMlZ1MUdEM1kwVy10VF9KSzV4a1NSS1puSHRzN0o5aVViUGc0U3RUUzlMOU91X1diN2ZSeEphb2VhUnlEV0dzTmY1akoyWEpWVmxYSHBUVjJXSENOWENYSVgzYlJLdWp4djB5SWs3RXNZOG9pdnNIV2JscEJCUGppTG5tUlpFVV93STlKTXlGaENqYmotZ3lXOVg1ZU5YSjRvamdDLWR2WXJfY1lwSllxcTRnMXFTZ29fMlloRzhRaFBUXy11T2ZGRlFNTQ?oc=5",
+      "oneliner": "重點：【Yahoo早盤】破前低！台股重挫逾1200點失守3萬5 分析師呂漢威：留意尾盤承接力道 - Yahoo股市",
       "bullets": [
-        "台積電失守2000元！台股重挫820點 「2檔無人機」逆勢攻漲停&nbsp;&nbsp;Yahoo股市【Yahoo早盤】...",
+        "【Yahoo早盤】破前低！台股重挫逾1200點失守3萬5 分析師呂漢威：留意尾盤承接力道&nbsp;&nbsp;Yaho...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_7564644489025063855",
+      "id": "n_3952804618115757713",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
-      "title": "就職恐生變！涉詐助理費2千萬7連霸台北市議員汪志冰聲押禁見| 法律前線| 社會 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94dUROby1lV3NCSFVnQ1FVcVZmY2xWWlA1MncyRTlNUndtTG8yWXJNR0NoVDExSVpWWXZTYlVkYkd1ODcySXRDWlJQWlp3ek9z?oc=5",
-      "oneliner": "重點：就職恐生變！涉詐助理費2千萬7連霸台北市議員汪志冰聲押禁見| 法律前線| 社會 - UDN",
+      "time": "10:01 更新",
+      "title": "影／涉用胞兄當人頭詐2千萬助理費 7連霸台北市議員汪志冰送辦 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41UUJJNUplR3hXZVJIeUFwaE1oVUhaaHMzNmxtalhRTTVMX3FaTERwLXR2SUZPMlh2UTJNYUVHNDVuUG4yTGxvLWVmZkpvdmRL0gFWQVVfeXFMTWxtcjlYV0x4WmpGa0hJdF9uNWd2aHpVMWJIUW9DUE50dEJlSmZvVExGcU82RkM3U2ZVUXM1RFBXaVZWQVpSczBrSzAxSHlqeWFEWmhCenc?oc=5",
+      "oneliner": "重點：影／涉用胞兄當人頭詐2千萬助理費 7連霸台北市議員汪志冰送辦 - UDN",
       "bullets": [
-        "就職恐生變！涉詐助理費2千萬7連霸台北市議員汪志冰聲押禁見| 法律前線| 社會&nbsp;&nbsp;UDN國民黨台北市...",
+        "影／涉用胞兄當人頭詐2千萬助理費 7連霸台北市議員汪志冰送辦&nbsp;&nbsp;UDN國民黨台北市議員汪志冰涉詐領助...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_7076766179858981993",
+      "id": "n_7551975919523272215",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
-      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5TnY5VnZpdVFlVW5JUmwyVGFTd1Rqbm5JQlZDUmpDdjVRTVR2c1h6SHNiMFhtNFZEQWM4b1hjRTlvMWZBVjYyV9IBTEFVX3lxTFBsZmRxYmYtd09aZ3dfdmFlWnZxcXdNblR1alJtZFlvRkhQbV9xdzFtbDVIVlROZjllbDVDWTByRERqbVRCbEJCWFExTGQ?oc=5",
-      "oneliner": "重點：雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
+      "time": "10:01 更新",
+      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPdTJyNjRjbDltOUlacUszLWhhTkFoaEhQZlZOSHNlaU9KVC03WURZeGdBbVpRN29MaEszR3NHREdVQ2JZMlltS19hRF9NZVdIVmh5cnFrbjZfYnBFakNCU2tiOTk3cDZZTE1yYktlem9JdGdiQjgzN0N3czdwQXRBanZVOHZ4bWdtZWtCX0I4bnk0S1pZM2hPSFRYd0ZSclZtMlY2MEcyNzEtMWZLeDdfcVo2OVN2VXlnQm0yejRIa3lZbzdjdlBXRndVU2pSbVlKd3JQZkVMTzB0azZkR1I0dzNkakFBclZSOVozcDBrMXRSVHFWSzlXdnI0ZmY2Y1c4Ni1YRlZiZHJ3ZldkYVpsdWVBUDdRNE5wMTdKYnRZbS1TU25SNHIxSFlZYjhVX20zOWtqek03VFBPWXRxal90ME5HT0U5X0pyYkZRZzhxWDVMeTk3aDdmRTB2TVBFTk1BUFVkNmFWalNCUQ?oc=5",
+      "oneliner": "重點：雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了 - Yahoo新聞",
       "bullets": [
-        "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了&nbsp;&nbsp;三立新聞快訊／16年首例！陶晶瑩現身雙城論壇「...",
+        "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了&nbsp;&nbsp;Yahoo新聞獨家／陶晶瑩主持雙城論壇！網問怎...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_3017913116120023818",
+      "id": "n_6953232947901912359",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
+      "time": "10:01 更新",
       "title": "G20峰會：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？ - BBC",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vTXNZVlVGV2sySE5xLVNtXzktVkswQUJlZlhiM1NLMDVRdU1zLUQ3MzMxYjNKMzNkV0pvWHVDRlByMmY2d2JlZDBSM3JjbFJYQW5MVVRGMWRQMmR5VzdMeWhwdVRlSjDSAWxBVV95cUxQYWxxYi03MjNhWFVjeWtfaEsxdTZCSDFINklXRWVSUjNHWnpQSm5IcEx3UllWTmdma29PQXBTcHo0QlBfVm15dTRsYjJuM3BZMG5hM3dmaGVua0hEVG1GeFRFSzlXT3FDRjlDN3I?oc=5",
       "oneliner": "重點：G20峰會：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？ - BBC",
@@ -112,23 +112,23 @@
       ]
     },
     {
-      "id": "n_4942439762460316423",
+      "id": "n_7815775441726482705",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
-      "title": "今晚直播抖內又衝350萬元！沈伯洋：比照政治獻金法高標準公告錢用途| 政治 | 要聞 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40bkR1Ql9kcXFtQjJteWl5TjBNWmlrMGt5M1d2NjJnc3pQTEM5Q05MYWQ4c1NyYUpBaE5Cek1DUDRfTlJMZ3FEamxnTW5MWi12?oc=5",
-      "oneliner": "重點：今晚直播抖內又衝350萬元！沈伯洋：比照政治獻金法高標準公告錢用途| 政治 | 要聞 - UDN",
+      "time": "10:01 更新",
+      "title": "小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wUVViZThicnhOZUYydUlNZEZubUliQjJ3d2NVRjZvYTAwZlZYSVVfa3VWRW9weWdWUzdSV2dzXzhSdlZ6VVJUONIBTEFVX3lxTE5Xald4M2ZycG01ZUVhRC1xSW5MVVZZaFFtdjlQcFFBOUFpOHBaN3hPU2Vxd3liZEFvaWJ5RldXS3lsY0ZhVzk5Q3VqZDc?oc=5",
+      "oneliner": "重點：小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」 - 三立新聞",
       "bullets": [
-        "今晚直播抖內又衝350萬元！沈伯洋：比照政治獻金法高標準公告錢用途| 政治 | 要聞&nbsp;&nbsp;UDN直播登...",
+        "小水滴狂刷留言！沈伯洋直播45分鐘 吸16.3萬人觀看「抖內破270萬」&nbsp;&nbsp;三立新聞今晚直播抖內又衝...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_3974334405181799687",
+      "id": "n_8097880048739441819",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
+      "time": "10:01 更新",
       "title": "日本4艘金剛級神盾艦延後除役 台灣重啟6千噸神盾艦計畫加速追趕 - 自由軍武頻道",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HdWtUTkFzbVd1Z2pIS3hBalRrVUtDTGVVS2VCZUEwdC1yZVRNQ2tKcDNsdjB5aHBmODN6UnV5WWVkX2tyc1gweWY4bGVmbjF3RG82VThqN0YxYmRXc1VTTNIBZkFVX3lxTE81bzlpRkgySk1CeGpBQ3MxUTRuRnJsVGE0ZWc0X0ZJcXIyOXI5NTJrTlJyOG4tUmEtUXNRZy1TNXlqeFJURXlsVjhkUExRTUtZZ0FvZ3FJQXEwazZMVlpUMV9aS2FYdw?oc=5",
       "oneliner": "重點：日本4艘金剛級神盾艦延後除役 台灣重啟6千噸神盾艦計畫加速追趕 - 自由軍武頻道",

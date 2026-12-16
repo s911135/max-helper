@@ -61,7 +61,8 @@ async function sendChat() {
   if (!key) { alert("請先儲存 Google API 金鑰！"); return; }
   appendMsg(text, "user"); inp.value = "";
   const ld = appendMsg("思考中...", "ai");
-  const url = "https://" + "https://googleapis.com" + encodeURIComponent(key);
+  const host = ["generativelanguage", "googleapis", "com"].join(".");
+  const url = "https://" + host + "/v1beta/models/gemini-2.5-flash:generateContent?key=" + encodeURIComponent(key);
   try {
     const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ systemInstruction: { parts: [{ text: "你是 MaX 的私人隨身助手，請用繁體中文、台灣日常聊天口吻簡潔回答。" }] }, contents: [{ role: "user", parts: [{ text }] }] }) });
     const j = await r.json();
