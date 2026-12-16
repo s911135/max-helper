@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 07:00:06",
+  "updated_at": "2026-12-17 07:15:09",
   "deals": [
     {
       "store": "全聯",
@@ -81,13 +81,13 @@
     {
       "store": "7-11",
       "cat": "cvs",
-      "name": "2026 本週咖啡優惠懶人包（12/14～12/20）：",
-      "unit_price": 4.8,
+      "name": "限5天！7-11買一送一 全家半價餅乾15元、美廉社大罐",
+      "unit_price": 7.1,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
       "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2a1UxNmlpQXBsWXI4YWplRm45U0FEZFRrT0dTVlFKaWd5ZGtMb1lraGZYV0FUa01qVHA2ODRqbTZUOEJLN2JiSXFrT2E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TS2NtV09VZGdjdjdrLUgzbFhuTXNRMkhyTFBNNWJtUEEzNlVtbV9TNUVQQ254OFdKcFpuUkZYeWp1ZktxeVlBSmVTTy0?oc=5",
       "is_atl": true,
-      "price_text": "均價 $4.8 / 件"
+      "price_text": "均價 $7.1 / 件"
     },
     {
       "store": "7-11",
@@ -338,86 +338,87 @@
   ],
   "news": [
     {
-      "id": "n_8841842036546802218",
+      "id": "n_2214930631959352529",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:00 更新",
+      "time": "07:15 更新",
       "title": "鄭盧定調 立委補選後再談總統選舉 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MDJSNWE5OEhUVmtaQXdxSldKVlVwczEwN2RoRTF0eElVOERzYXBpU2VpSmNhY01UYTRGcUQ0MWJlajJwM0Y5dm52NmkwNXY5bzNv0gFYQVVfeXFMTWVOTUhoZWhTYndERk9zUzVTQTM0Q1pWMXBCR3I3TmhZNnJjNDk3OVR0MGpNM09mY3lyeGFqNmRlYmNWbmRDVjNtX3o3WGt2a2owUmFLTC1Oag?oc=5",
-      "oneliner": "國民黨內定調先拚立委補選，總統人選明年3月中再談！",
+      "oneliner": "國民黨內定調啦！立委補選搞定後，明年三月中再談總統人選。",
       "bullets": [
-        "藍營黨團決議明年3月中旬前提名總統參選人。",
-        "強調制度不能因人而廢，要展現誠意談藍白合。",
-        "黨內對選戰布局各有看法，時間點成焦點。"
+        "藍營黨團決議明年三月中旬前要搞定總統候選人提名。",
+        "強調制度不能因人而廢，希望能展現最大誠意促成藍白合。",
+        "大家也在關注何時能再看到燕子、禿子和漢子合體。"
       ]
     },
     {
-      "id": "n_5939711023207513614",
+      "id": "n_5158346475861232954",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:00 更新",
+      "time": "07:15 更新",
       "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
-      "oneliner": "陶晶瑩主持雙城論壇被網友出征，蔣萬安跳出來力挺！",
+      "oneliner": "陶晶瑩主持雙城論壇被網友罵翻，蔣萬安跳出來力挺。",
       "bullets": [
-        "蔣萬安公開表示非常不認同網路攻擊與出征行為。",
-        "雙城論壇這次順利落幕，上海副市長已搭機返中。",
-        "蔣萬安在論壇中喊出台北是移民大本營掀討論。"
+        "蔣萬安公開表示非常不認同網路上的各種攻擊跟出征。",
+        "他認為兩岸軍機艦對峙越少，和平對話跟共好機會就越多。",
+        "這次論壇順利落幕，上海副市長也已經搭機返回大陸。"
       ]
     },
     {
-      "id": "n_8285629762674669985",
+      "id": "n_3728277020143362417",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:00 更新",
-      "title": "政治獻金案柯文哲抗罰240萬 律師團聲請「停止訴訟」被監院冷嗆 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tSGdvb1g4X3VUdUxIZEFNZXVYbm5MWlZJOHhrMUI2ckNaQ1dhS1g3c3AzMWU3MlRQMWxwcVdHMjRYVmpIci1SSHBMLWNNd3ZkbXdiZXJLU3U5V094ekVEYzNDY3dYaUhELXfSAW9BVV95cUxQMFdKUlpCZFFxeTdSWkY2THBRVWNrNHgyaVlIRFp6MEZrYmRFLXNlU2lrODJET29WMG95Uk05bjUxbFVvbkVJNEVQQnB6RFB4RDJWTGtsOU01cVZSdUhselN2M09WdzJCeklqMUtjcVk?oc=5",
-      "oneliner": "柯文哲政治獻金案想暫停訴訟，被監察院直接冷處理！",
-      "bullets": [
-        "柯文哲針對挨罰240萬元提出抗罰行動。",
-        "律師團向監察院聲請停止訴訟遭冷嗆應對。",
-        "相關政治獻金爭議後續發展備受各界關注。"
-      ]
-    },
-    {
-      "id": "n_5088640288885565956",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "07:00 更新",
+      "time": "07:15 更新",
       "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "oneliner": "川習晚宴談好要合作，陸方說川普願意賣更多晶片給他們。",
       "bullets": [
-        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網川習4會外交部：北京誤導國際有關美國...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "美中雙方在晚宴達成合作共識，引發外界高度關注晶片交易。",
+        "針對川普對台言論，專家跟陸委會都痛批對岸是在玩弄話術造假。",
+        "外交部也跳出來澄清，指責北京故意誤導國際對台灣政策的認知。"
       ]
     },
     {
-      "id": "n_7292935400778755442",
+      "id": "n_4167337059999671953",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:00 更新",
-      "title": "入冬最強冷空氣來了？吳德榮：最低溫跌破8度 可能成首波冷氣團 | 天氣預報 | 生活 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlWmVSaXNBaks1dzBQajNPenlra3czYlBzdGx5c3JUS0ZCTlp5dzdPZktyX1g0QU9yODlPWGxCQmtEbzQwbDhZOUpOTE8?oc=5",
-      "oneliner": "入冬最強冷空氣準備報到！專家示警低溫可能跌破8度。",
+      "time": "07:15 更新",
+      "title": "政治獻金案柯文哲抗罰240萬 律師團聲請「停止訴訟」被監院冷嗆 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tSGdvb1g4X3VUdUxIZEFNZXVYbm5MWlZJOHhrMUI2ckNaQ1dhS1g3c3AzMWU3MlRQMWxwcVdHMjRYVmpIci1SSHBMLWNNd3ZkbXdiZXJLU3U5V094ekVEYzNDY3dYaUhELXfSAW9BVV95cUxQMFdKUlpCZFFxeTdSWkY2THBRVWNrNHgyaVlIRFp6MEZrYmRFLXNlU2lrODJET29WMG95Uk05bjUxbFVvbkVJNEVQQnB6RFB4RDJWTGtsOU01cVZSdUhselN2M09WdzJCeklqMUtjcVk?oc=5",
+      "oneliner": "柯文哲政治獻金案想停訴被拒絕，監察院冷處理回應。",
       "bullets": [
-        "週末將迎來入冬首波大陸冷氣團，全台明顯變天。",
-        "週日苗栗以北低溫恐跌破8度，最冷時段曝光。",
-        "這兩天高山地區氣溫驟降，有機會迎來入冬初雪。"
+        "柯文哲針對政治獻金案要抗罰240萬元。",
+        "律師團向監察院聲請停止訴訟程序。",
+        "結果遭到監察院冷言冷語嗆回去，雙方持續交鋒。"
       ]
     },
     {
-      "id": "n_4762762064683273423",
+      "id": "n_316508700784584673",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:00 更新",
-      "title": "2027起教召改每年1召、每次14天 各項實施細節一次看 - 公視新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TNUE0VnU0dDFnbWtLZFRKSTlFbTYweEhvZmotcXV2RUdBTVBZaWxmRjM4VEZOM0x1cnlKWFlCY1BHUzJkQzVLb2xNVEhERHc?oc=5",
-      "oneliner": "國防部拍板！2027年起教召改為每年1次、每次14天。",
+      "time": "07:15 更新",
+      "title": "民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wR0dFTjk1ZG9WRkZjUkNwRUZyYTdhSEZlTTd2bXpwQ3RYZTAwSWl0X0FhY0FWWGlGTFNNM2hSRVdsaVZuZ092MGxsX1pROXQ3bTg0SGZLMUd1Z1BodTNJ?oc=5",
+      "oneliner": "民眾黨團想查沈伯洋兼職資料，遭酸根本是雙標。",
       "bullets": [
-        "國防部公布教召新制細節，引發各界正反熱議。",
-        "官方證實台積電員工平時享有免教召的規定。",
-        "在野黨痛批新制勞民傷財，朝野持續交鋒。"
+        "民眾黨團施壓大學限期交出沈伯洋的相關兼職紀錄。",
+        "沈伯洋質疑白營自己拒交兼職資料卻來查他，實在很雙標。",
+        "綠營律師跟支持者也紛紛砲轟這種索資動作太誇張。"
+      ]
+    },
+    {
+      "id": "n_9138568224469080402",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "07:15 更新",
+      "title": "汪志冰涉詐委任「前立委」辯護仍遭押 二哥甫交保法院外接應落空 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pYlp0SGRoeERfU1Q0UlI0bnVrV3NNbjhmX0F3SmxYNmNNMnJSWjhLazJsTF9PbUFNME0wMUNkclp6TXdjUXNOYUI4cXQwdTB40gFWQVVfeXFMTlZLLTRKNGZyaFNYREVrSERfN3RKNEp0NkVHQ0VGM01VaWd4dndYeGZtdmN2anlZeUY2NmpMM0tGWGM1Y3poSEdFVEh4TXZfYXdib2pJQUE?oc=5",
+      "oneliner": "北市議員汪志冰涉嫌詐領助理費，找前立委辯護還是被收押。",
+      "bullets": [
+        "汪志冰因為涉嫌詐領千萬助理費，法院裁定羈押禁見。",
+        "她特別找了前立委來辯護，但最後還是沒能躲過被押的命運。",
+        "內政部也表示，後續將會針對她的議員資格進行處理。"
       ]
     }
   ]
