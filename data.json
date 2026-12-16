@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 14:30:04",
+  "updated_at": "2026-12-16 14:45:04",
   "stocks": [
     {
       "code": "2883",
@@ -7,7 +7,7 @@
       "price": 26.9,
       "change_text": "▼ 0.05 (0.18%)",
       "trend": "down",
-      "volume": 123698
+      "volume": 123736
     },
     {
       "code": "0050",
@@ -15,7 +15,7 @@
       "price": 86.5,
       "change_text": "▲ 1.5 (1.76%)",
       "trend": "up",
-      "volume": 262941
+      "volume": 263104
     },
     {
       "code": "00922",
@@ -23,7 +23,7 @@
       "price": 31.5,
       "change_text": "▲ 0.7 (2.27%)",
       "trend": "up",
-      "volume": 11534
+      "volume": 11542
     },
     {
       "code": "009816",
@@ -31,7 +31,7 @@
       "price": 12.75,
       "change_text": "▲ 0.24 (1.91%)",
       "trend": "up",
-      "volume": 221859
+      "volume": 222345
     },
     {
       "code": "1802",
@@ -39,7 +39,7 @@
       "price": 53.3,
       "change_text": "▼ 0.8 (1.47%)",
       "trend": "down",
-      "volume": 194041
+      "volume": 194367
     },
     {
       "code": "3715",
@@ -47,7 +47,7 @@
       "price": 159.5,
       "change_text": "▲ 11.5 (7.77%)",
       "trend": "up",
-      "volume": 39357
+      "volume": 39471
     },
     {
       "code": "8046",
@@ -55,15 +55,15 @@
       "price": 503.0,
       "change_text": "▲ 19.5 (4.03%)",
       "trend": "up",
-      "volume": 7432
+      "volume": 7440
     }
   ],
   "news": [
     {
-      "id": "n_4733613914956027426",
+      "id": "n_1290414450279194305",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "14:30 更新",
+      "time": "14:45 更新",
       "title": "快訊／熱錢回來了！台股翻紅勁揚608點 「ASIC三雄」聯手反攻、聯發科漲逾5%、創意、世芯登頂漲停 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbndZU29ncDA5QmFWdlU3M0pjOHBlREVOUG5ycFl3OTVxOU1mUFRuMk50TVZ2d1Bobzd1cXNTbDBNZ21TbThZVFBkdmtoUUdES0xUOGpVcW9MUlBPVTRRNnlfZVZTZGRqTl92R3pILWdnVkNjY2luZW1rMnQ2WVgzbDhCWXZNdTNZRFJQWVVfQTA4NHB4M05LRVIxT2xTbnZlOFRIaHV3ejc2Ri1UbDdxeld5cUV6dzBJai1XbmIzb0dVWFBIZDIxQXZFYnByRmlfbkNTdG9DYmdESzRCMXNnMVQxVXVDRDNoenJGMjJBem9SM0Z3SXdQQ2F2a2pmdEZZV0NwbUZRUjRDeUpiSERoV2lhcXR6ZkVsQi1UVHRNVldyemJ5bHI0QmZIWktOczNMaURQLW9lQWFCQWptRGlKUDVqX3Z2ajljY3lQaF9DbUlUak1iS0JoUW13?oc=5",
       "oneliner": "重點：快訊／熱錢回來了！台股翻紅勁揚608點 「ASIC三雄」聯手反攻、聯發科漲逾5%、創意、世芯登頂漲停 - Yahoo股市",
@@ -73,67 +73,67 @@
       ]
     },
     {
-      "id": "n_4411907250426262080",
+      "id": "n_1578292452625400549",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "14:30 更新",
-      "title": "陶晶瑩主持雙城論壇慘遭出征 蔣萬安：非常不認同、不應有出征文化 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xTW1sejFDUE9UVldhOElfaHJ3bTNvM0FSdWV4WTJ1c20taEdreVdaeHFBRmNkVER3T1prOFBvVEU4OHh1cV9hMUhNZ2ItT0owbVlN0gFYQVVfeXFMUENpMmNCaHktMV9yODR3RHhHd3pjRDBNb1hpR1BMNkpzdVFTSWpHMjV0ZEJwbldKeEdGNGNUT01Xc3czTFNtdy1yM0U0QlVlRXpQZWY4VkMzaw?oc=5",
-      "oneliner": "重點：陶晶瑩主持雙城論壇慘遭出征 蔣萬安：非常不認同、不應有出征文化 - udn",
-      "bullets": [
-        "陶晶瑩主持雙城論壇慘遭出征 蔣萬安：非常不認同、不應有出征文化&nbsp;&nbsp;udn雙城論壇登場：藍白地方版圖萎...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_5153807791382922298",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "14:30 更新",
+      "time": "14:45 更新",
       "title": "川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZbGdRaFI1bnFVcWdSMHdhck4wclYyaXVzLWVHeU9DWi1lejBXWm5TemRJQUVjUHhkTExORW1mWDhsaE12VUlCM0JTa1BRSzJl0gFWQVVfeXFMT1dzLVpubDF5bERveHByWEd1TDNQX0VNQ0s5U2s4Q2NhREJ6TGlsSzNzb0FDNHNuc0RCSThCdllYRS1Ta2c5X1diSGZKOVJQSXRoQ1VjRVE?oc=5",
       "oneliner": "重點：川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」 - udn",
       "bullets": [
-        "川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」&nbsp;&nbsp;udn川習四會談台灣！川普重申對台政...",
+        "川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」&nbsp;&nbsp;udn川習晚宴達成「合作」共識 中方...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_1179668299008667997",
+      "id": "n_6735851782818463325",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "14:30 更新",
+      "time": "14:45 更新",
+      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5TnY5VnZpdVFlVW5JUmwyVGFTd1Rqbm5JQlZDUmpDdjVRTVR2c1h6SHNiMFhtNFZEQWM4b1hjRTlvMWZBVjYyV9IBTEFVX3lxTFBsZmRxYmYtd09aZ3dfdmFlWnZxcXdNblR1alJtZFlvRkhQbV9xdzFtbDVIVlROZjllbDVDWTByRERqbVRCbEJCWFExTGQ?oc=5",
+      "oneliner": "重點：雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
+      "bullets": [
+        "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了&nbsp;&nbsp;三立新聞雙城論壇登場：藍白地方版圖萎縮，兩岸城...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_8921495706211193280",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "14:45 更新",
       "title": "沈伯洋直播「抖內」350萬元又再創紀錄 綠營讚嘆：小水滴匯聚台北「滴基金」 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSFFabGZ3aHk1RVpHSVhGZnM3UXc3bmw5OU80NHZfMDk1Q0NPR2pUdGdXcVlERG54S0w5OVFYSHY0elpLN2ppeU1fRXdaZDkwMEYwU2l1S0RLcGpSSElxU0ozS1d5U2VtOWpPVGJDNklndjEzenRQWWNZaVpET3lzY3Ayd2o5YVFBYlJ5RWxBZGVPM3U2ZGFvOEtUMzFoZE5iM3RxMFBqZWxpQ2UyYmlzbnpnc3dwb2hyV3R6emMtWUxUSGM5a1pjeEJJWmtFVzJ0ZjdpN2k3eTRuUVFldG8zUGd4Y0VhY205aWZKWVUyVlNOeUxOb0c2MnBFdzJlcFhWN2UtTXZrdUFhRGJMVGNXZXFXdVlmVFVldjN3T3lXd2d6anlJUWZ4TUlYVENaOG4zUWJBR0Y5eDY1Q0RVZ3RMbWRael9OZWlSMG1tU2dfdC1FOFBmWVlwWjRXSkhlZUw0VDE2c0Nkd2RsWUs3c0Vyc0xmdlBSS05yb192UXhiblR6QkMybkt1QQ?oc=5",
       "oneliner": "重點：沈伯洋直播「抖內」350萬元又再創紀錄 綠營讚嘆：小水滴匯聚台北「滴基金」 - Yahoo新聞",
       "bullets": [
-        "沈伯洋直播「抖內」350萬元又再創紀錄 綠營讚嘆：小水滴匯聚台北「滴基金」&nbsp;&nbsp;Yahoo新聞直播抖內...",
+        "沈伯洋直播「抖內」350萬元又再創紀錄 綠營讚嘆：小水滴匯聚台北「滴基金」&nbsp;&nbsp;Yahoo新聞沈伯洋直...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_6960603775314072",
+      "id": "n_7572165462361622621",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "14:30 更新",
-      "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
-      "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
+      "time": "14:45 更新",
+      "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
+      "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
       "bullets": [
-        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA汪志冰涉詐助理費！賴苡任遭影射...",
+        "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過&nbsp;&nbsp;udn天下晨間新聞：川普的G20宣言，...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_3866805293262042351",
+      "id": "n_8087052082085204740",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "14:30 更新",
-      "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
-      "oneliner": "重點：首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - udn",
+      "time": "14:45 更新",
+      "title": "普發1萬預算先行動支？財政部、主計總處這樣回應 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93cVV5a2ExYndrSzRPQWktQkVRSmdOTVNHUk02S2hmbkxNYTZuM3FOUE41cFZWUGdJV3RCNVRxZ1BhdnlPbnhXUENzZjQ0X25nRlFLdXF2eHJRXzJEZF9V0gFkQVVfeXFMUE1VWmpvd19EQXhkREdZdGZhYlJpYUZhc2wwVnBlVzcyNHZ3RGhnR1JhQ3llWHBEbTdkRnFBNWx5MG5BMUljdWtpVkxzZTFlZko3RFFvaHNneU41d1kzX1ZqRWlDMg?oc=5",
+      "oneliner": "重點：普發1萬預算先行動支？財政部、主計總處這樣回應 - 自由財經",
       "bullets": [
-        "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下&nbsp;&nbsp;udn下週低溫探8度？鄭明典曬1...",
+        "普發1萬預算先行動支？財政部、主計總處這樣回應&nbsp;&nbsp;自由財經普發一萬元能先發？藍委提2357億元預算先...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
