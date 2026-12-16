@@ -87,7 +87,7 @@ async function sendChat(){
   const loadDiv=appendMsg("思考中...","ai");
   const sys=(localStorage.getItem(K_CORE)||DEF_CORE)+"\n\n【當前同步盤面】\n"+latestCtx;
   const host=["generativelanguage","googleapis","com"].join(".");
-  const url="https://"+host+"/v1beta/models/gemini-2.5-flash:generateContent?key="+encodeURIComponent(key);
+  const url="https://"+host+"/v1beta/models/gemini-3.5-flash:generateContent?key="+encodeURIComponent(key);
   try{
     const res=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({systemInstruction:{parts:[{text:sys}]},contents:[{role:"user",parts:[{text:txt}]}]})});
     const j=await res.json();
