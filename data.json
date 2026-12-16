@@ -1,6 +1,271 @@
 {
-  "updated_at": "2026-12-16 23:25:52",
-  "deals": [],
+  "updated_at": "2026-12-16 23:27:53",
+  "deals": [
+    {
+      "store": "全聯",
+      "cat": "px",
+      "name": "全聯買一送一拚黑五！小雪火鍋湯底第二件5折　今滿千贈80",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oai0yemlHeU1FVGtjUFJkd3dPQmNJQldmb2JLenk0OWZzakZ6X2h2TlJ1WHVlUmktRHVtVmZGcjZSd1RQdmVTa1FpMHLSAVJBVV95cUxNdmFFRkY1TXVhWC1yX2NyMklscnJpeTRibEEwQ1VOWG5DRDdZWmFDSU9sMEduLXBWY0U3bXFHUGN6V0VKQ1NDX3ZrbkFDejE4cnJR?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全聯",
+      "cat": "px",
+      "name": "五省級／全聯逾300款商品買一送一 好市多黑五同步開跑",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IanZCOVR0QTFCRHBoeTdOTlBnOEZUVElpR1lPVWRtZ09MT1BwX1lQNXhWVlR4bDBSZ3doeHo2Y0dSVURZV0lqRkFWTWdqbzJlYkFsag?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全聯",
+      "cat": "px",
+      "name": "聚、青花驕買一送一！Uber Eats王品4大火鍋買一送",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HQnVqYjlLcEdTVjRVc01rTVdSSHVrekxyREtrZEtIZzM4TzJaRTJTelJkX0xPZWJCWlgzZ01BT2NDZm5ra2tEcG5zdk1pd25Nb1BCdm01ZlJHUUpNX0E?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全聯",
+      "cat": "px",
+      "name": "全聯、萬家福「百項商品買1送1」！　拉拉熊、角落小夥伴集",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pQ2lKQ0ZNajFlbENQeVBCRnZ5a2F4aS0zYTc4ZmJyY29uSUt6cFZ0ei1jcmxvNjIweklsSjhuOF9xUkEwZTdVTtIBTEFVX3lxTE5XOGJ3djZmRkVRMUZUSVB4UGEwMndkNWl6N2RwOVlsSDJ4Qy0xMXdjUDlkTWFxWlM3ZWhBTGV0TDF1UkF4Wjh2aVNrVGo?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全聯",
+      "cat": "px",
+      "name": "健康幣開放兌換！怎麼賺、門檻期限一次看 7-ELEVEN",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVm9ubFJqLVoxOXdKazBScnRYYlF6NGFIcUVxazk3ekFXODRMWFdVc3Zqb01oM2dDaGticWxtX2h2LUhNUDlPcVdjTDMteTloOTRYYkZvaWhzVGhaS244X2VhT3dSb2xxbVpUdW0wUUszaGNETDlTUmJQLWxLNTZwZlpBYVdnV09PTXBDVW10QUM2bm5iSVBCMHQtT2VPS2JsaDRMV2g0dUlyV1VtTV9fM1hONURMdEhZ?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "全家拿鐵10元「只有5天」！柳橙綠茶10元 7-11美式",
+      "unit_price": 4.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SWWhVcmwwVXlKY1RpM1pSM3FZWWMzYi1SbzlSSzBCei1MSFVkSnJ4akVXeHBkRXhRMlhfRHp3bXhoeVdwTHlWUFZYVnM?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $4.8 / 件"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1",
+      "unit_price": 23.3,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVBGTmhjLTc0ejhuQzVBUEdCdVh1UWhzZDdOek1HeWNzN0Z0dWJyRkJ4dUlEVlMwa3ZnS2YyZUpHRUludjdDeHc2ek00bkIycUNBcXVnV3pJeTlJdzltaThtSzkwNkszMElWTndweHNuOUtNSWlxSTRHbEdlTEdzR0ZURXR4SjhhLXZ5eEhkMA?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $23.3 / 件"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "7-11咖啡買一送一！可寄杯拿鐵買12送6 全家2顆茶葉",
+      "unit_price": 18.5,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QYk11eFFlb2dNdVJmNEVodUFHU3N5bEVfaUM3NXFzRWFjOWhZQVJXMWJLOVMwMGRmRktwVmkwSll1WkNZdEhmaUhVMlA?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $18.5 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFdlcU95VUUwdHF6YllTZmtrZ2tqdzdRTWdDV043MWIyeFo2MUpGTl91RmpvQkdhMnFOODl0ZVFydE9xakJzQnNqWGIwamRzT1NHcllMdTNGTmVTVjhCSWdpMkl2QzVqclBnWHJTczVvM25vMUt4MVpuWENUY1NrdG50N0FZemMzTEl0cGRTcHJ2UQ?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "超商雙12霜淇淋買一送一！7-11、全家口味優惠速看 最",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXSFkxUkpPMDZYcV82Tk1Mc1JhMUcyRy1KTUw3Z0VhQTh4dmw2RkQ4T0JHT0JxM1NyTmtPZm9aOGk3T3hoSjlPdHFaTVk?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "雙12超商優惠開搶！咖啡買12送12、冰品買一送一，全家",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "foodpanda",
+      "cat": "delivery",
+      "name": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "含運實算6折內",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NZU1pOUxXeHg1ZEEzRVFlU1hKRVZoSFhzYWlnU1hVLXRaMUtzZGRsUEZxUmpvbS0wd3J2bDB1a2h4VDZ1cWMtUTBFM0RjQQ?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "foodpanda",
+      "cat": "delivery",
+      "name": "全台國際珍奶日優惠懶人包！手搖買一送一、半價、超商折扣總",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "含運實算6折內",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UM2RzLWVmZEE4MUxkekI0eEplOS1EX2Uwc0VvdXB2Y3ltc21pZ2FGaUdPekFkdTA0LXp5ZXZ5QlFXVlRPMUhMbEEtMTFnbldUeFln?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "台中/苗栗",
+      "cat": "local",
+      "name": "星巴克買一送一「好友分享日」開跑 大杯以上直接多一杯",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vQ2JuUVh3SEY3N3pWdmk2WUM2Z0pQRGR1VWpXZWpraVcxY3pmMkZXX1BERjdzWmNhV242ZDRqOW5fQzgxc3cxZzR2eHJ2T3FGbUE?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "台中/苗栗",
+      "cat": "local",
+      "name": "只有今天！6/11星巴克買一送一優惠「買大杯送大杯」，編",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPblpwNVJlbk53TXlCSHdsWmt4c0dFYmcwRXZlNmlYRVdodklqcG9mMlZ0VTM0aGZpN3o5aHdrcWRwNkFodmQ1NW0zRVJkWEtFZmNwVDZ6U3FrMkRBTV9MNG5HVEtBQ2NMVXpoQ3RoNTE5eXNrVHZGZ0t3WVB5VDJVNnFCVV82aFdRTHV0bDNnbE1iWWc?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "台中/苗栗",
+      "cat": "local",
+      "name": "台中太陽餅文化節17日登場特定產品「買一送一」還可抽大獎",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RY3BCSEtNR18tZVNqLV9TTWhibE1IblJvVzhtdnBGQ1BzeE5Db0NEdVIydnBoN3F4Y2NGekpFT3BCOGllVjJLbmhR?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "台中/苗栗",
+      "cat": "local",
+      "name": "星巴克咖啡買一送一！單杯不到70元，「1縣市」新門市贈品",
+      "unit_price": 35.0,
+      "pay_tag": "門市現折價",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hVW8yZW5ZSVBhbk5ZSkV1X2kta0dORWxVcUNXTlVVTTFZQ2FlRDlaWjZweXVTbk1zZXJEVEZyNFZaaFFxdHFELWp4a0tXQ2Qz?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $35.0 / 件"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fOGpNNDFhaGFzcTByOEU3dk9MUjY0YlMxeE5HdlcwQVVWN3ZfRlU2UE1YZ2ZTN1J6ajBCN3daQ3pVb29HOVBzUmExYnQxZw?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "麥當勞「薯條、蛋捲冰淇淋買1送1」12/14起開賣，買套",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbnRpY0Z6NWZpSWFaOEZiNUJzcGNsWlRNa2ptU29YZkVGVHlmLXdQUU9iUU9QT0hKaEJia3N3Mkp6RGdyakUzUVBlOUdPalljVERZbzRZWV84RzgzYTVPQ3M5Wjl0TVdkeXZrV3gwaUhxcGZhWkxhWHhma2djS2c?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "Uber Eats",
+      "cat": "delivery",
+      "name": "十月自取優惠！每週三 5 折順路點",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "含運實算6折內",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RNjZhY0NlOEs2SGVvd2FPY3BLYWFqcnBuWlRQUFpNTGk3ME1DM29VQ2xCQzBGZzM4eTl5R0k4LVoxWFMzLWNIWll5aGdDYnlnMzc5akNJN3BGUmpzZkNsVDFvcw?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "Uber Eats",
+      "cat": "delivery",
+      "name": "免費送必勝客披薩！11月「美食＋手搖」優惠，可不可、吉野",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "含運實算6折內",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XZXZBRDlJWjRadzhVU2VDWUhWc0FNcU93aVBqalEtcHl4VUdmNDlwMTlEU1NKZDJjaERBVDRfNHVCLVNwaTRyMWRiM2ZzMkdIRXZyRQ?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "Uber Eats",
+      "cat": "delivery",
+      "name": "2026外送優惠碼》10月Foodpanda、Ubere",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "含運實算6折內",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    }
+  ],
   "indices": {
     "twii": {
       "price": 36866.52,
@@ -73,10 +338,10 @@
   ],
   "news": [
     {
-      "id": "n_8308701520820957602",
+      "id": "n_6298459963877740312",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "23:25 更新",
+      "time": "23:27 更新",
       "title": "G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSmhraTRtbDV0aTFkdTI2M0dpYTVhQ0ZGNDlMWi1zaXZ1Y05OMGpYZXhnVmk2NGlZSTRHWnJXa3EtenFRTVowX2lYSms3aW9w?oc=5",
       "oneliner": "重點：G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球 - UDN",
@@ -86,10 +351,10 @@
       ]
     },
     {
-      "id": "n_6626924085934199846",
+      "id": "n_7865127467491399140",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "23:25 更新",
+      "time": "23:27 更新",
       "title": "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDVFFNMklnMEdTV3NNYm1BRzE2d2gxMTFlT3VUbkJ0UF9WLTBqMzlmd282YW9wQ2F0UUNKOUtVaWJpWFFUaTlaM0szX2VlQ3VPbk0w0gFYQVVfeXFMT1BfdVpwTmNjS3BwcWhUX0lSVi1od2VWVWVhOFNLOHBBaERQWWlhRW1XWXhZZzBUQVktMzN5M3NqWGxKeUhQRU9BWFUxeFBCY1ctTUVVZXBVNQ?oc=5",
       "oneliner": "重點：鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
@@ -99,10 +364,10 @@
       ]
     },
     {
-      "id": "n_6415111982336377402",
+      "id": "n_2142282559052431205",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "23:25 更新",
+      "time": "23:27 更新",
       "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點 - BBC",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5",
       "oneliner": "重點：G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點 - BBC",
@@ -112,23 +377,10 @@
       ]
     },
     {
-      "id": "n_6859062655383726460",
+      "id": "n_3245115488765185528",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "23:25 更新",
-      "title": "快訊／汪志冰羈押禁見！7連霸就職前夕翻車　17年「涉詐1100萬助理費」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EaUJTc3hLM1RiZzNVTkRIVW16UWtocmhpOER5U3A1V0Vmekl0N0I4U09SZVlxaGNMcGFacFE3bTlPYWxqREYxbNIBTEFVX3lxTE1GUk1nVHVXbHNRd1BneVRYOWVCbmVlcEVKZlRtYU43M3F3RkhCMFRkVW4tUzBWTnlLeThSMGFSV19WVDg2WkgzbzhrUEo?oc=5",
-      "oneliner": "重點：快訊／汪志冰羈押禁見！7連霸就職前夕翻車　17年「涉詐1100萬助理費」 - 三立新聞",
-      "bullets": [
-        "快訊／汪志冰羈押禁見！7連霸就職前夕翻車 17年「涉詐1100萬助理費」&nbsp;&nbsp;三立新聞汪志冰涉詐領助理...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_5722032166131057600",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "23:25 更新",
+      "time": "23:27 更新",
       "title": "明天天氣全台有雨 入冬首波大陸冷氣團周日報到 下周一低溫下探至10℃ - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQT19FeGdWM0VfNWVNSkU4T3NtQTVKbEFHWEU2SEUwZU85ckdfc3VZNW5IX3l0UHlmdTV3MzlrTDNIT0d3SmZ4ZzkyTy1FRG1hOUhzbEdTRUxaZWFiR2EwRG51bHpfclRCSFFtSXRCMENCNlhCQnYtckJHLVhtNXVJOGpBSjFNdkw0T1ByUkJKNEVyUzZnT2RFOENyTGJqNVpjUDRoS1dNR3UxQnRvUEZvY1BNNzZZS3lJalFoWFhjVlQ0Mzc2NXZxem1kSDRzOTVBUWhwLTZYVmgxVzZ1U2xfWFlUZTlMaUU2eUd0RUJjOXQtVTZNVGZaV1NtUWdGZThTUFN3b3YtdTA5dGZreDFIelAyOEhuNlM2MzlMZm9LZjZkWXhZVmM0S1ZqemJZOHQtSHhPbFUtaDZST3NsWVctSWFyMGhJZVp0My1kd0xvZGNvWXhLaG5XMWFaQlByaHBodkR2bnZQM1d2ZER1c2RDaVEzZkdBN0NwSlRUWjlnV2RUYjhqX2lRNE4wMjQtV3FqcmNzMWF5VzhRTWc4Mkc3NjZOdzFvVnp4OWVNbGxNdGZscW5zRVB1b3k2TFNaVUVX?oc=5",
       "oneliner": "重點：明天天氣全台有雨 入冬首波大陸冷氣團周日報到 下周一低溫下探至10℃ - Yahoo新聞",
@@ -138,15 +390,28 @@
       ]
     },
     {
-      "id": "n_8483179039181849952",
+      "id": "n_6031080581818174776",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "23:25 更新",
-      "title": "蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUkpIc2V0SEtzR1pweFR4NU9qQzlWTmRXSVBWcFpnNjVnSVRSbkt0ZGpzSnNoNkp3b2VqRUViakV2UkFWY3ZlTnl6R0s1S01KMXlFNXNvN2M5d1U?oc=5",
-      "oneliner": "重點：蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論 - 鏡週刊Mirror Media",
+      "time": "23:27 更新",
+      "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
+      "oneliner": "重點：主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
       "bullets": [
-        "蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論&nbsp;&nbsp;鏡週刊Mirror Medi...",
+        "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征&nbsp;&nbsp;三立新聞唱和\"兩岸一家親\"? 蔣萬安...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_7070966069820189103",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "23:27 更新",
+      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
+      "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "bullets": [
+        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網國安人士評川習會效益遞減台美安全合作...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
