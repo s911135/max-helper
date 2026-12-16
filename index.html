@@ -18,7 +18,7 @@
 <div class="meta-bar"><span id="updated-at">載入中...</span><button class="logout-btn" onclick="handleLogout()">登出</button></div>
 </div></header>
 <main>
-<section class="page active" id="page-0"><div class="section-title"><span>每日生活優惠與限免情報</span></div><div class="card"><div class="news-title">超商咖啡與限免情報區</div><div class="news-bullets"><li>每週一超商咖啡買一送一與 Epic Games 限免提醒。</li></div></div></section>
+<section class="page active" id="page-0"><div class="pill-bar" id="deal-pills"><button class="pill active" onclick="filterDeals('all',this)">全部</button><button class="pill" onclick="filterDeals('atl',this)">🏆 史低</button><button class="pill" onclick="filterDeals('px',this)">全聯</button><button class="pill" onclick="filterDeals('cvs',this)">超商</button><button class="pill" onclick="filterDeals('delivery',this)">外送</button><button class="pill" onclick="filterDeals('local',this)">台中/苗栗</button></div><div id="deals-list">載入每日精選優惠中...</div></section>
 <section class="page" id="page-1">
 <div class="section-title"><span>大盤關鍵指標</span></div>
 <div class="market-grid"><div class="m-box"><div class="m-name">加權指數</div><div class="m-val" id="idx-twii">--</div><div class="m-chg" id="idx-twii-chg">等待更新</div></div><div class="m-box"><div class="m-name">櫃買指數</div><div class="m-val" id="idx-otc">--</div><div class="m-chg" id="idx-otc-chg">等待更新</div></div><div class="m-box"><div class="m-name">台指期</div><div class="m-val" id="idx-txf">--</div><div class="m-chg" id="idx-txf-chg">等待更新</div></div></div>
