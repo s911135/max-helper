@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 23:45:33",
+  "updated_at": "2026-12-17 00:00:26",
   "deals": [
     {
       "store": "全聯",
@@ -15,6 +15,17 @@
     {
       "store": "全聯",
       "cat": "px",
+      "name": "「全聯買一送一」大促銷！生活節祭優惠 萬家福百項商品半價",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1odmNaQ29MUWxNU1dyZnF0UVNlb3JvQ3k2MjRnQUZvUXh4MWxsSTJxZ0RjanI4NTh2SUhCU2J2cFdrcUxRVXIxYVMxNlFzZw?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全聯",
+      "cat": "px",
       "name": "五省級／全聯逾300款商品買一送一 好市多黑五同步開跑",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
@@ -22,17 +33,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IanZCOVR0QTFCRHBoeTdOTlBnOEZUVElpR1lPVWRtZ09MT1BwX1lQNXhWVlR4bDBSZ3doeHo2Y0dSVURZV0lqRkFWTWdqbzJlYkFsag?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "全聯",
-      "cat": "px",
-      "name": "全聯300款商品買一送一！週年慶今開跑、洗衣精僅84元，",
-      "unit_price": 40.3,
-      "pay_tag": "全支付/PX Pay 疊加4%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13RUZyOFNBYThuWHZ5SkphLUhVcGV2ZmVEYnlWcEJsZmd0SEtKTGdZMkZrV1JVb0ZhTmJTbG9iN3hvT1gzRHNwNndMOXZKbVROQTRnUg?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $40.3 / 件"
     },
     {
       "store": "全聯",
@@ -96,17 +96,6 @@
       "unit_price": 13.8,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
       "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $13.8 / 件"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
-      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
-      "unit_price": 13.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFdlcU95VUUwdHF6YllTZmtrZ2tqdzdRTWdDV043MWIyeFo2MUpGTl91RmpvQkdhMnFOODl0ZVFydE9xakJzQnNqWGIwamRzT1NHcllMdTNGTmVTVjhCSWdpMkl2QzVqclBnWHJTczVvM25vMUt4MVpuWENUY1NrdG50N0FZemMzTEl0cGRTcHJ2UQ?oc=5",
       "is_atl": true,
       "price_text": "均價 $13.8 / 件"
@@ -132,6 +121,17 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWjRndFYxWWNrZ2FMNjVqck5hZXNZSUhQclBjSEloTnA1aE5rWEFkOTA0RlJaZjJHODFIX0tmdFZPNTE2ZnhIWTlTdjdBemxPR1VhQTJsRTFWVkE?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
     },
     {
       "store": "foodpanda",
@@ -250,7 +250,7 @@
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmoyT2dOMENjN0N6MEp0UjFBVEs5d2hVWU4xS1EyU3dsRDNuZHl3QTNXa1hNOXRvSGdXU1h1WnVKdUJ2MEVCemlaMGxxd2dkYzV5VVNPeXk2U1BhWnVGcUMtdXJjdUI2OWJVVmk4bC1fUThSRWQ0dXRWMWJYUEZ4bE9HaFdnY1k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     },
@@ -338,80 +338,80 @@
   ],
   "news": [
     {
-      "id": "n_3460365237120779152",
+      "id": "n_8843156283843552727",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "23:45 更新",
-      "title": "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDVFFNMklnMEdTV3NNYm1BRzE2d2gxMTFlT3VUbkJ0UF9WLTBqMzlmd282YW9wQ2F0UUNKOUtVaWJpWFFUaTlaM0szX2VlQ3VPbk0w0gFYQVVfeXFMT1BfdVpwTmNjS3BwcWhUX0lSVi1od2VWVWVhOFNLOHBBaERQWWlhRW1XWXhZZzBUQVktMzN5M3NqWGxKeUhQRU9BWFUxeFBCY1ctTUVVZXBVNQ?oc=5",
-      "oneliner": "重點：鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
+      "source": "自由時報",
+      "time": "00:00 更新",
+      "title": "中國稱川普「不支持賴清德想法」 學者：為強化習近平2027連任正當性",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675115",
+      "oneliner": "重點：中國稱川普「不支持賴清德想法」 學者：為強化習近平2027連任正當性",
       "bullets": [
-        "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容&nbsp;&nbsp;UDN聯手架空鄭麗文！國民黨團...",
+        "美國總統川普與中國國家主席習近平於當地時間15日進行今年第4次會晤，會後中國官媒指出，川普在會中表達「不支持台灣地區領導...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_897923324888786179",
+      "id": "n_8949828174439476507",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "23:45 更新",
-      "title": "G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSmhraTRtbDV0aTFkdTI2M0dpYTVhQ0ZGNDlMWi1zaXZ1Y05OMGpYZXhnVmk2NGlZSTRHWnJXa3EtenFRTVowX2lYSms3aW9w?oc=5",
-      "oneliner": "重點：G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球 - UDN",
+      "source": "自由時報",
+      "time": "00:00 更新",
+      "title": "「女戰狼」中國副外長華春瑩 再度出任外交部發言人",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675117",
+      "oneliner": "重點：「女戰狼」中國副外長華春瑩 再度出任外交部發言人",
       "bullets": [
-        "G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球&nbsp;&nbsp;U...",
+        "中國國務院新聞辦公室今天公布「中央國家機關和地方2027年新聞發言人名錄」，中國外交部副部長華春瑩再度出任中國外交部新聞...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_1036729252808920558",
+      "id": "n_1220282783824222507",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "23:45 更新",
-      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點 - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5",
-      "oneliner": "重點：G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點 - BBC",
+      "source": "自由時報",
+      "time": "00:00 更新",
+      "title": "馬丁老爹第7度來台南！美聲送歲末祝福 12/18還有一場",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675102",
+      "oneliner": "重點：馬丁老爹第7度來台南！美聲送歲末祝福 12/18還有一場",
       "bullets": [
-        "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點&nbsp;&nbsp;BBC英相柏南示警AI網攻...",
+        "荷蘭美聲歌手馬丁老爹又來台南了！台南大員皇冠假日酒店今晚（16日）舉辦「聖誕禮讚．感恩晚會」，邀請馬丁．賀肯斯（Mart...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_8021070396673879677",
+      "id": "n_8460324134065166537",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "23:45 更新",
-      "title": "汪志冰羈押禁見！7連霸就職前夕翻車　17年「涉詐1100萬助理費」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EaUJTc3hLM1RiZzNVTkRIVW16UWtocmhpOER5U3A1V0Vmekl0N0I4U09SZVlxaGNMcGFacFE3bTlPYWxqREYxbNIBTEFVX3lxTE1GUk1nVHVXbHNRd1BneVRYOWVCbmVlcEVKZlRtYU43M3F3RkhCMFRkVW4tUzBWTnlLeThSMGFSV19WVDg2WkgzbzhrUEo?oc=5",
-      "oneliner": "重點：汪志冰羈押禁見！7連霸就職前夕翻車　17年「涉詐1100萬助理費」 - 三立新聞",
+      "source": "自由時報",
+      "time": "00:00 更新",
+      "title": "重新開館！43歲彰化縣圖變身 大家都愛「漫畫打卡牆」",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675108",
+      "oneliner": "重點：重新開館！43歲彰化縣圖變身 大家都愛「漫畫打卡牆」",
       "bullets": [
-        "汪志冰羈押禁見！7連霸就職前夕翻車 17年「涉詐1100萬助理費」&nbsp;&nbsp;三立新聞汪志冰涉詐助理費遭收押...",
+        "八卦山腳下最美的彰化縣立圖書館，今年已43歲，歷經近10個月的閉館改造工程，今天（16日）終於重新開館！全館最令人驚豔的...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_4462976182633207539",
+      "id": "n_2997011039109140309",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "23:45 更新",
-      "title": "明天天氣全台有雨 入冬首波大陸冷氣團周日報到 下周一低溫下探至10℃ - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQT19FeGdWM0VfNWVNSkU4T3NtQTVKbEFHWEU2SEUwZU85ckdfc3VZNW5IX3l0UHlmdTV3MzlrTDNIT0d3SmZ4ZzkyTy1FRG1hOUhzbEdTRUxaZWFiR2EwRG51bHpfclRCSFFtSXRCMENCNlhCQnYtckJHLVhtNXVJOGpBSjFNdkw0T1ByUkJKNEVyUzZnT2RFOENyTGJqNVpjUDRoS1dNR3UxQnRvUEZvY1BNNzZZS3lJalFoWFhjVlQ0Mzc2NXZxem1kSDRzOTVBUWhwLTZYVmgxVzZ1U2xfWFlUZTlMaUU2eUd0RUJjOXQtVTZNVGZaV1NtUWdGZThTUFN3b3YtdTA5dGZreDFIelAyOEhuNlM2MzlMZm9LZjZkWXhZVmM0S1ZqemJZOHQtSHhPbFUtaDZST3NsWVctSWFyMGhJZVp0My1kd0xvZGNvWXhLaG5XMWFaQlByaHBodkR2bnZQM1d2ZER1c2RDaVEzZkdBN0NwSlRUWjlnV2RUYjhqX2lRNE4wMjQtV3FqcmNzMWF5VzhRTWc4Mkc3NjZOdzFvVnp4OWVNbGxNdGZscW5zRVB1b3k2TFNaVUVX?oc=5",
-      "oneliner": "重點：明天天氣全台有雨 入冬首波大陸冷氣團周日報到 下周一低溫下探至10℃ - Yahoo新聞",
+      "source": "自由時報",
+      "time": "00:00 更新",
+      "title": "作戰輸在起跑點？美軍AI落後民間3個世代 川普急討1.65兆補破網",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675114",
+      "oneliner": "重點：作戰輸在起跑點？美軍AI落後民間3個世代 川普急討1.65兆補破網",
       "bullets": [
-        "明天天氣全台有雨 入冬首波大陸冷氣團周日報到 下周一低溫下探至10℃&nbsp;&nbsp;Yahoo新聞周末首波大陸冷...",
+        "華盛頓郵報引述現任與前任美國官員報導，隨著美國政府競相將人工智慧（AI）整合到機密軍事與情報網路，算力不足、經費短缺及廣...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_5236197700523727322",
+      "id": "n_7805541670259917169",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "23:45 更新",
-      "title": "蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GUkpIc2V0SEtzR1pweFR4NU9qQzlWTmRXSVBWcFpnNjVnSVRSbkt0ZGpzSnNoNkp3b2VqRUViakV2UkFWY3ZlTnl6R0s1S01KMXlFNXNvN2M5d1U?oc=5",
-      "oneliner": "重點：蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論 - 鏡週刊Mirror Media",
+      "source": "自由時報",
+      "time": "00:00 更新",
+      "title": "台中議長副議長之戰「綠白合」或「藍白合」？  江和樹表態了",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675113",
+      "oneliner": "重點：台中議長副議長之戰「綠白合」或「藍白合」？  江和樹表態了",
       "bullets": [
-        "蔣萬安雙城論壇喊話減少機艦對峙！ 國台辦冷回：對「蔣先生」發言不評論&nbsp;&nbsp;鏡週刊Mirror Medi...",
+        "台中市議長、副議長選舉民進黨團決定提名何文海、陳淑華競選，國民黨則由張清照、顏莉敏爭取連任，民眾黨和無黨籍動向備受關注，...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
