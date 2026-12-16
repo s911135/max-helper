@@ -1,108 +1,95 @@
 {
-  "updated_at": "2026-12-16 11:00:05",
+  "updated_at": "2026-12-16 11:15:05",
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 25.2,
-      "change_text": "▼ 1.75 (6.49%)",
+      "price": 26.05,
+      "change_text": "▼ 0.9 (3.33%)",
       "trend": "down",
-      "volume": 52395
+      "volume": 59653
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 84.5,
-      "change_text": "▼ 0.5 (0.58%)",
-      "trend": "down",
-      "volume": 169745
+      "price": 85.95,
+      "change_text": "▲ 0.95 (1.11%)",
+      "trend": "up",
+      "volume": 186875
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 30.67,
-      "change_text": "▼ 0.13 (0.42%)",
-      "trend": "down",
-      "volume": 8705
+      "price": 31.25,
+      "change_text": "▲ 0.45 (1.46%)",
+      "trend": "up",
+      "volume": 9001
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 12.45,
-      "change_text": "▼ 0.06 (0.47%)",
-      "trend": "down",
-      "volume": 143433
+      "price": 12.64,
+      "change_text": "▲ 0.13 (1.03%)",
+      "trend": "up",
+      "volume": 158736
     },
     {
       "code": "1802",
       "name": "台玻",
-      "price": 52.3,
-      "change_text": "▼ 1.8 (3.32%)",
-      "trend": "down",
-      "volume": 118406
+      "price": 55.5,
+      "change_text": "▲ 1.4 (2.58%)",
+      "trend": "up",
+      "volume": 137296
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 147.0,
-      "change_text": "▼ 1.0 (0.67%)",
-      "trend": "down",
-      "volume": 20285
+      "price": 154.0,
+      "change_text": "▲ 6.0 (4.05%)",
+      "trend": "up",
+      "volume": 23538
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 459.5,
-      "change_text": "▼ 24.0 (4.96%)",
+      "price": 482.0,
+      "change_text": "▼ 1.5 (0.31%)",
       "trend": "down",
-      "volume": 4338
+      "volume": 4633
     }
   ],
   "news": [
     {
-      "id": "n_3891744408916215131",
+      "id": "n_2147877542624672509",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "11:00 更新",
-      "title": "紐時爆料黃仁勳婚外情+2！在台灣有性關係對象 美國會將查是否作偽證 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9maU5hZUVOaGlNbVozOFd3UnlVTFU0NGFTckJ6YWN0bS13b1M3OVZrQ3FfSnZHMGlRaGVjRUdWRmRrU0hsUW9QVzlieGppQWRrYzBF0gFYQVVfeXFMTnA5c3hYZUxNOWJ5ZmttYlFLZDE2WjlqdE8wRng3czlYYkRZdi1yd3ltYUloQ0ZRcW44TnE0ZjlSQ2xJX0d0blFMcWZSaHpMWnNzTkxtaGFqWQ?oc=5",
-      "oneliner": "重點：紐時爆料黃仁勳婚外情+2！在台灣有性關係對象 美國會將查是否作偽證 - UDN",
+      "time": "11:15 更新",
+      "title": "紐時：黃仁勳認與更多外籍人士有性關係國會檢視證詞| 國際 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvbFUtcmJoRnI0SzlxZENaREg0NzAwNW1LWmliMy04cGRnSFp5WFc0YVdtQXEwZU0zdnJPNzNKM05ZYnluNzBuc1AwM2lHel95OWF4NGVrSzJEWjVtVU1z?oc=5",
+      "oneliner": "重點：紐時：黃仁勳認與更多外籍人士有性關係國會檢視證詞| 國際 - 中央社 CNA",
       "bullets": [
-        "紐時爆料黃仁勳婚外情+2！在台灣有性關係對象 美國會將查是否作偽證&nbsp;&nbsp;UDN紐時：黃仁勳認與更多外籍...",
+        "紐時：黃仁勳認與更多外籍人士有性關係國會檢視證詞| 國際&nbsp;&nbsp;中央社 CNA黃仁勳偷吃再爆震撼彈！傳認...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_6196500742897048798",
+      "id": "n_3460493826087844719",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "11:00 更新",
-      "title": "台積電德州新廠拍板！砸7458億鎖定2奈米 魏哲家揭布局關鍵 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtUTdhODBrUUpIZ3podVoyUWtzQzNoUi04bDlzXzdrcmtMbXJDaXZiNWlNancyckh2bGRLVkFkbTY3b1d2Mzd1YVQ3ZHJmSm5lb1RkZVJIVzIwY3gxNjNN0gFkQVVfeXFMTzFZRVRzWEpCT1BWU19zdURLbWNXUkJraUt0UXNlOTJvTVZ2ZVhTMVh6blFWdWFWc3BrdXpFRmZva0tVR2szSkxhM0tma21WdkFTT0FxM0pXYVNYOWwyQnpyZnhpUw?oc=5",
-      "oneliner": "重點：台積電德州新廠拍板！砸7458億鎖定2奈米 魏哲家揭布局關鍵 - 自由財經",
+      "time": "11:15 更新",
+      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPdTJyNjRjbDltOUlacUszLWhhTkFoaEhQZlZOSHNlaU9KVC03WURZeGdBbVpRN29MaEszR3NHREdVQ2JZMlltS19hRF9NZVdIVmh5cnFrbjZfYnBFakNCU2tiOTk3cDZZTE1yYktlem9JdGdiQjgzN0N3czdwQXRBanZVOHZ4bWdtZWtCX0I4bnk0S1pZM2hPSFRYd0ZSclZtMlY2MEcyNzEtMWZLeDdfcVo2OVN2VXlnQm0yejRIa3lZbzdjdlBXRndVU2pSbVlKd3JQZkVMTzB0azZkR1I0dzNkakFBclZSOVozcDBrMXRSVHFWSzlXdnI0ZmY2Y1c4Ni1YRlZiZHJ3ZldkYVpsdWVBUDdRNE5wMTdKYnRZbS1TU25SNHIxSFlZYjhVX20zOWtqek03VFBPWXRxal90ME5HT0U5X0pyYkZRZzhxWDVMeTk3aDdmRTB2TVBFTk1BUFVkNmFWalNCUQ?oc=5",
+      "oneliner": "重點：雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了 - Yahoo新聞",
       "bullets": [
-        "台積電德州新廠拍板！砸7458億鎖定2奈米 魏哲家揭布局關鍵&nbsp;&nbsp;自由財經快訊／股市再崩千點信心全失？...",
+        "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了&nbsp;&nbsp;Yahoo新聞台北上海雙城論邁入第17年 盧山...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_1292822065104302994",
+      "id": "n_5787580565273332897",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "11:00 更新",
-      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5TnY5VnZpdVFlVW5JUmwyVGFTd1Rqbm5JQlZDUmpDdjVRTVR2c1h6SHNiMFhtNFZEQWM4b1hjRTlvMWZBVjYyV9IBTEFVX3lxTFBsZmRxYmYtd09aZ3dfdmFlWnZxcXdNblR1alJtZFlvRkhQbV9xdzFtbDVIVlROZjllbDVDWTByRERqbVRCbEJCWFExTGQ?oc=5",
-      "oneliner": "重點：雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
-      "bullets": [
-        "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了&nbsp;&nbsp;三立新聞雙城論壇林奕華呼籲兩岸用對話代替放話 ...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_8359451797590851322",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "11:00 更新",
+      "time": "11:15 更新",
       "title": "神秘川習四會閉門2小時未結束！紐時翻出過往2次餐敘都出大事 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvX2pNMVR2MWFtUWVzaktnUi1RVjF3MjQxOTlaT0xReHdCMUE2ck1hWmQ0RUxTbjNJSWFzZEo3ZVBlODZoOTdNOFdYQmc1ckly0gFWQVVfeXFMUHh1MHNxa3VsUW16QTdLVzN1MTFDVEhEYmc5RGg1Z0ZWZGptMmhQTl9ZSUtQMWV0SjhQRW9ZSElzVkxXVEN5Vmt5bkJxRnFhMXlCSHhDMHc?oc=5",
       "oneliner": "重點：神秘川習四會閉門2小時未結束！紐時翻出過往2次餐敘都出大事 - UDN",
@@ -112,28 +99,41 @@
       ]
     },
     {
-      "id": "n_5123895886036696063",
+      "id": "n_8592359520511063070",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "11:00 更新",
-      "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
-      "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
+      "time": "11:15 更新",
+      "title": "明天的天氣/首波冷氣團來了！全台連2天濕冷轉雨「氣溫跌到13度」， 本周天氣一次看 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjTXdLSmotWWMwcVNuQ3NvZlUwanY4aF81T3Brc3pYTTVOUHFubGluY3E1SmVZOTlLM2MzR1ZUZ08zb1NRc1dRT3BpenhjcmZL?oc=5",
+      "oneliner": "重點：明天的天氣/首波冷氣團來了！全台連2天濕冷轉雨「氣溫跌到13度」， 本周天氣一次看 - 風傳媒",
       "bullets": [
-        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA汪志冰遭聲押禁見！7連霸北市議...",
+        "明天的天氣/首波冷氣團來了！全台連2天濕冷轉雨「氣溫跌到13度」， 本周天氣一次看&nbsp;&nbsp;風傳媒強冷空氣...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_8328367693680736865",
+      "id": "n_8249826841778671322",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "11:00 更新",
+      "time": "11:15 更新",
       "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
       "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
       "bullets": [
         "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過&nbsp;&nbsp;UDN天下晨間新聞：川普的G20宣言，...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_1702791703642285224",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "11:15 更新",
+      "title": "快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！ - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96ZFJIZ1NpTzNoU3RkVGVicWhUcGhIS202WTkzeGRaWHdJLXZvSEs3dm1Ld2tWbzV2MXVZOVFHLVl2NEo0VFlqddIBTEFVX3lxTE9ocDJQMGFJWk90UVFzU0dPQXdVWWVhZDdUWTZHUWV6c1JzRm5mN0JEUlRzTWF4Z1RON1UtNEVHVi15TEZoU0FCZkc3M3Q?oc=5",
+      "oneliner": "重點：快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！ - 三立新聞",
+      "bullets": [
+        "快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！&nbsp;&nbsp;三立新聞檢方抗告！中天「馬德」共諜案更裁仍交保...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
