@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-16 13:00:05",
+  "updated_at": "2026-12-16 13:15:05",
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 26.35,
-      "change_text": "▼ 0.6 (2.22%)",
+      "price": 26.4,
+      "change_text": "▼ 0.55 (2.04%)",
       "trend": "down",
-      "volume": 83349
+      "volume": 90113
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 86.45,
-      "change_text": "▲ 1.45 (1.7%)",
+      "price": 86.4,
+      "change_text": "▲ 1.4 (1.64%)",
       "trend": "up",
-      "volume": 239009
+      "volume": 249063
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 31.48,
-      "change_text": "▲ 0.68 (2.2%)",
+      "price": 31.51,
+      "change_text": "▲ 0.71 (2.3%)",
       "trend": "up",
-      "volume": 11077
+      "volume": 11391
     },
     {
       "code": "009816",
@@ -31,15 +31,15 @@
       "price": 12.75,
       "change_text": "▲ 0.24 (1.91%)",
       "trend": "up",
-      "volume": 202035
+      "volume": 208216
     },
     {
       "code": "1802",
       "name": "台玻",
-      "price": 53.8,
-      "change_text": "▼ 0.3 (0.55%)",
+      "price": 53.3,
+      "change_text": "▼ 0.8 (1.47%)",
       "trend": "down",
-      "volume": 180541
+      "volume": 185416
     },
     {
       "code": "3715",
@@ -47,62 +47,62 @@
       "price": 159.5,
       "change_text": "▲ 11.5 (7.77%)",
       "trend": "up",
-      "volume": 37500
+      "volume": 38109
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 499.5,
-      "change_text": "▲ 16.0 (3.3%)",
+      "price": 498.0,
+      "change_text": "▲ 14.5 (2.99%)",
       "trend": "up",
-      "volume": 6604
+      "volume": 6958
     }
   ],
   "news": [
     {
-      "id": "n_9041973976581181981",
+      "id": "n_3697721122298620570",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:00 更新",
+      "time": "13:15 更新",
+      "title": "川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZbGdRaFI1bnFVcWdSMHdhck4wclYyaXVzLWVHeU9DWi1lejBXWm5TemRJQUVjUHhkTExORW1mWDhsaE12VUlCM0JTa1BRSzJl0gFWQVVfeXFMT1dzLVpubDF5bERveHByWEd1TDNQX0VNQ0s5U2s4Q2NhREJ6TGlsSzNzb0FDNHNuc0RCSThCdllYRS1Ta2c5X1diSGZKOVJQSXRoQ1VjRVE?oc=5",
+      "oneliner": "重點：川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」 - udn",
+      "bullets": [
+        "川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」&nbsp;&nbsp;udn新華社：川普向習近平表示對台政...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_2469582943234421228",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "13:15 更新",
+      "title": "盧山不演了！雙城論壇晚宴嗨喊「兩岸一家親」：同根同源歷史連結 - NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yMU1EcjFjOGpJbEhNWlgtcUFsSTBhbTBGVV9iMTZ1Q0w5TTE5WHRGSjBpUUIzTWNXSHBTUVNhUmJWbm1kaEhyZE9uSm3SAVJBVV95cUxPRVQ5NEY3cjFtbUZrdGJWVzZreW1CYjM3YUlZWk5KdXAtOHhPc1lxbzFCblF3S3JFZEtPbXR6LVVMMml6WlNWcm51d284YWhicG9R?oc=5",
+      "oneliner": "重點：盧山不演了！雙城論壇晚宴嗨喊「兩岸一家親」：同根同源歷史連結 - NOWnews今日新聞",
+      "bullets": [
+        "盧山不演了！雙城論壇晚宴嗨喊「兩岸一家親」：同根同源歷史連結&nbsp;&nbsp;NOWnews今日新聞雙城論壇登場：...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_1617388893171957789",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "13:15 更新",
       "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
       "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "bullets": [
-        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA汪志冰涉詐助理費！賴苡任遭影射...",
+        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA國民黨北市議員汪志冰慘了！涉詐...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2110418930034781588",
+      "id": "n_5373204111067966495",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:00 更新",
-      "title": "影／破天荒接下雙城論壇主持棒…陶晶瑩曝原因：資深台北市民身分參與 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lWkFTREEzQ015NVM1UXRwczJEbUdVTEcySmVFN29ua0RwbGxJaG5KdG5QTnV2QjA3RVkxUU9xMkVvT2F6NzVQMUVuN0NvTUxTZmMw0gFYQVVfeXFMUDNFR0RHNkp0TlZWbFB0NGpDUkFQVk5yY2lTR3RjaC16VXlJN2lZWEpfbXFjVFdNQlYzYUFiZkNBNW9oWHRvYjN1OFN5Rm5CNTEzeFdzNU5pVQ?oc=5",
-      "oneliner": "重點：影／破天荒接下雙城論壇主持棒…陶晶瑩曝原因：資深台北市民身分參與 - udn",
-      "bullets": [
-        "影／破天荒接下雙城論壇主持棒…陶晶瑩曝原因：資深台北市民身分參與&nbsp;&nbsp;udn蔣萬安以「暗戀桃花源」喻雙...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_8252041330703073891",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "13:00 更新",
-      "title": "川普、習近平G20場邊晚宴 為時2個半小時後結束 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPb0pVWGs0TU1mTWdqWHJ3RXowcTV0bHJxc0YxYkQwYzVmSmIxNGViVTZDNzAzMGk1b3lRYnY2ZTZkX0N5Nk1QLWNtNEo0QmNmSEhWMFFVWk4tcDIzdG1EejZPdkctbEZGaXpXUE50WWVWdU03ei0zQjdxVXZNakpUVFZfUzVoY2haV1ZXNnM1amtrbGVjUjE3S2N6RW8wa0J1RzY0VU1CZ2pqbXZyTUIzbk9ydms1UnkwbHFFU0NYanpnU1kycWZCcmlHdHVjYjhqYk5YWVA3LVVaUlJ5TzBpZnZWWGt0UXFOeVhFRHdMOWVDa0hWYjhicF9tWFhfdEtXOTlnd0Zub1FOQzliaWdHRld4WXFLRGdIXzdLSWRoUS1XRi0yMmVzMUlDSEFWWno0akpZancxc0VVcGRTTGc?oc=5",
-      "oneliner": "重點：川普、習近平G20場邊晚宴 為時2個半小時後結束 - Yahoo新聞",
-      "bullets": [
-        "川普、習近平G20場邊晚宴 為時2個半小時後結束&nbsp;&nbsp;Yahoo新聞川習晚宴2.5小時落幕 AI護欄、...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_968075633866286508",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "13:00 更新",
+      "time": "13:15 更新",
       "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
       "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
@@ -112,28 +112,28 @@
       ]
     },
     {
-      "id": "n_2095611039463694129",
+      "id": "n_7301531359417435653",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:00 更新",
+      "time": "13:15 更新",
       "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
       "oneliner": "重點：首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - udn",
       "bullets": [
-        "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下&nbsp;&nbsp;udn冬衣備戰！冷氣團來襲恐下探...",
+        "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下&nbsp;&nbsp;udn今日短暫好天氣！全台明變天...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_7700637494998419255",
+      "id": "n_6534816069918708479",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:00 更新",
-      "title": "沈伯洋直播衝破350萬抖內！聊天室卡爆　一票網跑到「隔壁台大聊」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pSkpPX0F5TVFKRFVtN0w0U2UzTHVaNTkzXzVPamxWMEVpeTB0bEZCZlFuQWFKMDdZNzBHbzV2eWctTG5Da2M2QtIBTEFVX3lxTE91SGl5QlZuSTllM25HVEdleURaZXZoc1NyS3pfckduT1lTdFpySm02bVRqV3cyQllUTlQxcmdLdVg4U1V6NWJPUTJta2w?oc=5",
-      "oneliner": "重點：沈伯洋直播衝破350萬抖內！聊天室卡爆　一票網跑到「隔壁台大聊」 - 三立新聞",
+      "time": "13:15 更新",
+      "title": "快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！ - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96ZFJIZ1NpTzNoU3RkVGVicWhUcGhIS202WTkzeGRaWHdJLXZvSEs3dm1Ld2tWbzV2MXVZOVFHLVl2NEo0VFlqddIBTEFVX3lxTE9ocDJQMGFJWk90UVFzU0dPQXdVWWVhZDdUWTZHUWV6c1JzRm5mN0JEUlRzTWF4Z1RON1UtNEVHVi15TEZoU0FCZkc3M3Q?oc=5",
+      "oneliner": "重點：快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！ - 三立新聞",
       "bullets": [
-        "沈伯洋直播衝破350萬抖內！聊天室卡爆 一票網跑到「隔壁台大聊」&nbsp;&nbsp;三立新聞直播抖內又衝350萬元！...",
+        "快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！&nbsp;&nbsp;三立新聞林宸佑涉共諜案更裁70萬交保 檢方再提...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
