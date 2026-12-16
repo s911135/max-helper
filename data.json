@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 13:15:05",
+  "updated_at": "2026-12-16 13:30:05",
   "stocks": [
     {
       "code": "2883",
@@ -7,102 +7,89 @@
       "price": 26.4,
       "change_text": "▼ 0.55 (2.04%)",
       "trend": "down",
-      "volume": 90113
+      "volume": 92993
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 86.4,
-      "change_text": "▲ 1.4 (1.64%)",
+      "price": 86.5,
+      "change_text": "▲ 1.5 (1.76%)",
       "trend": "up",
-      "volume": 249063
+      "volume": 262941
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 31.51,
-      "change_text": "▲ 0.71 (2.3%)",
+      "price": 31.5,
+      "change_text": "▲ 0.7 (2.27%)",
       "trend": "up",
-      "volume": 11391
+      "volume": 11451
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 12.75,
-      "change_text": "▲ 0.24 (1.91%)",
+      "price": 12.76,
+      "change_text": "▲ 0.25 (1.99%)",
       "trend": "up",
-      "volume": 208216
+      "volume": 215156
     },
     {
       "code": "1802",
       "name": "台玻",
-      "price": 53.3,
-      "change_text": "▼ 0.8 (1.47%)",
+      "price": 53.4,
+      "change_text": "▼ 0.7 (1.29%)",
       "trend": "down",
-      "volume": 185416
+      "volume": 190459
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 159.5,
-      "change_text": "▲ 11.5 (7.77%)",
+      "price": 158.5,
+      "change_text": "▲ 10.5 (7.09%)",
       "trend": "up",
-      "volume": 38109
+      "volume": 38716
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 498.0,
-      "change_text": "▲ 14.5 (2.99%)",
+      "price": 504.0,
+      "change_text": "▲ 20.5 (4.23%)",
       "trend": "up",
-      "volume": 6958
+      "volume": 7208
     }
   ],
   "news": [
     {
-      "id": "n_3697721122298620570",
+      "id": "n_1353644465752679839",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:15 更新",
-      "title": "川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZbGdRaFI1bnFVcWdSMHdhck4wclYyaXVzLWVHeU9DWi1lejBXWm5TemRJQUVjUHhkTExORW1mWDhsaE12VUlCM0JTa1BRSzJl0gFWQVVfeXFMT1dzLVpubDF5bERveHByWEd1TDNQX0VNQ0s5U2s4Q2NhREJ6TGlsSzNzb0FDNHNuc0RCSThCdllYRS1Ta2c5X1diSGZKOVJQSXRoQ1VjRVE?oc=5",
-      "oneliner": "重點：川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」 - udn",
+      "time": "13:30 更新",
+      "title": "影／上海副市長盧山曝堅持雙城論壇17載原因 「事情辦得實實在在」 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95N1lOOTBXSktsZFZMTVZyTWdHRHlVYVVmOGphbHl5WlFLVEtxaU1EU2FXV2FvZ1N4UVl4R2lIdmUtaDM5VkJFQTBfWEdEZ05pMFpj0gFYQVVfeXFMTnIwYVlIZ3o2REdRRVVuUU0zbXVPZmM2LVZ4NDd4clpibGw3OE01dkREMEZKTTFYcGtLTmExcWV6Q2R3aF9fSDFaeEcyT2RJOTRjdlZ5Mk91eg?oc=5",
+      "oneliner": "重點：影／上海副市長盧山曝堅持雙城論壇17載原因 「事情辦得實實在在」 - udn",
       "bullets": [
-        "川習四會後 新華社：川普「不支持台灣地區領導人的想法和舉動」&nbsp;&nbsp;udn新華社：川普向習近平表示對台政...",
+        "影／上海副市長盧山曝堅持雙城論壇17載原因 「事情辦得實實在在」&nbsp;&nbsp;udn雙城論壇登場：藍白地方版圖...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2469582943234421228",
+      "id": "n_6713417185855089813",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:15 更新",
-      "title": "盧山不演了！雙城論壇晚宴嗨喊「兩岸一家親」：同根同源歷史連結 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yMU1EcjFjOGpJbEhNWlgtcUFsSTBhbTBGVV9iMTZ1Q0w5TTE5WHRGSjBpUUIzTWNXSHBTUVNhUmJWbm1kaEhyZE9uSm3SAVJBVV95cUxPRVQ5NEY3cjFtbUZrdGJWVzZreW1CYjM3YUlZWk5KdXAtOHhPc1lxbzFCblF3S3JFZEtPbXR6LVVMMml6WlNWcm51d284YWhicG9R?oc=5",
-      "oneliner": "重點：盧山不演了！雙城論壇晚宴嗨喊「兩岸一家親」：同根同源歷史連結 - NOWnews今日新聞",
-      "bullets": [
-        "盧山不演了！雙城論壇晚宴嗨喊「兩岸一家親」：同根同源歷史連結&nbsp;&nbsp;NOWnews今日新聞雙城論壇登場：...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_1617388893171957789",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "13:15 更新",
+      "time": "13:30 更新",
       "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
       "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "bullets": [
-        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA國民黨北市議員汪志冰慘了！涉詐...",
+        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA汪志冰涉詐助理費！賴苡任遭影射...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_5373204111067966495",
+      "id": "n_9152671926575093138",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:15 更新",
+      "time": "13:30 更新",
       "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
       "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
@@ -112,10 +99,10 @@
       ]
     },
     {
-      "id": "n_7301531359417435653",
+      "id": "n_417522400403527280",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:15 更新",
+      "time": "13:30 更新",
       "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
       "oneliner": "重點：首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - udn",
@@ -125,15 +112,28 @@
       ]
     },
     {
-      "id": "n_6534816069918708479",
+      "id": "n_4205778448007651775",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "13:15 更新",
+      "time": "13:30 更新",
+      "title": "川普、習近平G20場邊晚宴 為時2個半小時後結束 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPb0pVWGs0TU1mTWdqWHJ3RXowcTV0bHJxc0YxYkQwYzVmSmIxNGViVTZDNzAzMGk1b3lRYnY2ZTZkX0N5Nk1QLWNtNEo0QmNmSEhWMFFVWk4tcDIzdG1EejZPdkctbEZGaXpXUE50WWVWdU03ei0zQjdxVXZNakpUVFZfUzVoY2haV1ZXNnM1amtrbGVjUjE3S2N6RW8wa0J1RzY0VU1CZ2pqbXZyTUIzbk9ydms1UnkwbHFFU0NYanpnU1kycWZCcmlHdHVjYjhqYk5YWVA3LVVaUlJ5TzBpZnZWWGt0UXFOeVhFRHdMOWVDa0hWYjhicF9tWFhfdEtXOTlnd0Zub1FOQzliaWdHRld4WXFLRGdIXzdLSWRoUS1XRi0yMmVzMUlDSEFWWno0akpZancxc0VVcGRTTGc?oc=5",
+      "oneliner": "重點：川普、習近平G20場邊晚宴 為時2個半小時後結束 - Yahoo新聞",
+      "bullets": [
+        "川普、習近平G20場邊晚宴 為時2個半小時後結束&nbsp;&nbsp;Yahoo新聞新華社：川普向習近平表示對台政策不...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_2912516897425738444",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "13:30 更新",
       "title": "快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！ - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96ZFJIZ1NpTzNoU3RkVGVicWhUcGhIS202WTkzeGRaWHdJLXZvSEs3dm1Ld2tWbzV2MXVZOVFHLVl2NEo0VFlqddIBTEFVX3lxTE9ocDJQMGFJWk90UVFzU0dPQXdVWWVhZDdUWTZHUWV6c1JzRm5mN0JEUlRzTWF4Z1RON1UtNEVHVi15TEZoU0FCZkc3M3Q?oc=5",
       "oneliner": "重點：快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！ - 三立新聞",
       "bullets": [
-        "快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！&nbsp;&nbsp;三立新聞林宸佑涉共諜案更裁70萬交保 檢方再提...",
+        "快訊／「馬德」呼吸自由12天…重開羈押庭結果出爐！&nbsp;&nbsp;三立新聞70萬交保獲釋「馬德」林宸佑戴電子腳鐐...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
