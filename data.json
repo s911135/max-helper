@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 07:15:09",
+  "updated_at": "2026-12-17 07:30:09",
   "deals": [
     {
       "store": "全聯",
@@ -103,17 +103,6 @@
     {
       "store": "全家",
       "cat": "cvs",
-      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
-      "unit_price": 13.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $13.8 / 件"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
       "name": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1",
       "unit_price": 23.3,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
@@ -143,6 +132,17 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
     },
     {
       "store": "全家",
@@ -338,87 +338,87 @@
   ],
   "news": [
     {
-      "id": "n_2214930631959352529",
+      "id": "n_4775271379460802116",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:15 更新",
-      "title": "鄭盧定調 立委補選後再談總統選舉 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MDJSNWE5OEhUVmtaQXdxSldKVlVwczEwN2RoRTF0eElVOERzYXBpU2VpSmNhY01UYTRGcUQ0MWJlajJwM0Y5dm52NmkwNXY5bzNv0gFYQVVfeXFMTWVOTUhoZWhTYndERk9zUzVTQTM0Q1pWMXBCR3I3TmhZNnJjNDk3OVR0MGpNM09mY3lyeGFqNmRlYmNWbmRDVjNtX3o3WGt2a2owUmFLTC1Oag?oc=5",
-      "oneliner": "國民黨內定調啦！立委補選搞定後，明年三月中再談總統人選。",
+      "time": "07:30 更新",
+      "title": "今冬首波冷氣團來了！週日苗栗以北「低溫破8度」 最冷2時段曝光 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQbmQyNXV2aWRydGdOMF81MG1xTVBoUTdta2J4ZktfZmNJenFyaGRhSVI4cE9jazBVRlBoMFNxbGhDSUQ5Um5VUmJpbkhBMmpnT0p1MEdvYzNVdWRkMmZJdk9tSU9CWHk1aWUwOHhuazZYOGtadmNCQVNQVmxqeDFEeU8zNVg3WnVfZDNuQ214MXlzZDRQWDBEbDdISVZ0QXR3cDRHd2NzbWRWU0lONkRteU44UWM3dU92aXJpVmRaVWVrWFpYLVR4R0kxeTNqRWdxdXlJSFBfX2I0dmV4cDc1QnRtZkVUZl91WmFLUDhEYzl6NFU2cUJ1a1BiYUVDTWhJV3RaTkU1VHhjTHBndjBUQ3JaczUzXzVuWlYzdFEtMEVOR25nSU5ubjhvYjZyUzhuLUd6a3otVVpFY3NScmtwUGl3X3NHSTJxa3FXbmYzelI4RmZIZUFtSzNxRU01LUJOWUtjR1NocFpxWUhCNWtweFJxLXdYVVkxMXJQc2xfbmo4TV9vU2c?oc=5",
+      "oneliner": "今年冬天的第一波冷氣團要來啦！週末準備凍翻。",
       "bullets": [
-        "藍營黨團決議明年三月中旬前要搞定總統候選人提名。",
-        "強調制度不能因人而廢，希望能展現最大誠意促成藍白合。",
-        "大家也在關注何時能再看到燕子、禿子和漢子合體。"
+        "週日苗栗以北低溫可能跌破8度，真的超冷。",
+        "基隆北海岸跟宜蘭一帶出門記得帶傘防大雨。",
+        "週末高山地區有機會看到雪，想追雪的可以留意。"
       ]
     },
     {
-      "id": "n_5158346475861232954",
+      "id": "n_6187536165222897955",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:15 更新",
+      "time": "07:30 更新",
+      "title": "鄭盧定調 立委補選後再談總統選舉 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MDJSNWE5OEhUVmtaQXdxSldKVlVwczEwN2RoRTF0eElVOERzYXBpU2VpSmNhY01UYTRGcUQ0MWJlajJwM0Y5dm52NmkwNXY5bzNv0gFYQVVfeXFMTWVOTUhoZWhTYndERk9zUzVTQTM0Q1pWMXBCR3I3TmhZNnJjNDk3OVR0MGpNM09mY3lyeGFqNmRlYmNWbmRDVjNtX3o3WGt2a2owUmFLTC1Oag?oc=5",
+      "oneliner": "鄭文燦跟盧秀燕有共識，總統選舉的事等立委補選完再說。",
+      "bullets": [
+        "綠營內部對於總統大局的節奏已經先定調。",
+        "大家目前先把重心放在眼前的立委補選。",
+        "大選話題暫時放一邊，等補選結束後才會有下一步動作。"
+      ]
+    },
+    {
+      "id": "n_1925400320809502184",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "07:30 更新",
       "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
       "oneliner": "陶晶瑩主持雙城論壇被網友罵翻，蔣萬安跳出來力挺。",
       "bullets": [
-        "蔣萬安公開表示非常不認同網路上的各種攻擊跟出征。",
-        "他認為兩岸軍機艦對峙越少，和平對話跟共好機會就越多。",
-        "這次論壇順利落幕，上海副市長也已經搭機返回大陸。"
+        "蔣萬安公開表示，非常不認同這種網路霸凌跟出征。",
+        "雙城論壇已經順利落幕，上海副市長也搭機回去了。",
+        "蔣萬安在論壇上強調台北是個移民大本營。"
       ]
     },
     {
-      "id": "n_3728277020143362417",
+      "id": "n_8778659798901287405",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:15 更新",
+      "time": "07:30 更新",
       "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "川習晚宴談好要合作，陸方說川普願意賣更多晶片給他們。",
+      "oneliner": "川普跟習近平吃飯達成合作共識，傳出川普願意賣更多晶片給中國。",
       "bullets": [
-        "美中雙方在晚宴達成合作共識，引發外界高度關注晶片交易。",
-        "針對川普對台言論，專家跟陸委會都痛批對岸是在玩弄話術造假。",
-        "外交部也跳出來澄清，指責北京故意誤導國際對台灣政策的認知。"
+        "中方說這次川習會談得很順利，雙方有合作共識。",
+        "陸委會痛批中共藉著國際場合亂講話、操作對台錯誤敘事。",
+        "針對台灣跟晶片議題，白宮那邊還沒有發布正式聲明。"
       ]
     },
     {
-      "id": "n_4167337059999671953",
+      "id": "n_4363206011995357603",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:15 更新",
-      "title": "政治獻金案柯文哲抗罰240萬 律師團聲請「停止訴訟」被監院冷嗆 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tSGdvb1g4X3VUdUxIZEFNZXVYbm5MWlZJOHhrMUI2ckNaQ1dhS1g3c3AzMWU3MlRQMWxwcVdHMjRYVmpIci1SSHBMLWNNd3ZkbXdiZXJLU3U5V094ekVEYzNDY3dYaUhELXfSAW9BVV95cUxQMFdKUlpCZFFxeTdSWkY2THBRVWNrNHgyaVlIRFp6MEZrYmRFLXNlU2lrODJET29WMG95Uk05bjUxbFVvbkVJNEVQQnB6RFB4RDJWTGtsOU01cVZSdUhselN2M09WdzJCeklqMUtjcVk?oc=5",
-      "oneliner": "柯文哲政治獻金案想停訴被拒絕，監察院冷處理回應。",
+      "time": "07:30 更新",
+      "title": "政治獻金案挨罰240萬！柯文哲律師聲請「停止訴訟」　監察院：不會和解 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WM1F4dkdRQjI4Si1UeWFBVXJhaDhYc0UwU3V6SlV0dFNLWjNkODVJWlVnc0hsUkI5TFNGOEdQcXIzX1JMTHZ1MtIBTEFVX3lxTE4zVVppTmRNbzFPSTVhOXd6LWZucWZOV3Jta1ZyNElEcGhrSkNjMHozVElGMWtGeGdGMzZoQmxPbEdvSGloejRPaGdabVE?oc=5",
+      "oneliner": "柯文哲因為政治獻金案被罰240萬，律師喊停審但監察院說免談。",
       "bullets": [
-        "柯文哲針對政治獻金案要抗罰240萬元。",
-        "律師團向監察院聲請停止訴訟程序。",
-        "結果遭到監察院冷言冷語嗆回去，雙方持續交鋒。"
+        "柯文哲的律師團向法院聲請停止訴訟。",
+        "監察院態度很硬，直接表明不可能跟他們和解。",
+        "這筆政治獻金的爭議官司看來還要繼續燒下去。"
       ]
     },
     {
-      "id": "n_316508700784584673",
+      "id": "n_4050447093277630733",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "07:15 更新",
-      "title": "民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wR0dFTjk1ZG9WRkZjUkNwRUZyYTdhSEZlTTd2bXpwQ3RYZTAwSWl0X0FhY0FWWGlGTFNNM2hSRVdsaVZuZ092MGxsX1pROXQ3bTg0SGZLMUd1Z1BodTNJ?oc=5",
-      "oneliner": "民眾黨團想查沈伯洋兼職資料，遭酸根本是雙標。",
+      "time": "07:30 更新",
+      "title": "汪志冰涉詐助理費1100萬元 法院下午兩點半開羈押庭 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuVmhxZVRId04tQWhLcEpwbmRabjF1U2h0TXB5OG1ybnZoRklOaHRkMEFxRFY3bmNFTVhNUjVhYXVPVEpGQktDWGlGQnVoVVgxcklUU1ZGOEd1STVCdnlic2k4UXd5eDJuRUHSAW9BVV95cUxNY1JwZHpYcVNpRlJFcVNqRXNiak8tcTBuajNqcUFMcnAyYk90TGxpRHF0Sm9Xd0tMSDlMTHRxcjlUTkdLaUt4OTU0MGwyZzBWUXlnSUVqSlBNMGJJeDRGS0tTNUYxcmpCRHpNZ1FYYUE?oc=5",
+      "oneliner": "北市資深議員汪志冰捲入千萬助理費案，下午開完庭就被羈押禁見。",
       "bullets": [
-        "民眾黨團施壓大學限期交出沈伯洋的相關兼職紀錄。",
-        "沈伯洋質疑白營自己拒交兼職資料卻來查他，實在很雙標。",
-        "綠營律師跟支持者也紛紛砲轟這種索資動作太誇張。"
-      ]
-    },
-    {
-      "id": "n_9138568224469080402",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "07:15 更新",
-      "title": "汪志冰涉詐委任「前立委」辯護仍遭押 二哥甫交保法院外接應落空 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pYlp0SGRoeERfU1Q0UlI0bnVrV3NNbjhmX0F3SmxYNmNNMnJSWjhLazJsTF9PbUFNME0wMUNkclp6TXdjUXNOYUI4cXQwdTB40gFWQVVfeXFMTlZLLTRKNGZyaFNYREVrSERfN3RKNEp0NkVHQ0VGM01VaWd4dndYeGZtdmN2anlZeUY2NmpMM0tGWGM1Y3poSEdFVEh4TXZfYXdib2pJQUE?oc=5",
-      "oneliner": "北市議員汪志冰涉嫌詐領助理費，找前立委辯護還是被收押。",
-      "bullets": [
-        "汪志冰因為涉嫌詐領千萬助理費，法院裁定羈押禁見。",
-        "她特別找了前立委來辯護，但最後還是沒能躲過被押的命運。",
-        "內政部也表示，後續將會針對她的議員資格進行處理。"
+        "汪志冰被查出涉嫌詐領大約1100萬元的助理費。",
+        "法院下午開完羈押庭，裁定將她跟特助收押禁見。",
+        "這也讓國民黨在市議會的布局跟議長風雲出現變數。"
       ]
     }
   ]
