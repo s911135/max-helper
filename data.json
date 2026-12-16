@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 05:30:19",
+  "updated_at": "2026-12-17 05:45:25",
   "deals": [
     {
       "store": "全聯",
@@ -81,17 +81,6 @@
     {
       "store": "7-11",
       "cat": "cvs",
-      "name": "2026 本週咖啡優惠懶人包（12/14～12/20）：",
-      "unit_price": 4.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2a1UxNmlpQXBsWXI4YWplRm45U0FEZFRrT0dTVlFKaWd5ZGtMb1lraGZYV0FUa01qVHA2ODRqbTZUOEJLN2JiSXFrT2E?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $4.8 / 件"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
       "name": "7-11咖啡買一送一！可寄杯拿鐵買12送6 全家2顆茶葉",
       "unit_price": 18.5,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
@@ -99,6 +88,17 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QYk11eFFlb2dNdVJmNEVodUFHU3N5bEVfaUM3NXFzRWFjOWhZQVJXMWJLOVMwMGRmRktwVmkwSll1WkNZdEhmaUhVMlA?oc=5",
       "is_atl": true,
       "price_text": "均價 $18.5 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
     },
     {
       "store": "全家",
@@ -132,17 +132,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
-      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
-      "unit_price": 13.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $13.8 / 件"
     },
     {
       "store": "全家",
@@ -211,6 +200,17 @@
       "price_text": "門市/活動半價起"
     },
     {
+      "store": "台中/苗栗",
+      "cat": "local",
+      "name": "星巴克咖啡買一送一！單杯不到70元，「1縣市」新門市贈品",
+      "unit_price": 35.0,
+      "pay_tag": "門市現折價",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hVW8yZW5ZSVBhbk5ZSkV1X2kta0dORWxVcUNXTlVVTTFZQ2FlRDlaWjZweXVTbk1zZXJEVEZyNFZaaFFxdHFELWp4a0tXQ2Qz?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $35.0 / 件"
+    },
+    {
       "store": "7-11",
       "cat": "cvs",
       "name": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2",
@@ -218,6 +218,17 @@
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "5折以下免訂閱",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fOGpNNDFhaGFzcTByOEU3dk9MUjY0YlMxeE5HdlcwQVVWN3ZfRlU2UE1YZ2ZTN1J6ajBCN3daQ3pVb29HOVBzUmExYnQxZw?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     },
@@ -251,17 +262,6 @@
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "含運實算6折內",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEhaREVvdVBBNGZublAxcWV6VThFaUIyQjNsamMwdTZzUEtON2J0czNocHFEOXFnZHQyX055SjRzRDMwZzEwT05lRkhqd0NVMXFjRXFlaGNtbGhQVDJHd0tYM2tJLVkyWVhldHNjdGlodUVRUjlObUFNREtMbGdkRkFR?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
-      "name": "2026外送優惠碼》10月Foodpanda、Ubere",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54U1NmeDJoVlJXRHNOLUtTNmJVODRhdmhsSmdNLTEyS1VZYi1oVGlmaXFpNHpQZDQ1NF9NRzBoeGN3VG1LV1dRclFWTFQ1NFFleUE?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     }
@@ -338,80 +338,80 @@
   ],
   "news": [
     {
-      "id": "n_5498657761566686209",
+      "id": "n_7427652548796867552",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "05:30 更新",
-      "title": "法國重推未滿15歲社群禁令　擬最快明年4月實施",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675161",
-      "oneliner": "重點：法國重推未滿15歲社群禁令　擬最快明年4月實施",
+      "source": "Google焦點",
+      "time": "05:45 更新",
+      "title": "「台北以妳為榮！」陶晶瑩主持雙城被出征 蔣萬安發文讚交流生動又圓滿 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QaE9WUDZfVGs0NWR1VmVhemVKbWlqemV3N2gxTE0xWVprMlhEbUw3b2tfbGRjM2VFUUtuVC15NklLTkd2Mm9YZ3Q2WV94anpBcWFn0gFYQVVfeXFMUGJ2UHRuS0FwM2dPbHpMWGxLVkp0cHY1VU5HRmhBNnk0ZGFvN0ppSW5MVzl3QWhHNWhLR1Y3TGFSWFYzSXpuNE9nbXNWMGE1eVdWZVd5cElhSA?oc=5",
+      "oneliner": "重點：「台北以妳為榮！」陶晶瑩主持雙城被出征 蔣萬安發文讚交流生動又圓滿 - UDN",
       "bullets": [
-        "法國總統府今天表示，政府希望最快自明年4月1日起禁止未滿15歲青少年使用社群媒體，在總統馬克宏（Emmanuel Mac...",
+        "「台北以妳為榮！」陶晶瑩主持雙城被出征 蔣萬安發文讚交流生動又圓滿&nbsp;&nbsp;UDN唱和\"兩岸一家親\"? 蔣...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_5422882666617135178",
+      "id": "n_79417428649619410",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "05:30 更新",
-      "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675159",
-      "oneliner": "重點：造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+      "source": "Google焦點",
+      "time": "05:45 更新",
+      "title": "鄭盧定調 立委補選後再談總統選舉 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MDJSNWE5OEhUVmtaQXdxSldKVlVwczEwN2RoRTF0eElVOERzYXBpU2VpSmNhY01UYTRGcUQ0MWJlajJwM0Y5dm52NmkwNXY5bzNv0gFYQVVfeXFMTWVOTUhoZWhTYndERk9zUzVTQTM0Q1pWMXBCR3I3TmhZNnJjNDk3OVR0MGpNM09mY3lyeGFqNmRlYmNWbmRDVjNtX3o3WGt2a2owUmFLTC1Oag?oc=5",
+      "oneliner": "重點：鄭盧定調 立委補選後再談總統選舉 - UDN",
       "bullets": [
-        "當前碳市場因專案延遲而無法如期交付碳抵換額度屢見不鮮，但巴西碳移除新創公司Mombak逆勢宣布，比原定時程提前整整兩年，...",
+        "鄭盧定調 立委補選後再談總統選舉&nbsp;&nbsp;UDN黨團決議明年3月中前提總統參選人藍：制度不該因人而廢| 政...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_3179642525512032218",
+      "id": "n_6278325702921178849",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "05:30 更新",
-      "title": "桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5675160",
-      "oneliner": "重點：桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆",
+      "source": "Google焦點",
+      "time": "05:45 更新",
+      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
+      "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "bullets": [
-        "輝達曾是全球市值最高的公司，自執行長黃仁勳婚外情事件曝光後，輝達股價大幅下跌，市值不到10月時的一半，而黃仁勳的身家如今...",
+        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網川普真說「不支持賴清德」？矢板明夫拆...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_4688904451915898667",
+      "id": "n_219477128800038492",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "05:30 更新",
-      "title": "川普批「受政治控制」後 挪威國會無異議拔除諾貝爾和平獎委員會主席",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675138",
-      "oneliner": "重點：川普批「受政治控制」後 挪威國會無異議拔除諾貝爾和平獎委員會主席",
+      "source": "Google焦點",
+      "time": "05:45 更新",
+      "title": "農曆年前恐難普發1萬？賴清德說話了 - 東森新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85eU5kdHlpbloxUXQxNnRjRDl3NTh3TG9KbEZRbWJGeU9mWFp3Zl9vMjFuYnctVmdrRjA4dVBMYWNQQU0wby1RejBKS3JaWVVCemJ5T0Rkdw?oc=5",
+      "oneliner": "重點：農曆年前恐難普發1萬？賴清德說話了 - 東森新聞",
       "bullets": [
-        "在備受美國總統川普覬覦的諾貝爾和平獎經歷數週風波後，挪威國會16日正式表決撤換諾貝爾和平獎委員會主席弗里德內斯（Joer...",
+        "農曆年前恐難普發1萬？賴清德說話了&nbsp;&nbsp;東森新聞賴清德籲立院各黨團加快審查進度儘速通過總預算案| 政治...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2239242943865944062",
+      "id": "n_2183744590631338033",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "05:30 更新",
-      "title": "AI自主駭客入侵引爆隱憂！美4州控告美中AI巨頭強化高風險模型安全",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675144",
-      "oneliner": "重點：AI自主駭客入侵引爆隱憂！美4州控告美中AI巨頭強化高風險模型安全",
+      "source": "Google焦點",
+      "time": "05:45 更新",
+      "title": "入冬最強冷空氣來了？吳德榮：最低溫跌破8度 可能成首波冷氣團 | 天氣預報 | 生活 - NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlWmVSaXNBaks1dzBQajNPenlra3czYlBzdGx5c3JUS0ZCTlp5dzdPZktyX1g0QU9yODlPWGxCQmtEbzQwbDhZOUpOTE8?oc=5",
+      "oneliner": "重點：入冬最強冷空氣來了？吳德榮：最低溫跌破8度 可能成首波冷氣團 | 天氣預報 | 生活 - NOWnews今日新聞",
       "bullets": [
-        "美國羅德島州、肯塔基州、新罕布夏州與新墨西哥州16日聯手提起訴訟，指控美國和中國等多個人工智慧（AI）業者明知故犯地研發...",
+        "入冬最強冷空氣來了？吳德榮：最低溫跌破8度 可能成首波冷氣團 | 天氣預報 | 生活&nbsp;&nbsp;NOWnew...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_6484434993733329105",
+      "id": "n_8096378575543226213",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "05:30 更新",
-      "title": "川普將G20辦成個人排場秀 盟友另覓出路 英法領袖晚宴早退",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675133",
-      "oneliner": "重點：川普將G20辦成個人排場秀 盟友另覓出路 英法領袖晚宴早退",
+      "source": "Google焦點",
+      "time": "05:45 更新",
+      "title": "汪志冰羈押禁見！7連霸就職前夕翻車　17年「涉詐1100萬助理費」 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EaUJTc3hLM1RiZzNVTkRIVW16UWtocmhpOER5U3A1V0Vmekl0N0I4U09SZVlxaGNMcGFacFE3bTlPYWxqREYxbNIBTEFVX3lxTE1GUk1nVHVXbHNRd1BneVRYOWVCbmVlcEVKZlRtYU43M3F3RkhCMFRkVW4tUzBWTnlLeThSMGFSV19WVDg2WkgzbzhrUEo?oc=5",
+      "oneliner": "重點：汪志冰羈押禁見！7連霸就職前夕翻車　17年「涉詐1100萬助理費」 - 三立新聞",
       "bullets": [
-        "20國集團（G20）峰會15日的議程原定開場近1小時後，美國總統川普仍在佛州多羅（Doral）高爾夫度假村，展示複刻版白...",
+        "汪志冰羈押禁見！7連霸就職前夕翻車 17年「涉詐1100萬助理費」&nbsp;&nbsp;三立新聞汪志冰涉詐領助理費11...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
