@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 15:30:04",
+  "updated_at": "2026-12-16 15:45:04",
   "stocks": [
     {
       "code": "2883",
@@ -60,10 +60,10 @@
   ],
   "news": [
     {
-      "id": "n_8228380062570982593",
+      "id": "n_5214530894412112909",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "15:30 更新",
+      "time": "15:45 更新",
       "title": "陶晶瑩主持雙城論壇挨轟！ 沈玉琳挺同行：錢到位我們就去了 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNWnZxSFRyZUl3Y09CUzdDOXBrSFBhSWFJX0U3NG40dUV6cDJUT0RNcm8zdGJWY3d4RFNMbWRGU2dwSTRHRmNoU05jd1hva2FTZ0NHWE12WU1wM2VBdmNSTkFTS0ZaOFNEbzI5eFczRDlmOVRrU21oSU5SUXcydlpxVlk4bjBySG41Mi1lMmJMMkczLXRDYjEzVEE4QTJWZmdjblpEcjJrWk1fUmNFS0I2T2tNNzRnekFkTmlVUWxEV1pNVDFzcVZBajZJTkpvY0FPR3U0bVQ4dV9qWUpNcHBzZGZoZlpZMWtVZlJLRnpNMEJEZzJrVzZaZTFKcWJ0X1UxTGQ1dFZvclg3RGo2dl90dl9pVmlKbnY2REhmcFlRVUpyUWFIczI4WUtnQ253d1NScDN4dC01MGJpOVdaeU11R040YmYwN3B1WFV5bFllMmlGczd3UHBvMzBjaDJHVFpVYy1fRTd0bnlQX1FxczI3ZkRXX0VtMHdaLVhMWVptWXJ4QQ?oc=5",
       "oneliner": "重點：陶晶瑩主持雙城論壇挨轟！ 沈玉琳挺同行：錢到位我們就去了 - Yahoo新聞",
@@ -73,67 +73,67 @@
       ]
     },
     {
-      "id": "n_2578212803563811602",
+      "id": "n_4799603850406677695",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "15:30 更新",
-      "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
-      "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
-      "bullets": [
-        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA國民黨北市議員汪志冰慘了！涉詐...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_8757615073563346711",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "15:30 更新",
-      "title": "沈伯洋直播「抖內飆破350萬」太狂！律師見驚人1幕：一句話沒講進帳70萬 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9XSTZLbUJQVHFwMV9BbTJtNTd0SFpiaGFRNWc5RHFMbGZrWmM2UXZXSkotUWhlelZQbldlTTN2Z25vSl94NFhnedIBTEFVX3lxTE9IX3FIamcyZjBKV0RKUndJNkp2eWtDcjNFTmdrc1B6MVhJRjlGY1JSNTRsdEJCampKU2hHRzZzNk5UMjlTbGNJdkZhTXU?oc=5",
-      "oneliner": "重點：沈伯洋直播「抖內飆破350萬」太狂！律師見驚人1幕：一句話沒講進帳70萬 - 三立新聞",
-      "bullets": [
-        "沈伯洋直播「抖內飆破350萬」太狂！律師見驚人1幕：一句話沒講進帳70萬&nbsp;&nbsp;三立新聞沈伯洋敗選為何直...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_8324037043029369264",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "15:30 更新",
-      "title": "備戰2028攤開來談！鄭麗文今中常會後奔台中會盧秀燕 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TRjlLZzBDTEM1aEpCZVJJNjRKZ3JyVWpIVDFabXQ4NVhZU0hhV1BnMm9xem1RMnJVZzZ4YVdkRHRoZkpIUVZsOXpzQTdLNzFsdFBB0gFYQVVfeXFMUDI4QTVQWjlLRjNNNFNITjk0dE1zZ01RN2FYeGp4OUI3RWk5QlVXNVRUelRidzY3UHJfT0RHb1lpbnNYLVlMeXV4RUVzajhza1JXV2lFYWNPRA?oc=5",
-      "oneliner": "重點：備戰2028攤開來談！鄭麗文今中常會後奔台中會盧秀燕 - udn",
-      "bullets": [
-        "備戰2028攤開來談！鄭麗文今中常會後奔台中會盧秀燕&nbsp;&nbsp;udn鄭麗文中常會後赴台中會盧秀燕兩人將討論...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_6861673142756009288",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "15:30 更新",
-      "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
-      "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
-      "bullets": [
-        "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過&nbsp;&nbsp;udnG20峰會落幕：俄烏戰爭、黃仁勳...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_7225387995807417897",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "15:30 更新",
+      "time": "15:45 更新",
       "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
       "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "bullets": [
-        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網川習「私人晚宴」閉門密談？川普認黃仁...",
+        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網川習四會後 新華社：川普「不支持台灣...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_3401510536349336991",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "15:45 更新",
+      "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
+      "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
+      "bullets": [
+        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA涉詐助理費近2千萬 北市資深議...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_4837123143670873733",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "15:45 更新",
+      "title": "小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wUVViZThicnhOZUYydUlNZEZubUliQjJ3d2NVRjZvYTAwZlZYSVVfa3VWRW9weWdWUzdSV2dzXzhSdlZ6VVJUONIBTEFVX3lxTE5Xald4M2ZycG01ZUVhRC1xSW5MVVZZaFFtdjlQcFFBOUFpOHBaN3hPU2Vxd3liZEFvaWJ5RldXS3lsY0ZhVzk5Q3VqZDc?oc=5",
+      "oneliner": "重點：小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」 - 三立新聞",
+      "bullets": [
+        "小水滴狂刷留言！沈伯洋直播45分鐘 吸16.3萬人觀看「抖內破270萬」&nbsp;&nbsp;三立新聞沈伯洋直播突出事...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_135592079624831786",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "15:45 更新",
+      "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
+      "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
+      "bullets": [
+        "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過&nbsp;&nbsp;UDNG20峰會落幕：俄烏戰爭、黃仁勳...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_5918246171830079635",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "15:45 更新",
+      "title": "普發1萬預算先行動支？財政部、主計總處這樣回應 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93cVV5a2ExYndrSzRPQWktQkVRSmdOTVNHUk02S2hmbkxNYTZuM3FOUE41cFZWUGdJV3RCNVRxZ1BhdnlPbnhXUENzZjQ0X25nRlFLdXF2eHJRXzJEZF9V0gFkQVVfeXFMUE1VWmpvd19EQXhkREdZdGZhYlJpYUZhc2wwVnBlVzcyNHZ3RGhnR1JhQ3llWHBEbTdkRnFBNWx5MG5BMUljdWtpVkxzZTFlZko3RFFvaHNneU41d1kzX1ZqRWlDMg?oc=5",
+      "oneliner": "重點：普發1萬預算先行動支？財政部、主計總處這樣回應 - 自由財經",
+      "bullets": [
+        "普發1萬預算先行動支？財政部、主計總處這樣回應&nbsp;&nbsp;自由財經普發一萬元能先發？藍委提2357億元預算先...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
