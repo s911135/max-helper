@@ -1,39 +1,48 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-Hant-TW">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>MaX 隨身情報站</title>
-  <link rel="stylesheet" href="./style.css" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>MaX 隨身情報站 v0.0.12</title>
+<link rel="stylesheet" href="./style.css?v=12" />
 </head>
 <body>
-  <div id="login-screen">
-    <div class="login-box">
-      <h1>MaX 隨身情報站</h1>
-      <p>請輸入通行碼（本機將永久記憶登入狀態）</p>
-      <input type="password" id="pass-input" class="login-input" placeholder="••••" onkeydown="if(event.key==='Enter') handleLogin()" />
-      <button class="btn-primary" onclick="handleLogin()">進入系統</button>
-      <div class="login-err" id="login-err"></div>
-    </div>
-  </div>
-  <header>
-    <div class="header-top">
-      <div class="brand">MaX 情報站 <span class="badge" id="role-badge">訪客模式</span></div>
-      <div class="meta-bar"><span id="updated-at">載入中...</span><button class="logout-btn" onclick="handleLogout()">登出</button></div>
-    </div>
-    <nav class="tabs">
-      <button class="tab-btn active" onclick="switchTab(0)">📰 要聞速讀</button>
-      <button class="tab-btn" onclick="switchTab(1)">🎁 每日優惠</button>
-      <button class="tab-btn" onclick="switchTab(2)">📈 市場觀察</button>
-      <button class="tab-btn owner-only" style="display:none;" onclick="switchTab(3)">🤖 私人助手</button>
-    </nav>
-  </header>
-  <main>
-    <section class="page active" id="page-0"><div class="section-title"><span>台灣最新要聞（AI 白話摘要）</span></div><div id="news-list"></div></section>
-    <section class="page" id="page-1"><div class="section-title"><span>每日生活優惠與限免情報</span></div><div class="card"><div class="news-title">咖啡與超商隨買跨店取</div><div class="news-bullets"><li>每週一超商咖啡買一送一與寄杯優惠彙整區塊。</li></div></div><div class="card"><div class="news-title">限時免費 App 與遊戲情報</div><div class="news-bullets"><li>Epic Games 每週四 23:00 限免遊戲與 App Store 限時免費提醒。</li></div></div></section>
-    <section class="page" id="page-2"><div class="section-title"><span>自選觀察清單（延遲/盤後報價）</span></div><div class="card" id="stock-list">載入報價中...</div></section>
-    <section class="page" id="page-3"><div class="section-title"><span>MaX 私人 AI 隨身助手</span></div><div class="ai-setup"><div>🔑 <b>瀏覽器本機金鑰</b>（僅存於此裝置）：</div><div class="ai-input-row"><input type="password" id="gemini-key-input" class="ai-input" placeholder="貼上 AIza... 金鑰並按儲存" /><button class="btn-sm" onclick="saveApiKey()">儲存</button></div></div><div class="chat-box" id="chat-box"><div class="msg ai">嗨！貼上一次你的 Google API 金鑰並按儲存，之後重整網頁也會自動記住！</div></div><div class="ai-input-row"><input type="text" id="chat-input" class="ai-input" placeholder="輸入問題..." onkeydown="if(event.key==='Enter') sendChat()" /><button class="btn-sm" onclick="sendChat()">送出</button></div></section>
-  </main>
-  <script src="./app.js"></script>
-</body>
-</html>
+<div id="login-screen"><div class="login-box">
+<h1>MaX 隨身情報站</h1>
+<p>請輸入通行碼（本機將永久記憶登入狀態）</p>
+<input type="password" id="pass-input" class="login-input" placeholder="••••" onkeydown="if(event.key==='Enter') handleLogin()" />
+<button class="btn-primary" onclick="handleLogin()">進入系統</button>
+<div class="login-err" id="login-err"></div>
+</div></div>
+<header><div class="header-top">
+<div class="brand">MaX 情報站</div>
+<div class="meta-bar"><span id="updated-at">載入中...</span><button class="logout-btn" onclick="handleLogout()">登出</button></div>
+</div>
+<nav class="tabs" id="nav-tabs">
+<button class="tab-btn active" onclick="switchTab(0)"><span class="tab-ico">📰</span><span>要聞速讀</span></button>
+<button class="tab-btn" onclick="switchTab(1)"><span class="tab-ico">🎁</span><span>每日優惠</span></button>
+<button class="tab-btn" onclick="switchTab(2)"><span class="tab-ico">📈</span><span>市場觀察</span></button>
+<button class="tab-btn owner-only" style="display:none;" onclick="switchTab(3)"><span class="tab-ico">🤖</span><span>私人助手</span></button>
+</nav></header>
+<main>
+<section class="page active" id="page-0"><div class="section-title"><span>台灣最新要聞（AI 白話摘要）</span></div><div id="news-list"></div></section>
+<section class="page" id="page-1"><div class="section-title"><span>每日生活優惠與限免情報</span></div><div class="card"><div class="news-title">超商咖啡與限免情報區</div><div class="news-bullets"><li>每週一超商咖啡買一送一與 Epic Games 限免提醒。</li></div></div></section>
+<section class="page" id="page-2">
+<div class="section-title"><span>大盤關鍵指標</span></div>
+<div class="market-grid"><div class="m-box"><div class="m-name">加權指數</div><div class="m-val" id="idx-twii">--</div><div class="m-chg" id="idx-twii-chg">等待更新</div></div><div class="m-box"><div class="m-name">櫃買指數</div><div class="m-val" id="idx-otc">--</div><div class="m-chg" id="idx-otc-chg">等待更新</div></div><div class="m-box"><div class="m-name">台指期</div><div class="m-val" id="idx-txf">--</div><div class="m-chg" id="idx-txf-chg">等待更新</div></div></div>
+<div class="section-title"><span>自選觀察清單（上限 10 檔）</span><span id="stock-count" style="font-size:12px;color:var(--muted);">0 / 10</span></div>
+<div class="add-stock-bar"><input type="text" id="new-stock-code" class="ai-input" placeholder="輸入代號（如 2330）" maxlength="6" onkeydown="if(event.key==='Enter') addCustomStock()" /><input type="text" id="new-stock-name" class="ai-input" placeholder="名稱（選填）" maxlength="10" onkeydown="if(event.key==='Enter') addCustomStock()" /><button class="btn-sm" onclick="addCustomStock()">＋新增</button></div>
+<div class="card" id="stock-list">載入報價中...</div></section>
+<section class="page" id="page-3">
+<div class="section-title"><span>MaX 私人 AI 隨身助手</span><span class="status-dot">● 連線就緒</span></div>
+<details class="ai-setup" open><summary style="cursor:pointer;font-weight:700;color:var(--accent);">⚙️ 金鑰與核心記憶設定（點此收合）</summary>
+<div style="margin-top:10px;"><div style="font-size:12px;color:var(--muted);margin-bottom:4px;">1. Google API 金鑰（僅存於本機）：</div>
+<div class="ai-input-row"><input type="password" id="gemini-key-input" class="ai-input" placeholder="貼上 AIza... 金鑰並按儲存" /><button class="btn-sm" onclick="saveApiKey()">儲存</button></div>
+<div style="font-size:12px;color:var(--muted);margin:10px 0 4px;">2. 私人助手核心記憶（自動帶入每次對話）：</div>
+<textarea id="core-memory-input" class="core-textarea" rows="3"></textarea>
+<div style="display:flex;gap:8px;margin-top:6px;"><button class="btn-sm" onclick="saveCoreMemory()">儲存核心記憶</button><button class="btn-outline" onclick="copyCoreMemory()">一鍵複製核心</button></div></div></details>
+<div class="chat-box" id="chat-box"><div class="msg ai">嗨！我已載入你的核心記憶與最新盤面資料，有什麼隨時問我！</div></div>
+<div class="ai-input-row"><input type="text" id="chat-input" class="ai-input" placeholder="輸入問題..." onkeydown="if(event.key==='Enter') sendChat()" /><button class="btn-sm" onclick="sendChat()">送出</button></div>
+</section></main>
+<script src="./app.js?v=12"></script>
+</body></html>
