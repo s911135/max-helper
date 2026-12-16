@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:45:05",
+  "updated_at": "2026-12-17 07:00:06",
   "deals": [
     {
       "store": "全聯",
@@ -81,6 +81,17 @@
     {
       "store": "7-11",
       "cat": "cvs",
+      "name": "2026 本週咖啡優惠懶人包（12/14～12/20）：",
+      "unit_price": 4.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2a1UxNmlpQXBsWXI4YWplRm45U0FEZFRrT0dTVlFKaWd5ZGtMb1lraGZYV0FUa01qVHA2ODRqbTZUOEJLN2JiSXFrT2E?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $4.8 / 件"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
       "name": "7-11咖啡買一送一！可寄杯拿鐵買12送6 全家2顆茶葉",
       "unit_price": 18.5,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
@@ -88,17 +99,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QYk11eFFlb2dNdVJmNEVodUFHU3N5bEVfaUM3NXFzRWFjOWhZQVJXMWJLOVMwMGRmRktwVmkwSll1WkNZdEhmaUhVMlA?oc=5",
       "is_atl": true,
       "price_text": "均價 $18.5 / 件"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "本週咖啡優惠＆新品懶人包！星巴克買一送一、麻古茶坊首度賣",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1Y5bzh4dHV3akFWUlBYa0NrSXFFcUEtcnpzOUNWWW94eG1jM2pkdzhFNXVvRTRXZlBDZHFHcGZaZ1Y1aGw3WUZOaUtZM3d4V191cUFpcHhkNl9zbWlPNUxJM05hQzVfRUJrcURYZU9LdDFfSjBreER6ZXRUZmt2S0R1OC0tckFhYXhiZEcyeC1RbENJdFNBQ1BJeFcxUDVtMjBGbzVLWmtTYjBsUUNMU2hGVHR4VnEtZVBsejkwTDBVb3c?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
     },
     {
       "store": "全家",
@@ -211,17 +211,6 @@
       "price_text": "門市/活動半價起"
     },
     {
-      "store": "台中/苗栗",
-      "cat": "local",
-      "name": "星巴克咖啡買一送一！單杯不到70元，「1縣市」新門市贈品",
-      "unit_price": 35.0,
-      "pay_tag": "門市現折價",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hVW8yZW5ZSVBhbk5ZSkV1X2kta0dORWxVcUNXTlVVTTFZQ2FlRDlaWjZweXVTbk1zZXJEVEZyNFZaaFFxdHFELWp4a0tXQ2Qz?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $35.0 / 件"
-    },
-    {
       "store": "7-11",
       "cat": "cvs",
       "name": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2",
@@ -257,11 +246,22 @@
     {
       "store": "Uber Eats",
       "cat": "delivery",
+      "name": "10月外送優惠懶人包！foodpanda、Uber Ea",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "含運實算6折內",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEhaREVvdVBBNGZublAxcWV6VThFaUIyQjNsamMwdTZzUEtON2J0czNocHFEOXFnZHQyX055SjRzRDMwZzEwT05lRkhqd0NVMXFjRXFlaGNtbGhQVDJHd0tYM2tJLVkyWVhldHNjdGlodUVRUjlObUFNREtMbGdkRkFR?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "Uber Eats",
+      "cat": "delivery",
       "name": "2026外送優惠碼》10月Foodpanda、Ubere",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54U1NmeDJoVlJXRHNOLUtTNmJVODRhdmhsSmdNLTEyS1VZYi1oVGlmaXFpNHpQZDQ1NF9NRzBoeGN3VG1LV1dRclFWTFQ1NFFleUE?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     }
@@ -338,87 +338,86 @@
   ],
   "news": [
     {
-      "id": "n_5775044699815989006",
+      "id": "n_8841842036546802218",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:45 更新",
+      "time": "07:00 更新",
       "title": "鄭盧定調 立委補選後再談總統選舉 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MDJSNWE5OEhUVmtaQXdxSldKVlVwczEwN2RoRTF0eElVOERzYXBpU2VpSmNhY01UYTRGcUQ0MWJlajJwM0Y5dm52NmkwNXY5bzNv0gFYQVVfeXFMTWVOTUhoZWhTYndERk9zUzVTQTM0Q1pWMXBCR3I3TmhZNnJjNDk3OVR0MGpNM09mY3lyeGFqNmRlYmNWbmRDVjNtX3o3WGt2a2owUmFLTC1Oag?oc=5",
-      "oneliner": "藍營打算等立委補選完，明年3月中再推總統人選啦！",
+      "oneliner": "國民黨內定調先拚立委補選，總統人選明年3月中再談！",
       "bullets": [
-        "國民黨團拍板決定，總統候選人提名時程延到立委補選結束後。",
-        "強調黨內制度不能因人而異，要展現最大誠意談藍白合。",
-        "外界也很好奇其他人選的動向，像是黨內天王們下一步怎麼走。"
+        "藍營黨團決議明年3月中旬前提名總統參選人。",
+        "強調制度不能因人而廢，要展現誠意談藍白合。",
+        "黨內對選戰布局各有看法，時間點成焦點。"
       ]
     },
     {
-      "id": "n_8565533274120206241",
+      "id": "n_5939711023207513614",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:45 更新",
+      "time": "07:00 更新",
       "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
-      "oneliner": "陶晶瑩主持雙城論壇被罵翻，蔣萬安跳出來力挺。",
+      "oneliner": "陶晶瑩主持雙城論壇被網友出征，蔣萬安跳出來力挺！",
       "bullets": [
-        "陶晶瑩幫忙主持雙城論壇引發網友出征，蔣萬安公開表示非常不認同。",
-        "蔣萬安在論壇上喊出台北是移民大本營，也提到兩岸對峙有減少。",
-        "上海副市長盧山已經結束行程搭機回上海，論壇順利落幕。"
+        "蔣萬安公開表示非常不認同網路攻擊與出征行為。",
+        "雙城論壇這次順利落幕，上海副市長已搭機返中。",
+        "蔣萬安在論壇中喊出台北是移民大本營掀討論。"
       ]
     },
     {
-      "id": "n_1768024190106906548",
+      "id": "n_8285629762674669985",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:45 更新",
+      "time": "07:00 更新",
+      "title": "政治獻金案柯文哲抗罰240萬 律師團聲請「停止訴訟」被監院冷嗆 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tSGdvb1g4X3VUdUxIZEFNZXVYbm5MWlZJOHhrMUI2ckNaQ1dhS1g3c3AzMWU3MlRQMWxwcVdHMjRYVmpIci1SSHBMLWNNd3ZkbXdiZXJLU3U5V094ekVEYzNDY3dYaUhELXfSAW9BVV95cUxQMFdKUlpCZFFxeTdSWkY2THBRVWNrNHgyaVlIRFp6MEZrYmRFLXNlU2lrODJET29WMG95Uk05bjUxbFVvbkVJNEVQQnB6RFB4RDJWTGtsOU01cVZSdUhselN2M09WdzJCeklqMUtjcVk?oc=5",
+      "oneliner": "柯文哲政治獻金案想暫停訴訟，被監察院直接冷處理！",
+      "bullets": [
+        "柯文哲針對挨罰240萬元提出抗罰行動。",
+        "律師團向監察院聲請停止訴訟遭冷嗆應對。",
+        "相關政治獻金爭議後續發展備受各界關注。"
+      ]
+    },
+    {
+      "id": "n_5088640288885565956",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "07:00 更新",
       "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "川習會談完說好要合作，陸方傳出川普想賣更多晶片給大陸。",
+      "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "bullets": [
-        "川習晚宴達成合作共識，陸媒宣稱川普願意賣晶片給對岸。",
-        "陸委會痛批中共藉著國際場合，故意操作對台灣不利的錯誤說詞。",
-        "專家分析陸方的說話技巧，認為背後其實是在針對2028大選做文章。"
+        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網川習4會外交部：北京誤導國際有關美國...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_7392432576303607567",
+      "id": "n_7292935400778755442",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:45 更新",
-      "title": "白營要台北大學「限期給沈伯洋研究資料」 本人反擊：藍白拒交「真雙標」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQWHFZNHY4eVk4RHJOdlBiWjNKRDZ2YWpkNUMzdWFOMmNjVmRpM291WTk5eU9JaHpZb2g3bkx1OHpEdWp1RFE0b01pOWtEa2RYZkFkcnpxYy1Pa2laUDg0S2NSdmdSWDJBTnJJOW1GQm81QUJqNUxsbXEzMUlXcTVKZlVrWUJIaUU3V2VpUlE5cGlpNFZfTkRKUGl3Zk9ERlQ2OVdWNVhnQTAxdTJ4VUNqd2VObEozelh5RHV0TFl5SVEzUk9MZWlHa1A3YkRSSXc4VWsyZTJsZXVHV1h4M2VQRUZiSDluaWtmbGpRNUZMQTFGcEtBUEdZcER3S3NaNnViX3VEa2RRR2dZR04tSlVNdGV0VkNzRVNnV0NYRlR3cWR2OWdSbGdlQUdoWjYtUkduLWtHcy1scVF5MzFmTGQyYVpvelZtNGVPNzhER1NvbFh4RzBURmNHanJvZ0g4MExVcUtuVVF2RmVMMlVzZUlqUVR3R0VaYnBsaGN2aWNfQlFTTzVQTEV2cXBlWG1IbEFVd2lCdl9FX1BrTFV6Y3M1SXFUaUZzb2Fx?oc=5",
-      "oneliner": "民眾黨叫北大交出沈伯洋資料，沈反酸白營自己拒交超雙標。",
-      "bullets": [
-        "民眾黨團發函要求台北大學限期交出沈伯洋的兼職與研究資料。",
-        "沈伯洋高EQ反擊，質疑對方連自己黨內的兼職資料都不敢交卻查他學術紀錄。",
-        "民眾黨則反問如果沒問題幹嘛怕查，雙方隔空互槓火藥味十足。"
-      ]
-    },
-    {
-      "id": "n_8933168164282902289",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "06:45 更新",
+      "time": "07:00 更新",
       "title": "入冬最強冷空氣來了？吳德榮：最低溫跌破8度 可能成首波冷氣團 | 天氣預報 | 生活 - NOWnews今日新聞",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlWmVSaXNBaks1dzBQajNPenlra3czYlBzdGx5c3JUS0ZCTlp5dzdPZktyX1g0QU9yODlPWGxCQmtEbzQwbDhZOUpOTE8?oc=5",
-      "oneliner": "入冬最強冷空氣這週末報到，苗栗以北低溫恐跌破8度！",
+      "oneliner": "入冬最強冷空氣準備報到！專家示警低溫可能跌破8度。",
       "bullets": [
-        "專家吳德榮提醒，這波可能是今年入冬首波大陸冷氣團。",
-        "最冷的時間點落在週日到下週清晨，平地低溫可能掉到8度左右。",
-        "這週末水氣會增加，如果氣溫夠低，高山地區有機會看見下雪。"
+        "週末將迎來入冬首波大陸冷氣團，全台明顯變天。",
+        "週日苗栗以北低溫恐跌破8度，最冷時段曝光。",
+        "這兩天高山地區氣溫驟降，有機會迎來入冬初雪。"
       ]
     },
     {
-      "id": "n_5899438027975420699",
+      "id": "n_4762762064683273423",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "06:45 更新",
+      "time": "07:00 更新",
       "title": "2027起教召改每年1召、每次14天 各項實施細節一次看 - 公視新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TNUE0VnU0dDFnbWtLZFRKSTlFbTYweEhvZmotcXV2RUdBTVBZaWxmRjM4VEZOM0x1cnlKWFlCY1BHUzJkQzVLb2xNVEhERHc?oc=5",
-      "oneliner": "國防部拍板！2027年起教召改為年年抽、每次當14天兵。",
+      "oneliner": "國防部拍板！2027年起教召改為每年1次、每次14天。",
       "bullets": [
-        "國防部證實從2027年開始，教召制度將調整為每年都要去、一次14天。",
-        "國防部也同步證實，台積電員工因為特殊考量，平時可以免除教召。",
-        "新制一出引發各界熱議，有人支持強化戰力，也有人擔心勞民傷財。"
+        "國防部公布教召新制細節，引發各界正反熱議。",
+        "官方證實台積電員工平時享有免教召的規定。",
+        "在野黨痛批新制勞民傷財，朝野持續交鋒。"
       ]
     }
   ]
