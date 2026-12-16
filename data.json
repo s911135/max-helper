@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-16 12:45:05",
+  "updated_at": "2026-12-16 13:00:05",
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 26.3,
-      "change_text": "▼ 0.65 (2.41%)",
+      "price": 26.35,
+      "change_text": "▼ 0.6 (2.22%)",
       "trend": "down",
-      "volume": 80319
+      "volume": 83349
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 86.0,
-      "change_text": "▲ 1.0 (1.17%)",
+      "price": 86.45,
+      "change_text": "▲ 1.45 (1.7%)",
       "trend": "up",
-      "volume": 230816
+      "volume": 239009
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 31.39,
-      "change_text": "▲ 0.59 (1.91%)",
+      "price": 31.48,
+      "change_text": "▲ 0.68 (2.2%)",
       "trend": "up",
-      "volume": 10646
+      "volume": 11077
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 12.7,
-      "change_text": "▲ 0.19 (1.51%)",
+      "price": 12.75,
+      "change_text": "▲ 0.24 (1.91%)",
       "trend": "up",
-      "volume": 197108
+      "volume": 202035
     },
     {
       "code": "1802",
       "name": "台玻",
-      "price": 53.9,
-      "change_text": "▼ 0.2 (0.36%)",
+      "price": 53.8,
+      "change_text": "▼ 0.3 (0.55%)",
       "trend": "down",
-      "volume": 176855
+      "volume": 180541
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 160.5,
-      "change_text": "▲ 12.5 (8.44%)",
+      "price": 159.5,
+      "change_text": "▲ 11.5 (7.77%)",
       "trend": "up",
-      "volume": 35700
+      "volume": 37500
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 493.0,
-      "change_text": "▲ 9.5 (1.96%)",
+      "price": 499.5,
+      "change_text": "▲ 16.0 (3.3%)",
       "trend": "up",
-      "volume": 6313
+      "volume": 6604
     }
   ],
   "news": [
     {
-      "id": "n_2108470625058367396",
+      "id": "n_9041973976581181981",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:45 更新",
+      "time": "13:00 更新",
       "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
       "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
@@ -73,10 +73,10 @@
       ]
     },
     {
-      "id": "n_493268630023295336",
+      "id": "n_2110418930034781588",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:45 更新",
+      "time": "13:00 更新",
       "title": "影／破天荒接下雙城論壇主持棒…陶晶瑩曝原因：資深台北市民身分參與 - udn",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lWkFTREEzQ015NVM1UXRwczJEbUdVTEcySmVFN29ua0RwbGxJaG5KdG5QTnV2QjA3RVkxUU9xMkVvT2F6NzVQMUVuN0NvTUxTZmMw0gFYQVVfeXFMUDNFR0RHNkp0TlZWbFB0NGpDUkFQVk5yY2lTR3RjaC16VXlJN2lZWEpfbXFjVFdNQlYzYUFiZkNBNW9oWHRvYjN1OFN5Rm5CNTEzeFdzNU5pVQ?oc=5",
       "oneliner": "重點：影／破天荒接下雙城論壇主持棒…陶晶瑩曝原因：資深台北市民身分參與 - udn",
@@ -86,23 +86,23 @@
       ]
     },
     {
-      "id": "n_17628006355481826",
+      "id": "n_8252041330703073891",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:45 更新",
-      "title": "G20首日交鋒 川普宣揚關稅、讚台積 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZXNGQlpjTFVNSTh6aHhzLWVIS1ducF9MYVd5elRmRml5NUtUWjJIZHRfMUFiSlZaRXRSMFNUTmpZaXJCelFhdVUxdEo5YndESVVPSW02WnVwWVQ3NHRfMjhMTjZQSV9XUzRNTV9oZ0YtSnB5STF3Nkp4ekF5dFJIR2lkYncwLVpydHZrVlhheWVTeTdRcHRHdGV4N0pna0ZKTlBzQ2FTZkhrUllNalVDQk9DUl9rbGpPU2pIWTZZUmZEX3dRZVhFSTJJWVBfeExhUHRaclJQT2RYcGRfb0ZqVVlKZ0RPbThUejMyaEE5M1paMnBBMlE?oc=5",
-      "oneliner": "重點：G20首日交鋒 川普宣揚關稅、讚台積 - Yahoo新聞",
+      "time": "13:00 更新",
+      "title": "川普、習近平G20場邊晚宴 為時2個半小時後結束 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPb0pVWGs0TU1mTWdqWHJ3RXowcTV0bHJxc0YxYkQwYzVmSmIxNGViVTZDNzAzMGk1b3lRYnY2ZTZkX0N5Nk1QLWNtNEo0QmNmSEhWMFFVWk4tcDIzdG1EejZPdkctbEZGaXpXUE50WWVWdU03ei0zQjdxVXZNakpUVFZfUzVoY2haV1ZXNnM1amtrbGVjUjE3S2N6RW8wa0J1RzY0VU1CZ2pqbXZyTUIzbk9ydms1UnkwbHFFU0NYanpnU1kycWZCcmlHdHVjYjhqYk5YWVA3LVVaUlJ5TzBpZnZWWGt0UXFOeVhFRHdMOWVDa0hWYjhicF9tWFhfdEtXOTlnd0Zub1FOQzliaWdHRld4WXFLRGdIXzdLSWRoUS1XRi0yMmVzMUlDSEFWWno0akpZancxc0VVcGRTTGc?oc=5",
+      "oneliner": "重點：川普、習近平G20場邊晚宴 為時2個半小時後結束 - Yahoo新聞",
       "bullets": [
-        "G20首日交鋒 川普宣揚關稅、讚台積&nbsp;&nbsp;Yahoo新聞川普、習近平G20場邊晚宴 為時2個半小時後結...",
+        "川普、習近平G20場邊晚宴 為時2個半小時後結束&nbsp;&nbsp;Yahoo新聞川習晚宴2.5小時落幕 AI護欄、...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_8341804171004586197",
+      "id": "n_968075633866286508",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:45 更新",
+      "time": "13:00 更新",
       "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
       "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - udn",
@@ -112,10 +112,10 @@
       ]
     },
     {
-      "id": "n_8767700623562898333",
+      "id": "n_2095611039463694129",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:45 更新",
+      "time": "13:00 更新",
       "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
       "oneliner": "重點：首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - udn",
@@ -125,15 +125,15 @@
       ]
     },
     {
-      "id": "n_6960925251023885567",
+      "id": "n_7700637494998419255",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "12:45 更新",
-      "title": "川普稱跳探戈需要兩人！澤倫斯基「願下台」換俄烏和平 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pYVlyN2t0Y0pOcGhTQVhYNUd4ZmV3Qk1nY2pyMlhrMWVtc01hRDd6dzd1cmVadUdqYk9BNEJXRFRKUmFrZ3htRDRuM1Q3ZU0?oc=5",
-      "oneliner": "重點：川普稱跳探戈需要兩人！澤倫斯基「願下台」換俄烏和平 - 鉅亨網",
+      "time": "13:00 更新",
+      "title": "沈伯洋直播衝破350萬抖內！聊天室卡爆　一票網跑到「隔壁台大聊」 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pSkpPX0F5TVFKRFVtN0w0U2UzTHVaNTkzXzVPamxWMEVpeTB0bEZCZlFuQWFKMDdZNzBHbzV2eWctTG5Da2M2QtIBTEFVX3lxTE91SGl5QlZuSTllM25HVEdleURaZXZoc1NyS3pfckduT1lTdFpySm02bVRqV3cyQllUTlQxcmdLdVg4U1V6NWJPUTJta2w?oc=5",
+      "oneliner": "重點：沈伯洋直播衝破350萬抖內！聊天室卡爆　一票網跑到「隔壁台大聊」 - 三立新聞",
       "bullets": [
-        "川普稱跳探戈需要兩人！澤倫斯基「願下台」換俄烏和平&nbsp;&nbsp;鉅亨網澤倫斯基表態「願為和平下台」 川普順勢逼...",
+        "沈伯洋直播衝破350萬抖內！聊天室卡爆 一票網跑到「隔壁台大聊」&nbsp;&nbsp;三立新聞直播抖內又衝350萬元！...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
