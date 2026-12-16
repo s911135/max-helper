@@ -1,139 +1,139 @@
 {
-  "updated_at": "2026-12-16 10:30:05",
+  "updated_at": "2026-12-16 10:45:05",
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 24.75,
-      "change_text": "▼ 2.2 (8.16%)",
+      "price": 25.15,
+      "change_text": "▼ 1.8 (6.67%)",
       "trend": "down",
-      "volume": 46259
+      "volume": 49069
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 83.65,
-      "change_text": "▼ 1.35 (1.58%)",
+      "price": 84.05,
+      "change_text": "▼ 0.95 (1.11%)",
       "trend": "down",
-      "volume": 151149
+      "volume": 157121
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 30.29,
-      "change_text": "▼ 0.51 (1.65%)",
+      "price": 30.45,
+      "change_text": "▼ 0.35 (1.13%)",
       "trend": "down",
-      "volume": 8131
+      "volume": 8382
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 12.32,
-      "change_text": "▼ 0.19 (1.51%)",
+      "price": 12.38,
+      "change_text": "▼ 0.13 (1.03%)",
       "trend": "down",
-      "volume": 124158
+      "volume": 130675
     },
     {
       "code": "1802",
       "name": "台玻",
-      "price": 50.5,
-      "change_text": "▼ 3.6 (6.65%)",
+      "price": 51.5,
+      "change_text": "▼ 2.6 (4.8%)",
       "trend": "down",
-      "volume": 98906
+      "volume": 105856
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 144.0,
-      "change_text": "▼ 4.0 (2.7%)",
+      "price": 145.5,
+      "change_text": "▼ 2.5 (1.68%)",
       "trend": "down",
-      "volume": 16345
+      "volume": 17914
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 436.5,
-      "change_text": "▼ 47.0 (9.72%)",
+      "price": 437.5,
+      "change_text": "▼ 46.0 (9.51%)",
       "trend": "down",
-      "volume": 3625
+      "volume": 3999
     }
   ],
   "news": [
     {
-      "id": "n_6987613047688544687",
+      "id": "n_1786882588786884787",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
+      "time": "10:45 更新",
       "title": "台股跌逾1200點！市值蒸發4兆元 相當於一家鴻海+中信金 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNX2hKdzN6YWVjdG83WVhPZkE3V0hYbU9TWFJ2MVhMTXFCbVZVS09kSmJQbW05UGRBR0xTSFZyd3RObEtHbVVnVEhKY0hTQlIzTGl1TVRQZlU4dFMycS1pS1VLemZMNVFtWlM2dGM5UDRPSUo1R3dJWnliUGZYUWdGQ0kxWVdYZXlKMVFza2thUHlqamZJS1RVbGRBWjY2MnJWUHZrZmw2Vzd3Z0hVaHRSNlZqWmNUVDJvbDl3cGpKU2Z3UWpZZ19QblFlRElwb2hmUEYyMF9vQkJRNWVpYS14RV9QTXNJT1VEWi1mYjlwaVlBVV9vcVB1eDBJX3gtbTRNWU05STVQS2tCM0ZpT1FsRVNVWXJLcVhsUTFjZUFGV2hoOXJNOUY4XzhZZkhPZ2RQa1JOTWUtU3J2MXFiVEtPVE44RUp5WU92Sk5zOGd6bUx2MGRJTkt0eGM0QzRsWUE1ajVqNHhLY1NvXzg?oc=5",
       "oneliner": "重點：台股跌逾1200點！市值蒸發4兆元 相當於一家鴻海+中信金 - Yahoo股市",
       "bullets": [
-        "台股跌逾1200點！市值蒸發4兆元 相當於一家鴻海+中信金&nbsp;&nbsp;Yahoo股市【Yahoo早盤】破前低...",
+        "台股跌逾1200點！市值蒸發4兆元 相當於一家鴻海+中信金&nbsp;&nbsp;Yahoo股市台股2個月崩15000點...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_3499087717472473894",
+      "id": "n_1671676371835938663",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
-      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5TnY5VnZpdVFlVW5JUmwyVGFTd1Rqbm5JQlZDUmpDdjVRTVR2c1h6SHNiMFhtNFZEQWM4b1hjRTlvMWZBVjYyV9IBTEFVX3lxTFBsZmRxYmYtd09aZ3dfdmFlWnZxcXdNblR1alJtZFlvRkhQbV9xdzFtbDVIVlROZjllbDVDWTByRERqbVRCbEJCWFExTGQ?oc=5",
-      "oneliner": "重點：雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
+      "time": "10:45 更新",
+      "title": "台積電德州新廠拍板！砸7458億鎖定2奈米 魏哲家揭布局關鍵 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtUTdhODBrUUpIZ3podVoyUWtzQzNoUi04bDlzXzdrcmtMbXJDaXZiNWlNancyckh2bGRLVkFkbTY3b1d2Mzd1YVQ3ZHJmSm5lb1RkZVJIVzIwY3gxNjNN0gFkQVVfeXFMTzFZRVRzWEpCT1BWU19zdURLbWNXUkJraUt0UXNlOTJvTVZ2ZVhTMVh6blFWdWFWc3BrdXpFRmZva0tVR2szSkxhM0tma21WdkFTT0FxM0pXYVNYOWwyQnpyZnhpUw?oc=5",
+      "oneliner": "重點：台積電德州新廠拍板！砸7458億鎖定2奈米 魏哲家揭布局關鍵 - 自由財經",
       "bullets": [
-        "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了&nbsp;&nbsp;三立新聞雙城論壇林奕華呼籲兩岸用對話代替放話 ...",
+        "台積電德州新廠拍板！砸7458億鎖定2奈米 魏哲家揭布局關鍵&nbsp;&nbsp;自由財經快訊／股市再崩千點信心全失？...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_6417211187919802170",
+      "id": "n_8340914084450048002",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
-      "title": "就職恐生變！涉詐助理費2千萬 7連霸台北市議員汪志冰聲押禁見 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94dUROby1lV3NCSFVnQ1FVcVZmY2xWWlA1MncyRTlNUndtTG8yWXJNR0NoVDExSVpWWXZTYlVkYkd1ODcySXRDWlJQWlp3ek9z0gFWQVVfeXFMTklzcXR6MDhlZjhXR3EwTEYtRzN3NHBnRlo4MHk4OGZJVlVXaTV6NldWbS1HSGlfZXRXVTlLNUJMVTJjcnRLR0xOdjNIX21IWmxLMThPaEE?oc=5",
-      "oneliner": "重點：就職恐生變！涉詐助理費2千萬 7連霸台北市議員汪志冰聲押禁見 - UDN",
-      "bullets": [
-        "就職恐生變！涉詐助理費2千萬 7連霸台北市議員汪志冰聲押禁見&nbsp;&nbsp;UDN汪志冰遭聲押禁見！7連霸北市議...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_4169151009292757134",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "10:30 更新",
+      "time": "10:45 更新",
       "title": "「川習四會」開始！新華社：習近平與川普會晤 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kOUVuZzd1MzNuZ3lIdDdjRVRRZ09ZMmt0dHVuQ3BZc3RwX1R0MGN0Y015SG9DQzdFWkZCTk1LX3h3Q0tvend3UnVJS2drQ21P0gFWQVVfeXFMUEhucnBLUENGeEpIbFhtR2tMQVZ2V2lBamFjRUIwMVVoSXg4bXl1TnJWQUJ6LVNLSDc3Y2Q0b1hmbTRDWmVOaHFoV1EwSjlRV00wcTlLN0E?oc=5",
       "oneliner": "重點：「川習四會」開始！新華社：習近平與川普會晤 - UDN",
       "bullets": [
-        "「川習四會」開始！新華社：習近平與川普會晤&nbsp;&nbsp;UDNG20峰會》習近平提三主張維護供應鏈- 日報&n...",
+        "「川習四會」開始！新華社：習近平與川普會晤&nbsp;&nbsp;UDN習近平發表G20峰會演說 稱AI不能成為富國遊戲...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_6399741846134079192",
+      "id": "n_59549748792699348",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
-      "title": "川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FZlZiRGZOZXJqdEplY25ocm42WkxDWGR5TXRQTWN5RWpmbVIya05rMTcteWZrV0tVcEVqWFRSbkhBU0tMMFd2ejZZRzdpaks1eHFwSDNRR1g4M3VLd19Z?oc=5",
-      "oneliner": "重點：川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際 - 中央社 CNA",
+      "time": "10:45 更新",
+      "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
+      "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "bullets": [
-        "川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際&nbsp;&nbsp;中央社 CNA天下晨間新聞：川普的G20...",
+        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA遭指檢舉汪志冰詐領助理費！賴苡...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_8263161095694803394",
+      "id": "n_1902213280844725906",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
+      "time": "10:45 更新",
       "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
       "oneliner": "重點：首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
       "bullets": [
         "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下&nbsp;&nbsp;UDN強冷空氣本週「這天」報到！...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_3117429465628493936",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "10:45 更新",
+      "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
+      "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
+      "bullets": [
+        "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過&nbsp;&nbsp;UDN彭博分析：G20一幕揭全球外交新...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
