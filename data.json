@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16 09:44:26",
+  "updated_at": "2026-12-16 09:45:16",
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 24.65,
-      "change_text": "▼ 2.3 (8.53%)",
+      "price": 24.6,
+      "change_text": "▼ 2.35 (8.71%)",
       "trend": "down",
-      "volume": 23949
+      "volume": 24347
     },
     {
       "code": "0050",
@@ -15,23 +15,23 @@
       "price": 82.3,
       "change_text": "▼ 2.7 (3.17%)",
       "trend": "down",
-      "volume": 102991
+      "volume": 103587
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 29.7,
-      "change_text": "▼ 1.1 (3.57%)",
+      "price": 29.72,
+      "change_text": "▼ 1.08 (3.5%)",
       "trend": "down",
-      "volume": 6163
+      "volume": 6174
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 12.13,
-      "change_text": "▼ 0.38 (3.03%)",
+      "price": 12.11,
+      "change_text": "▼ 0.4 (3.19%)",
       "trend": "down",
-      "volume": 87768
+      "volume": 88849
     },
     {
       "code": "1802",
@@ -39,15 +39,15 @@
       "price": 49.15,
       "change_text": "▼ 4.95 (9.14%)",
       "trend": "down",
-      "volume": 77902
+      "volume": 78149
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 138.5,
-      "change_text": "▼ 9.5 (6.41%)",
+      "price": 139.0,
+      "change_text": "▼ 9.0 (6.08%)",
       "trend": "down",
-      "volume": 9970
+      "volume": 10015
     },
     {
       "code": "8046",
@@ -60,81 +60,87 @@
   ],
   "news": [
     {
-      "id": "n_7675564969313689783",
+      "id": "n_8891270980112151219",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:44 更新",
-      "title": "影／涉用胞兄當人頭詐2千萬助理費 7連霸台北市議員汪志冰送辦 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41UUJJNUplR3hXZVJIeUFwaE1oVUhaaHMzNmxtalhRTTVMX3FaTERwLXR2SUZPMlh2UTJNYUVHNDVuUG4yTGxvLWVmZkpvdmRL0gFWQVVfeXFMTWxtcjlYV0x4WmpGa0hJdF9uNWd2aHpVMWJIUW9DUE50dEJlSmZvVExGcU82RkM3U2ZVUXM1RFBXaVZWQVpSczBrSzAxSHlqeWFEWmhCenc?oc=5",
-      "oneliner": "重點：影／涉用胞兄當人頭詐2千萬助理費 7連霸台北市議員汪志冰送辦 - UDN",
+      "source": "自由時報",
+      "time": "09:45 更新",
+      "title": "「最美香客大樓」迎賓有巧思！台鹽白沙屯媽祖水送平安",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5674101",
+      "oneliner": "白沙屯最美香客大樓又有新亮點，送大家台鹽海水平安水！",
       "bullets": [
-        "影／涉用胞兄當人頭詐2千萬助理費 7連霸台北市議員汪志冰送辦&nbsp;&nbsp;UDN就職恐生變！涉詐助理費2千萬7...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "苗栗拱天宮花了5.2億打造超酷的海景膠囊旅館",
+        "九月開幕後超紅，被大家封為最美香客大樓",
+        "最近還跟台鹽合作，送聯名鹼性水給香客保平安"
       ]
     },
     {
-      "id": "n_760054988219899883",
+      "id": "n_9213909390565734579",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:44 更新",
-      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5TnY5VnZpdVFlVW5JUmwyVGFTd1Rqbm5JQlZDUmpDdjVRTVR2c1h6SHNiMFhtNFZEQWM4b1hjRTlvMWZBVjYyV9IBTEFVX3lxTFBsZmRxYmYtd09aZ3dfdmFlWnZxcXdNblR1alJtZFlvRkhQbV9xdzFtbDVIVlROZjllbDVDWTByRERqbVRCbEJCWFExTGQ?oc=5",
-      "oneliner": "重點：雙城論壇今登場！爆陶晶瑩將擔任主持人　北市府證實了 - 三立新聞",
+      "source": "自由時報",
+      "time": "09:45 更新",
+      "title": "首波冷氣團週末報到！1圖看氣溫大跳水逾10度 濕冷恐拖到週二",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5674066",
+      "oneliner": "週末首波冷氣團要來了，一口氣暴跌十度而且會濕冷到週二！",
       "bullets": [
-        "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了&nbsp;&nbsp;三立新聞快訊／陶晶瑩現身雙城論壇！親曝主持原因...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "這週末會迎來今年入冬第一波超強冷氣團",
+        "水氣非常多，會是大家最討厭的濕冷天氣",
+        "氣溫會一口氣掉超過十度，一路冷到下週二"
       ]
     },
     {
-      "id": "n_5907115101665546755",
+      "id": "n_1237305984997339459",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:44 更新",
-      "title": "直播登全球第二！沈伯洋揭「抖內350萬」用途 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQd3FoNjF5Rmo0UW1vOEJKZm5LRUVzQWlDNVVndTdod2xobXVCWVJFcjRwX251SEdUaFItMG9ZaFQ0YmpqWlJsZWRvR204NF9TR0NWNHJYQTF5QzRDRlZENm9QSmdKdWpVVXFZTU5aQlg4MEtVbmoyLURTWDE2UEhPNDZQWnNkOWRMYm4wMS1CeDV4UzJibndRd3hITURXb0RoNlBJT19ROTRFMHdqVWhVYzllZ09fdll2UnNsUENvYjdXVEI5WGpUT1ZlNkRRZlh4amE2VlVQRjI2dlBnTF9YY2hmbk83TmlpcGZ6VUtFUkpnQm1HVUo5OEplLTBVM2ZacnBDZG4zUGpYUGpHMDRTOXVfY0NlT3RVNnFv?oc=5",
-      "oneliner": "重點：直播登全球第二！沈伯洋揭「抖內350萬」用途 - Yahoo新聞",
+      "source": "自由時報",
+      "time": "09:45 更新",
+      "title": "涉圖利、侵占公款禮盒！謝宜容判4年6月定讞 今早報到發監",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674084",
+      "oneliner": "勞動部前分署長謝宜容貪污又幹走禮盒，判四年半定讞今進去關！",
       "bullets": [
-        "直播登全球第二！沈伯洋揭「抖內350萬」用途&nbsp;&nbsp;Yahoo新聞今晚直播抖內又衝350萬元！沈伯洋：比...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "她幫特定廠商量身訂做採購案，圖利了四十多萬",
+        "還把政府買來要送禮的12盒禮盒幹回家自己用",
+        "法院判她四年半有期徒刑定讞，今天早上已經發監"
       ]
     },
     {
-      "id": "n_7936376499128483881",
+      "id": "n_3039383168762338380",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:44 更新",
-      "title": "川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FZlZiRGZOZXJqdEplY25ocm42WkxDWGR5TXRQTWN5RWpmbVIya05rMTcteWZrV0tVcEVqWFRSbkhBU0tMMFd2ejZZRzdpaks1eHFwSDNRR1g4M3VLd19Z?oc=5",
-      "oneliner": "重點：川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際 - 中央社 CNA",
+      "source": "自由時報",
+      "time": "09:45 更新",
+      "title": "不只小貓熊適應良好  她大酸蔣萬安：老鼠在台北也過得很好......",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5674021",
+      "oneliner": "雙城論壇蔣萬安提小貓熊，議員忍不住酸：台北老鼠也過很好！",
       "bullets": [
-        "川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際&nbsp;&nbsp;中央社 CNA天下晨間新聞：川普的G20...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "台北上海雙城論壇登場，蔣萬安作東請上海官員",
+        "蔣萬安晚宴上開心地提到上海送的小貓熊",
+        "議員酸爆說不只小貓熊適應好，台北老鼠也超肥"
       ]
     },
     {
-      "id": "n_7524210246496014856",
+      "id": "n_8187532914948414000",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:44 更新",
-      "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
-      "oneliner": "重點：首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
+      "source": "自由時報",
+      "time": "09:45 更新",
+      "title": "美中貿易休戰擬延長！美官員：川普晤習近平提「1關鍵議題」",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5674034",
+      "oneliner": "美中貿易戰可能先不打了，川普要跟習近平好好談稀土礦產！",
       "bullets": [
-        "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下&nbsp;&nbsp;UDN大陸冷氣團來了？吳德榮曝「...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "川普跟習近平碰面，打算把貿易休戰時間再延長",
+        "川普特別強調，中國必須改善關鍵礦物的供應",
+        "雙方官員透露，兩國很有機會達成新的暫緩協議"
       ]
     },
     {
-      "id": "n_3168143197392859641",
+      "id": "n_8372601423848163162",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:44 更新",
-      "title": "G20峰會：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？ - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vTXNZVlVGV2sySE5xLVNtXzktVkswQUJlZlhiM1NLMDVRdU1zLUQ3MzMxYjNKMzNkV0pvWHVDRlByMmY2d2JlZDBSM3JjbFJYQW5MVVRGMWRQMmR5VzdMeWhwdVRlSjDSAWxBVV95cUxQYWxxYi03MjNhWFVjeWtfaEsxdTZCSDFINklXRWVSUjNHWnpQSm5IcEx3UllWTmdma29PQXBTcHo0QlBfVm15dTRsYjJuM3BZMG5hM3dmaGVua0hEVG1GeFRFSzlXT3FDRjlDN3I?oc=5",
-      "oneliner": "重點：G20峰會：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？ - BBC",
+      "source": "自由時報",
+      "time": "09:45 更新",
+      "title": "焦點股》台積電：跌破2000元大關 半個月市值蒸發8.3兆元",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5674088",
+      "oneliner": "台積電股價跌破兩千大關，短短半個月市值就蒸發了八萬多億！",
       "bullets": [
-        "G20峰會：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？&nbsp;&nbsp;BBCG20峰會》習近平提三...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "美國股市走跌影響，台股早盤跟著大跌超過千點",
+        "台積電股價一度跌到1960元，直接跌破前波低點",
+        "才過了短短半個月，台積電市值就狂蒸發8.3兆"
       ]
     }
   ]
