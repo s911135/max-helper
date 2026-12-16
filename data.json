@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 02:00:23",
+  "updated_at": "2026-12-17 02:15:19",
   "deals": [
     {
       "store": "全聯",
@@ -77,6 +77,17 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVBGTmhjLTc0ejhuQzVBUEdCdVh1UWhzZDdOek1HeWNzN0Z0dWJyRkJ4dUlEVlMwa3ZnS2YyZUpHRUludjdDeHc2ek00bkIycUNBcXVnV3pJeTlJdzltaThtSzkwNkszMElWTndweHNuOUtNSWlxSTRHbEdlTEdzR0ZURXR4SjhhLXZ5eEhkMA?oc=5",
       "is_atl": true,
       "price_text": "均價 $23.3 / 件"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "2026 本週咖啡優惠懶人包（12/14～12/20）：",
+      "unit_price": 4.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2a1UxNmlpQXBsWXI4YWplRm45U0FEZFRrT0dTVlFKaWd5ZGtMb1lraGZYV0FUa01qVHA2ODRqbTZUOEJLN2JiSXFrT2E?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $4.8 / 件"
     },
     {
       "store": "7-11",
@@ -211,17 +222,6 @@
       "price_text": "門市/活動半價起"
     },
     {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
       "store": "Uber Eats",
       "cat": "delivery",
       "name": "十月自取優惠！每週三 5 折順路點",
@@ -338,80 +338,80 @@
   ],
   "news": [
     {
-      "id": "n_1553173805344418149",
+      "id": "n_7160854986234432212",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "02:00 更新",
+      "time": "02:15 更新",
       "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
       "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "bullets": [
-        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網餐前先讚黃仁勳「從不押錯寶」！川習第...",
+        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網中方扭曲宣傳稱「不支持台」？學者點破...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_396552078668959220",
+      "id": "n_6789774869873772825",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "02:00 更新",
-      "title": "國民黨立院黨團決議推動明年3月中旬前提名總統參選人 最大誠意藍白合 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQVHhtdmwyT2VNMXF5cm8wTEZqV0lXajBteEhuT1IwXy1jVHp4TTFyX3lzbHFvdmRTQTVWc0hZZkZlTUpUYnJoWVBXb2xkeXphd0haa0hGM2l5RFhIT2RBNVlFb1EydVRJTjh5cDlSbTlVR3FMUHA0ZFI0ejM1OEJVbnNvb0xsZjl6bFBkbFRuZVJ4UHdlRDBEQ1BQcl9RRHlmWElEQUJnVUVEWHQxRzB4cWRuY05mTHl1cno5ZXNLbGJtT0xZWmxneE82cGlWSFJ4SDFKQ0VQalpDNzkxN3NNemFtallJU3J2THN2a3luQWpJTl8tRlBxelFMVE1kZ0ZiLUZWeDVPWmNVcGJXRW8xdlZQeE9GVzlLT3BpellMU0NOUG1iSkdkTWo5UW9KQTcyN09Td3NjdGZnakJEVzVpTjd3RnpMVXRFXzUtUlZ2T0ROOGt0SU5wNjNjTWstZzQ3aUZaQllHeTY1SHk4MUhoVjVXaFlwa0NPaHV6ejdUM0l3enJtdWh1VVpIM2VwZTRIZ0dTXzY4eFktRGEtNm8yQTlySk4yMkFRU3dCOHhpam9qSFpidnV2ZThHSDJMNm93enpnS2F6UUh5dw?oc=5",
-      "oneliner": "重點：國民黨立院黨團決議推動明年3月中旬前提名總統參選人 最大誠意藍白合 - Yahoo新聞",
+      "time": "02:15 更新",
+      "title": "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDVFFNMklnMEdTV3NNYm1BRzE2d2gxMTFlT3VUbkJ0UF9WLTBqMzlmd282YW9wQ2F0UUNKOUtVaWJpWFFUaTlaM0szX2VlQ3VPbk0w0gFYQVVfeXFMT1BfdVpwTmNjS3BwcWhUX0lSVi1od2VWVWVhOFNLOHBBaERQWWlhRW1XWXhZZzBUQVktMzN5M3NqWGxKeUhQRU9BWFUxeFBCY1ctTUVVZXBVNQ?oc=5",
+      "oneliner": "重點：鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
       "bullets": [
-        "國民黨立院黨團決議推動明年3月中旬前提名總統參選人 最大誠意藍白合&nbsp;&nbsp;Yahoo新聞藍黨團籲2028...",
+        "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容&nbsp;&nbsp;UDN國民黨立院黨團決議推動明...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_3558588466021603791",
+      "id": "n_2563837868860677886",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "02:00 更新",
-      "title": "「台北以妳為榮！」陶晶瑩主持雙城被出征 蔣萬安發文讚交流生動又圓滿 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QaE9WUDZfVGs0NWR1VmVhemVKbWlqemV3N2gxTE0xWVprMlhEbUw3b2tfbGRjM2VFUUtuVC15NklLTkd2Mm9YZ3Q2WV94anpBcWFn0gFYQVVfeXFMUGJ2UHRuS0FwM2dPbHpMWGxLVkp0cHY1VU5HRmhBNnk0ZGFvN0ppSW5MVzl3QWhHNWhLR1Y3TGFSWFYzSXpuNE9nbXNWMGE1eVdWZVd5cElhSA?oc=5",
-      "oneliner": "重點：「台北以妳為榮！」陶晶瑩主持雙城被出征 蔣萬安發文讚交流生動又圓滿 - UDN",
+      "time": "02:15 更新",
+      "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
+      "oneliner": "重點：主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
       "bullets": [
-        "「台北以妳為榮！」陶晶瑩主持雙城被出征 蔣萬安發文讚交流生動又圓滿&nbsp;&nbsp;UDN2026雙城論壇找陶晶瑩...",
+        "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征&nbsp;&nbsp;三立新聞2026雙城論壇找陶晶瑩主持...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_6827680693746877531",
+      "id": "n_1914191909612159883",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "02:00 更新",
-      "title": "【一週天氣】明再變天週末全台有雨 「這時間最凍」低溫8°C - 上報Up Media",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdzNWeTcyR182WEY1VjJJcU9tWXh6aVZ6US1RYTRydEZCUmlsSGRtcjFqNjBuSzRJWU1LMzd5ZU50YmRvU0Y5dzlKTjJ1cklJTWpQZU9MQm9BV0JTT1FGUHB3?oc=5",
-      "oneliner": "重點：【一週天氣】明再變天週末全台有雨 「這時間最凍」低溫8°C - 上報Up Media",
+      "time": "02:15 更新",
+      "title": "農曆年前恐難普發1萬？賴清德說話了 - 東森新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85eU5kdHlpbloxUXQxNnRjRDl3NTh3TG9KbEZRbWJGeU9mWFp3Zl9vMjFuYnctVmdrRjA4dVBMYWNQQU0wby1RejBKS3JaWVVCemJ5T0Rkdw?oc=5",
+      "oneliner": "重點：農曆年前恐難普發1萬？賴清德說話了 - 東森新聞",
       "bullets": [
-        "【一週天氣】明再變天週末全台有雨 「這時間最凍」低溫8°C&nbsp;&nbsp;上報Up Media明天天氣全台有雨 ...",
+        "農曆年前恐難普發1萬？賴清德說話了&nbsp;&nbsp;東森新聞賴清德籲立院各黨團加快審查進度儘速通過總預算案| 政治...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2427463135673218496",
+      "id": "n_1187260532976972190",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "02:00 更新",
-      "title": "汪志冰羈押禁見！7連霸就職前夕翻車　17年「涉詐1100萬助理費」 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EaUJTc3hLM1RiZzNVTkRIVW16UWtocmhpOER5U3A1V0Vmekl0N0I4U09SZVlxaGNMcGFacFE3bTlPYWxqREYxbNIBTEFVX3lxTE1GUk1nVHVXbHNRd1BneVRYOWVCbmVlcEVKZlRtYU43M3F3RkhCMFRkVW4tUzBWTnlLeThSMGFSV19WVDg2WkgzbzhrUEo?oc=5",
-      "oneliner": "重點：汪志冰羈押禁見！7連霸就職前夕翻車　17年「涉詐1100萬助理費」 - 三立新聞",
+      "time": "02:15 更新",
+      "title": "涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNElzVDlwT1N0bE1Ha29jVG9NVmJiNXc2dlpSalRXV3Atc3ExN01xR1p2dWxTRk5QZjR3eWpmTlNoRE5IUTViMTFxNUliZkduemVOOW5oRmZzRFJKSjdOYlBnbTk1cGRjbWfSAW9BVV95cUxQcnlzRXJJd3JqTzNsRTVBTG1SS2JXQllxdktfV001VUlwM1pxNk9FYUFsMWpCMlZvZWwwd0dMNktGZDBLOTd4RXV6Y1FvNGNZVzh4MEk0UndKV1FMbS00SnhNUFpGZEhVZ1FNUVB6YmM?oc=5",
+      "oneliner": "重點：涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押 - 自由時報",
       "bullets": [
-        "汪志冰羈押禁見！7連霸就職前夕翻車 17年「涉詐1100萬助理費」&nbsp;&nbsp;三立新聞汪志冰涉詐領助理費11...",
+        "涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押&nbsp;&nbsp;自由時報汪志冰涉詐領助理費1100萬元 法...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_378031478183796410",
+      "id": "n_7953205508343753545",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "02:00 更新",
-      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點 - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5",
-      "oneliner": "重點：G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點 - BBC",
+      "time": "02:15 更新",
+      "title": "雲林斗六市長驗票結果出爐 尹令瑛：8票落敗 雖敗猶榮 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQWkNhTVpTNk1DZGdoTkJ3TkdKRnd6cHRPUFZwNFZ5M0pYWGZxVzRCbkFva25VcldHS3E4cDFfRDB5TDJETEs4RmVNRGFHaktNTVUzUENydTVrX21seEN5ZmpqWXBTX0IwSzlaeUF0QWV4S1FYQzNZUjVBM290RXdBcm85NU1FRjc2TVlmbmJVdnQ0OEZaa2I2UVczQXJLMFRtMVRkdkRFdGw2M21OUEg3OG1NdUlDX3pwUUJOXzM2eDh5dkRpYmpRMnRUVkxvMXAxSU9wR3JDRWdWQXlFZ3g4Rm52SWFhWlUxeUk2MmxyTzRCQ1NLVkZuRFJJN2FDWE12SVZXc2Y3Z3NhUlJSc0JZcU0tdW9jdVBjVUtzb0Y2V0xCYVZQQ0xGQlIzRVFUd2ZqZ20tWWo4SVFjalktcm9laVZLU005bkZhSWZWSThIV2VyNW00MDY5SllPemd0T0s3bTRrM0QyQ1BTb0E?oc=5",
+      "oneliner": "重點：雲林斗六市長驗票結果出爐 尹令瑛：8票落敗 雖敗猶榮 - Yahoo新聞",
       "bullets": [
-        "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點&nbsp;&nbsp;BBCG20峰會宣言未提俄...",
+        "雲林斗六市長驗票結果出爐 尹令瑛：8票落敗 雖敗猶榮&nbsp;&nbsp;Yahoo新聞只差8票落選！斗六市長驗票結果...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
