@@ -1,0 +1,147 @@
+{
+  "updated_at": "2026-12-16 09:30:14",
+  "stocks": [
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "price": 25.55,
+      "change_text": "▼ 1.4 (5.19%)",
+      "trend": "down",
+      "volume": 15627
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "price": 82.75,
+      "change_text": "▼ 2.25 (2.64%)",
+      "trend": "down",
+      "volume": 83561
+    },
+    {
+      "code": "00922",
+      "name": "國泰台灣領袖50",
+      "price": 29.9,
+      "change_text": "▼ 0.9 (2.92%)",
+      "trend": "down",
+      "volume": 4530
+    },
+    {
+      "code": "009816",
+      "name": "凱基台灣TOP50",
+      "price": 12.21,
+      "change_text": "▼ 0.3 (2.39%)",
+      "trend": "down",
+      "volume": 68374
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "price": 50.1,
+      "change_text": "▼ 4.0 (7.39%)",
+      "trend": "down",
+      "volume": 57166
+    },
+    {
+      "code": "3715",
+      "name": "定穎投控",
+      "price": 141.0,
+      "change_text": "▼ 7.0 (4.72%)",
+      "trend": "down",
+      "volume": 7365
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "price": 435.5,
+      "change_text": "▼ 48.0 (9.92%)",
+      "trend": "down",
+      "volume": 1752
+    }
+  ],
+  "news": [
+    {
+      "id": "n_1325662954140895089",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "09:30 更新",
+      "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5",
+      "oneliner": "入冬首波大陸冷氣團要來啦！下週一早苗栗以北可能冷到8度以下，大家快把厚外套拿出來。",
+      "bullets": [
+        "這週末天氣大變天，冷氣團直接殺到，氣溫溜滑梯。",
+        "最冷的時間點落在下週日晚上到下週二清晨。",
+        "苗栗以北地區平地低溫甚至會跌破8度，超級凍人。"
+      ]
+    },
+    {
+      "id": "n_1860667943659491956",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "09:30 更新",
+      "title": "雙城論壇今登場！爆陶晶瑩將擔任主持人 北市府證實了 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPdTJyNjRjbDltOUlacUszLWhhTkFoaEhQZlZOSHNlaU9KVC03WURZeGdBbVpRN29MaEszR3NHREdVQ2JZMlltS19hRF9NZVdIVmh5cnFrbjZfYnBFakNCU2tiOTk3cDZZTE1yYktlem9JdGdiQjgzN0N3czdwQXRBanZVOHZ4bWdtZWtCX0I4bnk0S1pZM2hPSFRYd0ZSclZtMlY2MEcyNzEtMWZLeDdfcVo2OVN2VXlnQm0yejRIa3lZbzdjdlBXRndVU2pSbVlKd3JQZkVMTzB0azZkR1I0dzNkakFBclZSOVozcDBrMXRSVHFWSzlXdnI0ZmY2Y1c4Ni1YRlZiZHJ3ZldkYVpsdWVBUDdRNE5wMTdKYnRZbS1TU25SNHIxSFlZYjhVX20zOWtqek03VFBPWXRxal90ME5HT0U5X0pyYkZRZzhxWDVMeTk3aDdmRTB2TVBFTk1BUFVkNmFWalNCUQ?oc=5",
+      "oneliner": "雙城論壇今天熱鬧登場，北市府證實打破16年慣例，主持人竟然找來藝人陶晶瑩擔任！",
+      "bullets": [
+        "雙城論壇打破老規矩，找來知名主持人陶晶瑩串場。",
+        "蔣萬安用舞台劇「暗戀桃花源」來比喻這次的交流。",
+        "上海副市長則希望兩岸可以走得更近、多互動。"
+      ]
+    },
+    {
+      "id": "n_6868624066401321096",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "09:30 更新",
+      "title": "澤倫斯基願下台換俄烏和平！川普G20順勢逼宮 要他說到做到 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TMTBGYzc4MFI4RHY2c0lKdE12U2RtNndFRGo1STZ6Z0tsd3ZDM3lkVzFoTDNxa0ZILXlnUWI3VGNiVVkxcmFvOUVxXzd6VXIw0gFWQVVfeXFMTmg2VzFFamxNcURRTWQ3cHhSVU9PUWJHS0lnVm5BeS1jMi1DbkVWbU1oTVl2T3lndi1TSFY2MGoyMnRPMDJSTTFPZDBvYkJiRVlsam5Zd0E?oc=5",
+      "oneliner": "烏克蘭總統澤倫斯基放話說願意下台換和平，川普在G20順勢逼他一定要說到做到。",
+      "bullets": [
+        "澤倫斯基表態只要能結束戰爭，願意放棄連任並下台。",
+        "川普在G20順水推舟，要他展現誠意說到做到換取和平。",
+        "俄烏雙方近期也迎來開戰後最大規模的換俘行動，上千人重獲自由。"
+      ]
+    },
+    {
+      "id": "n_7834046139828932305",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "09:30 更新",
+      "title": "涉詐助理費移送士檢！汪志冰被問不語原因 僅回「不能說話」 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtTmUzMXVaeXpWTm5mR3RuOHpsMlkyZjRST0ZvLVV0REIyR1dpSlRNZTNmM2ZadHNUTUdfcmVaTWp5VzB6dGNxcNIBTEFVX3lxTFBuWnROd0RXNF9nOWwyNTZReUZ4bDJwOFFLRlJ0RGx4dW1Fa3YwQnA5dUVqR3lmYkhYOWdVb1pqWUtFRFVfQnVYeUJhVEs?oc=5",
+      "oneliner": "國民黨7連霸台北市議員汪志冰涉嫌詐領助理費，被移送士檢時只回了「不能說話」四個字。",
+      "bullets": [
+        "資深市議員汪志冰捲入詐領助理費疑雲，被檢方聲押禁見。",
+        "外傳涉案金額高達兩千萬且長達17年，震驚政壇。",
+        "面對媒體追問，她僅低調表示自己現在不能說話。"
+      ]
+    },
+    {
+      "id": "n_4976947611217978849",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "09:30 更新",
+      "title": "川普自家球場辦G20峰會金像迎賓瓶裝水也不忘掛名| 國際 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FZlZiRGZOZXJqdEplY25ocm42WkxDWGR5TXRQTWN5RWpmbVIya05rMTcteWZrV0tVcEVqWFRSbkhBU0tMMFd2ejZZRzdpaks1eHFwSDNRR1g4M3VLd19Z?oc=5",
+      "oneliner": "川普在自家球場辦G20峰會，連迎賓瓶裝水都要印上自己名字，還搞出破慣例宣言。",
+      "bullets": [
+        "川普直接把G20峰會搬到自家球場舉辦，處處都有個人特色。",
+        "這次峰會打破全體共識慣例，發表了沒有提氣候議題的宣言。",
+        "外界也批評川普作法親俄中、疏遠盟友，引發不少爭議。"
+      ]
+    },
+    {
+      "id": "n_7742169659310740356",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "09:30 更新",
+      "title": "今晚直播抖內又衝350萬元！沈伯洋：比照政治獻金法高標準公告錢用途| 政治 | 要聞 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40bkR1Ql9kcXFtQjJteWl5TjBNWmlrMGt5M1d2NjJnc3pQTEM5Q05MYWQ4c1NyYUpBaE5Cek1DUDRfTlJMZ3FEamxnTW5MWi12?oc=5",
+      "oneliner": "沈伯洋直播抖內一晚狂吸350萬元！他承諾會比照政治獻金法，把每一筆錢的用途都公開。",
+      "bullets": [
+        "沈伯洋開直播吸引超過16萬人觀看，抖內金額突破350萬。",
+        "直播抖內金額衝到全球第二高，人氣相當驚人。",
+        "他強調收到的大筆款項都會高標準公開用途，請大家放心。"
+      ]
+    }
+  ]
+}
