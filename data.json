@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 02:45:24",
+  "updated_at": "2026-12-17 03:00:10",
   "deals": [
     {
       "store": "全聯",
@@ -81,6 +81,17 @@
     {
       "store": "7-11",
       "cat": "cvs",
+      "name": "2026 本週咖啡優惠懶人包（12/14～12/20）：",
+      "unit_price": 4.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2a1UxNmlpQXBsWXI4YWplRm45U0FEZFRrT0dTVlFKaWd5ZGtMb1lraGZYV0FUa01qVHA2ODRqbTZUOEJLN2JiSXFrT2E?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $4.8 / 件"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
       "name": "7-11咖啡買一送一！可寄杯拿鐵買12送6 全家2顆茶葉",
       "unit_price": 18.5,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
@@ -114,17 +125,6 @@
     {
       "store": "全家",
       "cat": "cvs",
-      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
-      "unit_price": 13.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFdlcU95VUUwdHF6YllTZmtrZ2tqdzdRTWdDV043MWIyeFo2MUpGTl91RmpvQkdhMnFOODl0ZVFydE9xakJzQnNqWGIwamRzT1NHcllMdTNGTmVTVjhCSWdpMkl2QzVqclBnWHJTczVvM25vMUt4MVpuWENUY1NrdG50N0FZemMzTEl0cGRTcHJ2UQ?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $13.8 / 件"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
       "name": "雙12超商優惠開搶！咖啡買12送12、冰品買一送一，全家",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
@@ -132,6 +132,17 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFdlcU95VUUwdHF6YllTZmtrZ2tqdzdRTWdDV043MWIyeFo2MUpGTl91RmpvQkdhMnFOODl0ZVFydE9xakJzQnNqWGIwamRzT1NHcllMdTNGTmVTVjhCSWdpMkl2QzVqclBnWHJTczVvM25vMUt4MVpuWENUY1NrdG50N0FZemMzTEl0cGRTcHJ2UQ?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
     },
     {
       "store": "全家",
@@ -207,17 +218,6 @@
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "5折以下免訂閱",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fOGpNNDFhaGFzcTByOEU3dk9MUjY0YlMxeE5HdlcwQVVWN3ZfRlU2UE1YZ2ZTN1J6ajBCN3daQ3pVb29HOVBzUmExYnQxZw?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     },
@@ -338,81 +338,87 @@
   ],
   "news": [
     {
-      "id": "n_8333000182916904822",
+      "id": "n_5019401559904434296",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "02:45 更新",
-      "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5675147",
-      "oneliner": "重點：Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
+      "source": "Google焦點",
+      "time": "03:00 更新",
+      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
+      "oneliner": "川習晚宴談合作，中方說川普想賣晶片，學者拆穿這其實是北京的操作。",
       "bullets": [
-        "美國聯準會負責銀行監管業務的最高官員警告，推動人工智慧（AI）熱潮的不透明融資模式恐引發市場劇烈拋售與信貸緊縮。當前各國...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "川普跟習近平在G20晚宴碰面，達成要合作的共識。",
+        "陸媒說川普願意賣更多晶片給中國，引發外界高度關注。",
+        "學者分析這是北京刻意操作的政治話術，想影響台灣選情。"
       ]
     },
     {
-      "id": "n_4685654939003646702",
+      "id": "n_1925104015981700536",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "02:45 更新",
-      "title": "美國撤除暫扣令 巨大台灣製自行車恢復輸美",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5675118",
-      "oneliner": "重點：美國撤除暫扣令 巨大台灣製自行車恢復輸美",
+      "source": "Google焦點",
+      "time": "03:00 更新",
+      "title": "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDVFFNMklnMEdTV3NNYm1BRzE2d2gxMTFlT3VUbkJ0UF9WLTBqMzlmd282YW9wQ2F0UUNKOUtVaWJpWFFUaTlaM0szX2VlQ3VPbk0w0gFYQVVfeXFMT1BfdVpwTmNjS3BwcWhUX0lSVi1od2VWVWVhOFNLOHBBaERQWWlhRW1XWXhZZzBUQVktMzN5M3NqWGxKeUhQRU9BWFUxeFBCY1ctTUVVZXBVNQ?oc=5",
+      "oneliner": "藍營黨團拋出3月前決定總統人選，還喊話要力拚2028藍白合。",
       "bullets": [
-        "自行車大廠巨大（9921）集團16日晚間宣布，美國海關暨邊境保護局（U.S. Customs and Border Pr...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "鄭麗文跟盧秀燕閉門會談50分鐘，雙方互動備受外界關注。",
+        "國民黨團主張在明年3月中旬前，就要把總統參選人確定下來。",
+        "黨團呼籲趕快整合拚2028，不過黨中央對此反應冷淡。"
       ]
     },
     {
-      "id": "n_5945734885564526285",
+      "id": "n_1819688080559145214",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "02:45 更新",
-      "title": "市場憂AI前景　歐股收跌",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5675146",
-      "oneliner": "重點：市場憂AI前景　歐股收跌",
+      "source": "Google焦點",
+      "time": "03:00 更新",
+      "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
+      "oneliner": "蔣萬安挺陶晶瑩遭網路出征，強調雙城論壇讓兩岸對峙減少。",
       "bullets": [
-        "市場持續質疑人工智慧（AI）發展前景，加上全球利率似乎將走升，歐洲主要股市今天收跌。 倫敦FTSE 100指數下跌108...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "陶晶瑩主持雙城論壇遭到網友群起出征，蔣萬安公開力挺。",
+        "蔣萬安在論壇喊台北是移民大本營，簽署了交通跟時尚MOU。",
+        "他認為兩岸軍機艦對峙變少了，多點和平對話對大家都好。"
       ]
     },
     {
-      "id": "n_6505998810769532333",
+      "id": "n_1958234591525976143",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "02:45 更新",
-      "title": "美參議員追查輝達晶片是否流入中國　台灣等10國列入調查",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675145",
-      "oneliner": "重點：美參議員追查輝達晶片是否流入中國　台灣等10國列入調查",
+      "source": "Google焦點",
+      "time": "03:00 更新",
+      "title": "【一週天氣】明再變天週末全台有雨 「這時間最凍」低溫8°C - 上報Up Media",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdzNWeTcyR182WEY1VjJJcU9tWXh6aVZ6US1RYTRydEZCUmlsSGRtcjFqNjBuSzRJWU1LMzd5ZU50YmRvU0Y5dzlKTjJ1cklJTWpQZU9MQm9BV0JTT1FGUHB3?oc=5",
+      "oneliner": "周末首波大陸冷氣團要來了，全台轉溼冷，低溫恐跌到個位數。",
       "bullets": [
-        "美國民主黨籍聯邦參議員華倫要求提供相關紀錄，以調查輝達（Nvidia）先進人工智慧（AI）晶片是否透過規避出口管制流入中...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "明天開始天氣又要變天，週末全台各地都會下雨。",
+        "入冬首波大陸冷氣團這周末報到，下周一最冷相當凍人。",
+        "氣象預報低溫可能下探8到10度，高山也有望迎來降雪。"
       ]
     },
     {
-      "id": "n_7932345165178685075",
+      "id": "n_1747881317719902544",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "02:45 更新",
-      "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675141",
-      "oneliner": "重點：義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
+      "source": "Google焦點",
+      "time": "03:00 更新",
+      "title": "涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNElzVDlwT1N0bE1Ha29jVG9NVmJiNXc2dlpSalRXV3Atc3ExN01xR1p2dWxTRk5QZjR3eWpmTlNoRE5IUTViMTFxNUliZkduemVOOW5oRmZzRFJKSjdOYlBnbTk1cGRjbWfSAW9BVV95cUxQcnlzRXJJd3JqTzNsRTVBTG1SS2JXQllxdktfV001VUlwM1pxNk9FYUFsMWpCMlZvZWwwd0dMNktGZDBLOTd4RXV6Y1FvNGNZVzh4MEk0UndKV1FMbS00SnhNUFpGZEhVZ1FNUVB6YmM?oc=5",
+      "oneliner": "北市資深議員汪志冰涉嫌詐領助理費，遭法院裁定羈押禁見。",
       "bullets": [
-        "義大利16日宣布禁止13歲以下兒少使用社群媒體，成為全球最新一個採取類似保護措施的國家。當前各主要國家紛紛加強對兒少使用...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "國民黨台北市議員汪志冰涉嫌詐領助理費，金額高達上千萬元。",
+        "經過漏夜偵訊跟複訊後，檢方聲請羈押獲准並禁見。",
+        "這讓她趕不上接下來的議員宣誓就職，內政部也說明後續處理。"
       ]
     },
     {
-      "id": "n_8393300547946325588",
+      "id": "n_1917773355987792566",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "02:45 更新",
-      "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675137",
-      "oneliner": "重點：美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
+      "source": "Google焦點",
+      "time": "03:00 更新",
+      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5",
+      "oneliner": "G20峰會落幕，聚焦俄烏戰爭、AI監管跟川普的新宣言等六大看點。",
       "bullets": [
-        "路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "G20峰會圓滿結束，俄烏戰爭與AI監管成為討論焦點。",
+        "英國首相警告AI網攻可能癱瘓金融，呼籲各國要做好防範。",
+        "川普在會中力推新宣言，習近平也藉機搶攻全球AI話語權。"
       ]
     }
   ]
