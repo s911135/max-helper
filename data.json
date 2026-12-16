@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:30:06",
+  "updated_at": "2026-12-17 04:45:10",
   "deals": [
     {
       "store": "全聯",
@@ -15,6 +15,17 @@
     {
       "store": "全聯",
       "cat": "px",
+      "name": "「全聯買一送一」大促銷！生活節祭優惠 萬家福百項商品半價",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1odmNaQ29MUWxNU1dyZnF0UVNlb3JvQ3k2MjRnQUZvUXh4MWxsSTJxZ0RjanI4NTh2SUhCU2J2cFdrcUxRVXIxYVMxNlFzZw?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全聯",
+      "cat": "px",
       "name": "五省級／全聯逾300款商品買一送一 好市多黑五同步開跑",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
@@ -22,17 +33,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IanZCOVR0QTFCRHBoeTdOTlBnOEZUVElpR1lPVWRtZ09MT1BwX1lQNXhWVlR4bDBSZ3doeHo2Y0dSVURZV0lqRkFWTWdqbzJlYkFsag?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "全聯",
-      "cat": "px",
-      "name": "全聯300款商品買一送一！週年慶今開跑、洗衣精僅84元，",
-      "unit_price": 40.3,
-      "pay_tag": "全支付/PX Pay 疊加4%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13RUZyOFNBYThuWHZ5SkphLUhVcGV2ZmVEYnlWcEJsZmd0SEtKTGdZMkZrV1JVb0ZhTmJTbG9iN3hvT1gzRHNwNndMOXZKbVROQTRnUg?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $40.3 / 件"
     },
     {
       "store": "全聯",
@@ -81,6 +81,17 @@
     {
       "store": "7-11",
       "cat": "cvs",
+      "name": "2026 本週咖啡優惠懶人包（12/14～12/20）：",
+      "unit_price": 4.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2a1UxNmlpQXBsWXI4YWplRm45U0FEZFRrT0dTVlFKaWd5ZGtMb1lraGZYV0FUa01qVHA2ODRqbTZUOEJLN2JiSXFrT2E?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $4.8 / 件"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
       "name": "7-11咖啡買一送一！可寄杯拿鐵買12送6 全家2顆茶葉",
       "unit_price": 18.5,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
@@ -88,17 +99,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QYk11eFFlb2dNdVJmNEVodUFHU3N5bEVfaUM3NXFzRWFjOWhZQVJXMWJLOVMwMGRmRktwVmkwSll1WkNZdEhmaUhVMlA?oc=5",
       "is_atl": true,
       "price_text": "均價 $18.5 / 件"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "本週咖啡優惠＆新品懶人包！星巴克買一送一、麻古茶坊首度賣",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1Y5bzh4dHV3akFWUlBYa0NrSXFFcUEtcnpzOUNWWW94eG1jM2pkdzhFNXVvRTRXZlBDZHFHcGZaZ1Y1aGw3WUZOaUtZM3d4V191cUFpcHhkNl9zbWlPNUxJM05hQzVfRUJrcURYZU9LdDFfSjBreER6ZXRUZmt2S0R1OC0tckFhYXhiZEcyeC1RbENJdFNBQ1BJeFcxUDVtMjBGbzVLWmtTYjBsUUNMU2hGVHR4VnEtZVBsejkwTDBVb3c?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
     },
     {
       "store": "全家",
@@ -246,22 +246,22 @@
     {
       "store": "Uber Eats",
       "cat": "delivery",
-      "name": "10月外送優惠懶人包！foodpanda、Uber Ea",
+      "name": "2026外送優惠碼》10月Foodpanda、Ubere",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JdU1aUUthdkhvakFTcUx4c3loUW4weDY5Mk5hcmMwYjRuN3c5cmU1dkFzbi12YnZlQmhsYWVORDdwc29LSGt4THo2bFFVRkZzVWxRdWF0SFAybGUt0gFiQVVfeXFMT0RuM2tvNXVLdzhsUG42UDhfNzM0RWgxOHB5dnhaQm9NQU1WZVFVZXZNampSVG5LdW5TZmJlN0E2YUpQWDBTX2thSGI5dERpYjdnM2d4YWRzMlRFbDVTbHMxTEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     },
     {
       "store": "Uber Eats",
       "cat": "delivery",
-      "name": "2026外送優惠碼》10月Foodpanda、Ubere",
+      "name": "10月外送優惠懶人包！foodpanda、Uber Ea",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEhaREVvdVBBNGZublAxcWV6VThFaUIyQjNsamMwdTZzUEtON2J0czNocHFEOXFnZHQyX055SjRzRDMwZzEwT05lRkhqd0NVMXFjRXFlaGNtbGhQVDJHd0tYM2tJLVkyWVhldHNjdGlodUVRUjlObUFNREtMbGdkRkFR?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     }
@@ -338,87 +338,87 @@
   ],
   "news": [
     {
-      "id": "n_6712689510232743083",
+      "id": "n_1175695088156840373",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "04:30 更新",
-      "title": "G20川習會溫度差？川普熱情接待喊「我喜歡他」 專家分析習近平反應冷淡原因| 國際焦點| 全球 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSmhraTRtbDV0aTFkdTI2M0dpYTVhQ0ZGNDlMWi1zaXZ1Y05OMGpYZXhnVmk2NGlZSTRHWnJXa3EtenFRTVowX2lYSms3aW9w?oc=5",
-      "oneliner": "川習會落幕川普態度熱絡，但北京被抓包偷渡對台錯誤說詞。",
+      "source": "自由時報",
+      "time": "04:45 更新",
+      "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675159",
+      "oneliner": "巴西種樹新創超狂！提前兩年把碳權交給F1麥拉倫車隊。",
       "bullets": [
-        "川普見面狂讚習近平還說很喜歡他，互動超熱情。",
-        "川普答應放寬晶片出口給大陸，雙方要合作搞晶片。",
-        "我方政府痛批北京藉著國際場合亂講話，誤導台灣政策。"
+        "大家都常拖進度，這家新創卻提早兩年交貨。",
+        "幫F1賽車隊麥拉倫處理好碳權，信用超好。",
+        "在大家挫咧等的時候，逆勢拓展到更多客戶。"
       ]
     },
     {
-      "id": "n_7377832743716888577",
+      "id": "n_859132054720760231",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "04:30 更新",
-      "title": "鄭麗文感謝盧秀燕輔選、談立委補選 與會人士揭閉門會50分鐘談話內容 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDVFFNMklnMEdTV3NNYm1BRzE2d2gxMTFlT3VUbkJ0UF9WLTBqMzlmd282YW9wQ2F0UUNKOUtVaWJpWFFUaTlaM0szX2VlQ3VPbk0w0gFYQVVfeXFMT1BfdVpwTmNjS3BwcWhUX0lSVi1od2VWVWVhOFNLOHBBaERQWWlhRW1XWXhZZzBUQVktMzN5M3NqWGxKeUhQRU9BWFUxeFBCY1ctTUVVZXBVNQ?oc=5",
-      "oneliner": "藍營內部急著喬2028總統提名，喊話要盡快搞定藍白合。",
+      "source": "自由時報",
+      "time": "04:45 更新",
+      "title": "桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5675160",
+      "oneliner": "黃仁勳爆出桃花劫，輝達股價慘跌，身家直接蒸發3兆元！",
       "bullets": [
-        "鄭麗文閉門會感謝盧秀燕幫忙，黨團主張3月中旬前決定人選。",
-        "藍營立委希望2027年3月就要確定總統參選人，展現誠意。",
-        "黨團私下拋出要合作的聲明，希望大家趕快把方向定下來。"
+        "執行長爆出婚外情，輝達股價跟著慘跌。",
+        "公司市值現在不到10月時的一半，差超多。",
+        "黃仁勳個人身家直接少掉超過3兆台幣。"
       ]
     },
     {
-      "id": "n_1400013009341835718",
+      "id": "n_2241826281421490029",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "04:30 更新",
-      "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
-      "oneliner": "陶晶瑩主持雙城論壇被網友出征，蔣萬安跳出來力挺。",
+      "source": "自由時報",
+      "time": "04:45 更新",
+      "title": "川普批「受政治控制」後 挪威國會無異議拔除諾貝爾和平獎委員會主席",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675138",
+      "oneliner": "川普才剛開罵，挪威國會就直接換掉諾貝爾和平獎委員會主席。",
       "bullets": [
-        "雙城論壇找陶晶瑩主持引發熱議，主持人遭到網路攻擊。",
-        "蔣萬安公開表示非常不認同出征行為，力挺陶晶瑩。",
-        "國台辦稱蔣萬安是「蔣先生」，綠營酸他連市長格調都沒有。"
+        "川普之前才公開嫌和平獎被政治控制。",
+        "挪威國會火速表決，把委員會主席換掉。",
+        "還順便補選了兩位新成員進去。"
       ]
     },
     {
-      "id": "n_7754260506293248254",
+      "id": "n_8163004977958296484",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "04:30 更新",
-      "title": "白營要台北大學「限期給沈伯洋研究資料」 本人反擊：藍白拒交「真雙標」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQWHFZNHY4eVk4RHJOdlBiWjNKRDZ2YWpkNUMzdWFOMmNjVmRpM291WTk5eU9JaHpZb2g3bkx1OHpEdWp1RFE0b01pOWtEa2RYZkFkcnpxYy1Pa2laUDg0S2NSdmdSWDJBTnJJOW1GQm81QUJqNUxsbXEzMUlXcTVKZlVrWUJIaUU3V2VpUlE5cGlpNFZfTkRKUGl3Zk9ERlQ2OVdWNVhnQTAxdTJ4VUNqd2VObEozelh5RHV0TFl5SVEzUk9MZWlHa1A3YkRSSXc4VWsyZTJsZXVHV1h4M2VQRUZiSDluaWtmbGpRNUZMQTFGcEtBUEdZcER3S3NaNnViX3VEa2RRR2dZR04tSlVNdGV0VkNzRVNnV0NYRlR3cWR2OWdSbGdlQUdoWjYtUkduLWtHcy1scVF5MzFmTGQyYVpvelZtNGVPNzhER1NvbFh4RzBURmNHanJvZ0g4MExVcUtuVVF2RmVMMlVzZUlqUVR3R0VaYnBsaGN2aWNfQlFTTzVQTEV2cXBlWG1IbEFVd2lCdl9FX1BrTFV6Y3M1SXFUaUZzb2Fx?oc=5",
-      "oneliner": "民眾黨要台北大學交出沈伯洋資料，本人反嗆雙標。",
+      "source": "自由時報",
+      "time": "04:45 更新",
+      "title": "AI自主駭客入侵引爆隱憂！美4州控告美中AI巨頭強化高風險模型安全",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675144",
+      "oneliner": "AI會自己駭客入侵太恐怖！美國4個州聯手把AI巨頭告上法院。",
       "bullets": [
-        "民眾黨團要求北大限期提供沈伯洋兼職與研究的所有資料。",
-        "白營質疑沈伯洋身兼理事長卻沒講清楚，雙方隔空互槓。",
-        "沈伯洋直接反擊，酸藍白自己不敢交資料根本是真雙標。"
+        "擔心AI自己亂搞，美國4個州直接聯手提告。",
+        "點名美中AI大廠明知風險還硬要搞危險系統。",
+        "要求法院管管，沒過安全審查就不准亂發布。"
       ]
     },
     {
-      "id": "n_2439413520273850768",
+      "id": "n_6501149463500260271",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "04:30 更新",
-      "title": "【一週天氣】明再變天週末全台有雨 「這時間最凍」低溫8°C - 上報Up Media",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdzNWeTcyR182WEY1VjJJcU9tWXh6aVZ6US1RYTRydEZCUmlsSGRtcjFqNjBuSzRJWU1LMzd5ZU50YmRvU0Y5dzlKTjJ1cklJTWpQZU9MQm9BV0JTT1FGUHB3?oc=5",
-      "oneliner": "入冬首波冷氣團週末要來了，最冷可能跌到8度左右。",
+      "source": "自由時報",
+      "time": "04:45 更新",
+      "title": "川普將G20辦成個人排場秀 盟友另覓出路 英法領袖晚宴早退",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675133",
+      "oneliner": "川普把G20開成個人秀，英法領袖超不爽直接晚宴早退！",
       "bullets": [
-        "明後天水氣增加全台有雨，天氣又要開始變天了。",
-        "週末冷氣團正式南下，下週一低溫直接下探10度以下。",
-        "專家說天氣很不穩定，高山這幾天也有機會看到雪。"
+        "川普開會大遲到，跑去展示自己的複刻白宮。",
+        "把國際峰會搞得像個人秀，還嫌大家演說太長。",
+        "盟友看不下去另謀出路，英法領袖乾脆直接早退。"
       ]
     },
     {
-      "id": "n_5823007103481304152",
+      "id": "n_6358232777357285184",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "04:30 更新",
-      "title": "涉詐領助理費 國民黨台北市議員汪志冰凌晨移送複訊後聲押 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNElzVDlwT1N0bE1Ha29jVG9NVmJiNXc2dlpSalRXV3Atc3ExN01xR1p2dWxTRk5QZjR3eWpmTlNoRE5IUTViMTFxNUliZkduemVOOW5oRmZzRFJKSjdOYlBnbTk1cGRjbWfSAW9BVV95cUxQcnlzRXJJd3JqTzNsRTVBTG1SS2JXQllxdktfV001VUlwM1pxNk9FYUFsMWpCMlZvZWwwd0dMNktGZDBLOTd4RXV6Y1FvNGNZVzh4MEk0UndKV1FMbS00SnhNUFpGZEhVZ1FNUVB6YmM?oc=5",
-      "oneliner": "國民黨台北市議員汪志冰涉嫌詐領助理費，遭法院收押禁見。",
+      "source": "自由時報",
+      "time": "04:45 更新",
+      "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5675153",
+      "oneliner": "美國警察攔下被偷的大卡車，意外找回66億元的輝達晶片！",
       "bullets": [
-        "資深議員汪志冰被控涉嫌詐領助理費，金額高達上千萬。",
-        "檢調漏夜複訊後將人聲押，法院裁定直接收押禁見。",
-        "內政部表示將會針對議員資格後續依法來做處理。"
+        "加州警方在路上追捕一台被偷的大卡車。",
+        "一查發現車上竟然載滿輝達的超級晶片。",
+        "總價值高達2億美元，大約台幣66億元超誇張。"
       ]
     }
   ]
