@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:15:04",
+  "updated_at": "2026-12-16 16:30:04",
   "stocks": [
     {
       "code": "2883",
@@ -60,49 +60,10 @@
   ],
   "news": [
     {
-      "id": "n_832629353600540740",
+      "id": "n_7400773762583302423",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "16:15 更新",
-      "title": "陶晶瑩主持雙城論壇挨轟！ 沈玉琳挺同行：錢到位我們就去了 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNWnZxSFRyZUl3Y09CUzdDOXBrSFBhSWFJX0U3NG40dUV6cDJUT0RNcm8zdGJWY3d4RFNMbWRGU2dwSTRHRmNoU05jd1hva2FTZ0NHWE12WU1wM2VBdmNSTkFTS0ZaOFNEbzI5eFczRDlmOVRrU21oSU5SUXcydlpxVlk4bjBySG41Mi1lMmJMMkczLXRDYjEzVEE4QTJWZmdjblpEcjJrWk1fUmNFS0I2T2tNNzRnekFkTmlVUWxEV1pNVDFzcVZBajZJTkpvY0FPR3U0bVQ4dV9qWUpNcHBzZGZoZlpZMWtVZlJLRnpNMEJEZzJrVzZaZTFKcWJ0X1UxTGQ1dFZvclg3RGo2dl90dl9pVmlKbnY2REhmcFlRVUpyUWFIczI4WUtnQ253d1NScDN4dC01MGJpOVdaeU11R040YmYwN3B1WFV5bFllMmlGczd3UHBvMzBjaDJHVFpVYy1fRTd0bnlQX1FxczI3ZkRXX0VtMHdaLVhMWVptWXJ4QQ?oc=5",
-      "oneliner": "重點：陶晶瑩主持雙城論壇挨轟！ 沈玉琳挺同行：錢到位我們就去了 - Yahoo新聞",
-      "bullets": [
-        "陶晶瑩主持雙城論壇挨轟！ 沈玉琳挺同行：錢到位我們就去了&nbsp;&nbsp;Yahoo新聞雙城論壇登場：藍白地方版圖...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_1826582823961009391",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "16:15 更新",
-      "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
-      "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
-      "bullets": [
-        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA被傳檢舉汪志冰！ 「落選頭」賴...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_5479206640612962926",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "16:15 更新",
-      "title": "備戰2028攤開來談！鄭麗文今中常會後奔台中會盧秀燕 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TRjlLZzBDTEM1aEpCZVJJNjRKZ3JyVWpIVDFabXQ4NVhZU0hhV1BnMm9xem1RMnJVZzZ4YVdkRHRoZkpIUVZsOXpzQTdLNzFsdFBB0gFYQVVfeXFMUDI4QTVQWjlLRjNNNFNITjk0dE1zZ01RN2FYeGp4OUI3RWk5QlVXNVRUelRidzY3UHJfT0RHb1lpbnNYLVlMeXV4RUVzajhza1JXV2lFYWNPRA?oc=5",
-      "oneliner": "重點：備戰2028攤開來談！鄭麗文今中常會後奔台中會盧秀燕 - udn",
-      "bullets": [
-        "備戰2028攤開來談！鄭麗文今中常會後奔台中會盧秀燕&nbsp;&nbsp;udn許淑華評估盧秀燕參選總統機率較高 喊話...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_5649475653634136895",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "16:15 更新",
+      "time": "16:30 更新",
       "title": "全國普發一萬來了！行政院宣布最快入帳時間「郵局ATM領現時程曝」，5地區加碼最高多領10000元 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnTW9ZTWlGX1ltQ3d4M1Y3NlBLNEQ5dXN2V0U3cXFKZWgwZ24yUHVtSmlsTUFHMjdCOFlHM1d5ZjVnQ3dFODZOcHNHMUFLcm5h?oc=5",
       "oneliner": "重點：全國普發一萬來了！行政院宣布最快入帳時間「郵局ATM領現時程曝」，5地區加碼最高多領10000元 - 風傳媒",
@@ -112,28 +73,67 @@
       ]
     },
     {
-      "id": "n_2119359303787571645",
+      "id": "n_4952275627824684440",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "16:15 更新",
-      "title": "鄭麗文傳抵押房產救黨務！柯志恩再發聲：黨主席不用這麼委屈 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FcGF6OC1TbExyQWFKd3dWZkpCYjdWZ194ckxwLThSZV9fbE0zWjJ0R0FKcjgwZGRELWhXMG1LN29pM0FkV1AtRXN4aWPSAVJBVV95cUxOMTIzNUxqSTZWcTBBaXVCNUlBeTZDdWhlci1kdUpPYWgxMzNDdGVSbDhrZGtyOVBodzhsbzZYM09oYi1oV3VwT1NTcXp2enpZYmRn?oc=5",
-      "oneliner": "重點：鄭麗文傳抵押房產救黨務！柯志恩再發聲：黨主席不用這麼委屈 - NOWnews今日新聞",
+      "time": "16:30 更新",
+      "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5",
+      "oneliner": "重點：國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會 - 中央社 CNA",
       "bullets": [
-        "鄭麗文傳抵押房產救黨務！柯志恩再發聲：黨主席不用這麼委屈&nbsp;&nbsp;NOWnews今日新聞國民黨黨務人士：鄭...",
+        "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見| 社會&nbsp;&nbsp;中央社 CNA涉詐助理費近2千萬 北市資深議...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     },
     {
-      "id": "n_2801394256696921487",
+      "id": "n_8468442260128334639",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "16:15 更新",
-      "title": "登記票數顛倒？尹令瑛陣營曝選務疏失　斗六市長選舉今重新計票 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PNVFTY2tFeXdHZmlWS2R0Xy15TExyWmtiRkZ6WTNVX2p3ZDVVODVfc1lSMVExdHRFZUphbXBGTG5hOGFDZWl6UdIBTEFVX3lxTE15dmU2ZzBkMG9oRzFpLS1mOFd6b0FxS2ZYeGQ1SXdhM1p1WkpXRXBxalRIbTZ5dE5kMHUwMVlJeHdPRWJKVTlDa2R3ZDM?oc=5",
-      "oneliner": "重點：登記票數顛倒？尹令瑛陣營曝選務疏失　斗六市長選舉今重新計票 - 三立新聞",
+      "time": "16:30 更新",
+      "title": "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjMzVmc3ZYdlh2TGotMExzQmY4Mk1JeHVBV0g1amo5VTFFd3VBc1lWWGpOMmhUc2hmWEVrLUNTMjJ3VnlWUUo0NG9jNGx0NDJk0gFWQVVfeXFMTkVKdE0xT0NPUUNzNDJ4TURSSlRiMk9kZkhjR21DY2duaDdqWEh1aUkzZV9XU18yUDRhREZ0WUxxYWw5UkVpalBJYmxkUC1HZTRVV1F4Nnc?oc=5",
+      "oneliner": "重點：川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過 - UDN",
       "bullets": [
-        "登記票數顛倒？尹令瑛陣營曝選務疏失 斗六市長選舉今重新計票&nbsp;&nbsp;三立新聞雲林「驗票還沒結束」掀震撼彈！...",
+        "川普將發表談話…G20多羅宣言出爐 巴西拒絕背書仍破例通過&nbsp;&nbsp;UDN天下晨間新聞：川普的G20宣言，...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_6325531342354904576",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "16:30 更新",
+      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
+      "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "bullets": [
+        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網川習四會後 新華社：川普「不支持台灣...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_2655473458432207558",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "16:30 更新",
+      "title": "主持雙城論壇被出征？蔣萬安護航陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
+      "oneliner": "重點：主持雙城論壇被出征？蔣萬安護航陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
+      "bullets": [
+        "主持雙城論壇被出征？蔣萬安護航陶晶瑩：非常不認同網路攻擊與出征&nbsp;&nbsp;三立新聞雙城論壇登場：藍白地方版圖...",
+        "點擊下方按鈕可直接閱讀原始完整新聞。"
+      ]
+    },
+    {
+      "id": "n_7710357427435976178",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "16:30 更新",
+      "title": "新一批F-16V跨海來台！網傳空中加油罕見畫面 彩蛋是青天白日滿地紅國旗 - 自由軍武頻道",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TNnFWQ1ZDZVBqSXdqcnZiTlZNMThrLWYzTVJ3bmh3VmhQeUQyaG00RW9FVHUybzFoNXNiZ0R1NDIwT0NvV1RHVlo3X3VDTXRsVktYajBrTHQ2LWZndTRuaQ?oc=5",
+      "oneliner": "重點：新一批F-16V跨海來台！網傳空中加油罕見畫面 彩蛋是青天白日滿地紅國旗 - 自由軍武頻道",
+      "bullets": [
+        "新一批F-16V跨海來台！網傳空中加油罕見畫面 彩蛋是青天白日滿地紅國旗&nbsp;&nbsp;自由軍武頻道戰機準備來台...",
         "點擊下方按鈕可直接閱讀原始完整新聞。"
       ]
     }
