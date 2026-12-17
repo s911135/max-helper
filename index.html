@@ -186,55 +186,50 @@ window.renderTab2 = window.renderTab2 || function(data) {};
 
   window.renderTab3 = function(data) {
     var list = (data && data.news) ? data.news : [];
-    var grid = qs('#newsGrid'), badge = qs('#newsUnreadBadge');
+    var grid = qs('#newsGrid'), badge = qs('#nlewsUnreadBadge') || qs('#n1unread') || qs('#newsUnreadBadge');
     if (!grid) return;
     var readMap = getReadMap(), today = todayStr(), nowSec = Date.now() / 1000;
-    var catLabel = { tw: '台灣要聞', intl: '國際快譯', yt: '影音精華報' };
+    var catLabel = { tw: '\u53f0\u7634\u8981\u815e', intl: '\u570b\u969b\u5feb\u8b6f', yt: '\u5f71\u97f3\u7ebf\u87ef\u5831' };
     var unread = [], readToday = [], totalUnread = 0;
-
     for (var i = 0; i < list.length; i++) {
-      var n = list[i], nid = n.id || ('n_' + i);
-      var readDay = readMap[nid];
+      var n = list[i], nid = n.id || ('n'_ + i), readDay = readMap[nid];
       if (readDay && readDay !== today) continue;
       if (!readDay && n.ts && (nowSec - Number(n.ts)) > 259200) continue;
-      if (!readDay) totalUnread++;
+      if (!readDay && !openNewsMap[nid]) totalUnread++;
       if (currentNewsCat !== 'all' && n.cat !== currentNewsCat) continue;
-      if (readDay === today) readToday.push(n); else unread.push(n);
+      if (readDay === today && !openNewsMap[nid]) readToday.push(n); else unread.push(n);
     }
-    if (badge) badge.textContent = '未讀 ' + totalUnread + ' 則';
-
+    if (badge) badge.textContent = '\u672a\u8b80 ' + totalUnread + ' \u5247';
     var merged = unread.concat(readToday);
-    if (merged.length === 0) {
-      grid.innerHTML = '<div class="empty-box" style="grid-column:1/-1;">目前此分類無未讀要聞</div>';
-      return;
-    }
+    if (merged.length === 0) { grid.innerHTML = '<div class="empty-box" style="grid-column:1/-1;">\u76ee\u524d\u6b64\u5206\u985e\u7121\u672a\u8b80\u8981\u815e</div>'; return; }
     var html = '';
     for (var j = 0; j < merged.length; j++) {
-      var item = merged[j], id = item.id || ('n_' + j);
-      var isRead = (readMap[id] === today), isOpen = !!openNewsMap[id];
-      var cls = 'news-card' + (isRead ? ' is-read' : '') + (isOpen ? ' open' : '');
-      var pts = item.points || [];
-      html += '<article class="' + cls + '" data-nid="' + esc(id) + '">';
-      html += '<div class="news-head"><span class="news-cat-tag">' + esc(catLabel[item.cat] || '要聞') + '</span><span class="news-time">' + (isRead ? '[已讀] ' : '') + esc(item.time || '') + '</span></div>';
-      html += '<div class="news-title">' + esc(item.title || '') + '</div>';
-      html += '<div class="news-drawer"><div class="news-summary">' + esc(item.summary || item.title || '') + '</div>';
-      if (pts.length > 0) {
-        html += '<ul class="news-points">';
-        for (var p = 0; p < pts.length; p++) html += '<li>' + esc(pts[p]) + '</li>';
-        html += '</ul>';
-      }
+      var item = merged[j], id = item.id || ('n_' + j), isOpen = !!openNewsMap[id], isRead = (readMap[id] === today) || isOpen;
+      var cls = 'news-card' + (isRead ? ' is-read' : '') + (isOpen ? ' open' : ''), pts = item.points || [];
+      html += '<article class="' + cls + '" data-nid="' + esc(id) + '"><div class="news-head"><span class="news-cat-tag">' + esc(catLabel[item.cat] || '\u8981\u815e') + '</span><span class="news-time">' + (isRead ? '[\u5ef2\u8b80] ' : '') + esc(item.time || '') + '</span></div><div class="news-title">' + esc(item.title || '') + '</div><div class="news-drawer"><div class="news-summary">' + esc(item.summary || item.title || '') + '</div>';
+      if (pts.length > 0) { html += '<ul class="news-points">'; for (var p = 0; p < pts.length; p++) html += '<li>' + esc(pts[p]) + '</li>'; html += '</ul>'; }
       html += '</div></article>';
     }
     grid.innerHTML = html;
-
     var cards = grid.querySelectorAll('.news-card');
     for (var c = 0; c < cards.length; c++) {
       cards[c].addEventListener('click', function() {
-        var cid = this.getAttribute('data-nid');
-        openNewsMap[cid] = !openNewsMap[cid];
-        var rm = getReadMap();
-        if (!rm[cid]) { rm[cid] = todayStr(); setReadMap(rm); }
-        window.renderTab3(window.APP_DATA);
+        var el = this, cid = el.getAttribute('data-nid'), rm = getReadMap();
+        if (!openNewsMap[cid]) {
+          openNewsMap[cid] = true;
+          if (!rm[cid]) { rm[cid] = todayStr(); setReadMap(rm); }
+          el.classList.add('open'); el.classList.add('is-read');
+          var tm = el.querySelector('.news-time');
+          if (tm && tm.textContent.indexOf('\u5ef2\u8b80') === -1) tm.textContent = '[\u5ef2\u8b80] ' + tm.textContent;
+          var un = 0, cur = getReadMap(), ns = Date.now() / 1000;
+          for (var x = 0; x < list.length; x++) { var xi = list[x], xid = xi.id || ('n'_ + x); if (!cur[xid] && !(xi.ts && (ns - Number(xi.ts)) > 259200)) un++; }
+          if (badge) badge.textContent = '\u672a\u8b80 ' + un + ' \u5247';
+        } else {
+          delete openNewsMap[cid];
+          if (!rm[cid]) { rm[cid] = todayStr(); setReadMap(rm); }
+          el.classList.remove('open');
+          setTimeout(function() { window.renderTab3(window.APP_DATA) }, 340);
+        }
       });
     }
   };
