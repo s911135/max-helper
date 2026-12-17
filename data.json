@@ -1,190 +1,27 @@
 {
-  "updated_at": "12/18 01:40",
+  "updated_at": "12/18 01:43",
   "deals": [
     {
-      "category": "free",
-      "store": "免費好康",
-      "title": "免費拿餐券！台中「港佬大」2027壽星優惠大升級 生日月不限次數8折、當天再送平日吃到飽",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
+      "category": "cvs",
+      "store": "星巴克",
+      "title": "大杯飲料好友分享",
+      "unit_price": "$75 / 杯",
+      "tip": "週一限定買一送一，大杯飲料免費多一杯",
       "tags": [
-        "免費好康"
+        "星巴克"
       ],
       "is_low": false
     },
     {
-      "category": "free",
-      "store": "免費好康",
-      "title": "珍煮丹買一送一！只有5天「0元多一杯復刻紅茶拿鐵」無預警優惠，飲料控喝起來|美食",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
+      "category": "cvs",
+      "store": "85度C",
+      "title": "大杯咖啡第二杯",
+      "unit_price": "$57.5 / 杯",
+      "tip": "平安夜限定大杯咖啡第二杯30元",
       "tags": [
-        "免費好康"
+        "85度C"
       ],
       "is_low": false
-    },
-    {
-      "category": "free",
-      "store": "免費好康",
-      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "免費好康"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "free",
-      "store": "免費好康",
-      "title": "換機好時機！中華電信5G購機最高5500元優惠、手機0元",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "免費好康"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "free",
-      "store": "LINE",
-      "title": "基隆82家有愛店家推聖誕優惠！加LINE輸入4個字免費領 買一送一、滿千折百都有",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "LINE"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "free",
-      "store": "免費好康",
-      "title": "歲末換機好時機　中華電信5G購機最高享5500元優惠、熱門家電與手機0元",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "免費好康"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "free",
-      "store": "免費好康",
-      "title": "台灣 Visa 卡免費領出國 eSIM 教學！實測可領 25GB 用一年，日本、韓國也適用",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "免費好康"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "精選優惠",
-      "title": "EGS一日限免《沙石鎮時光》極好評農場經營24小時免費 打造荒漠工坊拯救殘破小鎮",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "精選優惠"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMmswNTlXakgtWXlYMVlqb1h1YXpOSEI1RWtMTzd3WVIwaGJkc0gwdEs4RHk2bEJsb1BYQmo2M0wwRkVxVDNzdXAzd1RzUlZRZVBhU1l0ekFKb3JUU2R2TC1aYlhaS3E4QWFkTllBSC12N1lNZTBQZ0Zsd3NpNGdwS2NuOFJkcjBNdjJKTVZjODAzajB0dG1GMUxwUnRaWXp1S0tiOG50aG9jRnpaU2JyQkxWNmprZVFwNXEtUmlLd01QR25GQ3pvaA?oc=5"
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "免費！《幻獸帕魯》、《方舟》不用錢　還有DLC永久領",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52QWpQZnkzMVBjbmVycTYzY1lvZ1YyQklEZzd2VHFlNktvRjNkR1RFN3g5X1FpTEl3NFlVeTFmN3dZa1VHYklGaWxJUldiX1N3NkHSAVJBVV95cUxOdkFqUGZ5MzFQY25lcnE2M2NZb2dWMkJJRGc3dlRxZTZLb0YzZEdURTd4OV9RaUxJdzRZVXkxZjd3WWtVR2JJRmlsSVJXYl9TdzZB?oc=5"
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "免費遊戲再加2款！末日生存和像素塔防現在入庫永久玩",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qTEZ6OUd6QkFULXFxam8ydWhRVVE5X2xNU0VJUDdxWHFVQkdIeTZSczM4b2NTcUZ4M0RkaUM4amRYa3c2Y2ROZzRHTmx4ZzQ4STJyQlNSdkdoRGlfTC1J?oc=5"
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TWl9vN0pPS0RuUkhFRVdUamZWR0ZyV1BiM1JDeHFEVmdNdEZJQjhnRXk4NEZES28wbWJYTzNmaldvdnZLU1NoRkc3U2dqQm0xN3c?oc=5"
-    },
-    {
-      "category": "gamefree",
-      "store": "Epic",
-      "title": "限免遊戲《怒海戰記 豪華版》開放世界海戰動作 RPG 免費領取",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Epic"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tX19iY3h5RGEwVGlaRUpLRklabDJNT3JNOGs2QjRyR3NYbGJKTGlEQ201Wmc2UW1OVmRscThZblhzNVZVU0psNGlfZFHSAVJBVV95cUxPaVhwVjhpQlRzUUszMkUySHpHQ1pwMTVSSVVkMGNTN1kxdGZEVVJPVldaam1QNVRuU3JNOV8tMThYRkJUTEdBblo5UXg5VnFsUnZ3?oc=5"
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1CdW1rOXlHdjNqVjJwLVM3Yl80dElnTnc1MDktNmNZR3I1N2VFem1xUXhsNGhLNHh4U2c?oc=5"
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "Free Game Claimer 自動領五大平台限免遊戲｜Steam、Epic、GOG、IndieGala、Prime Gaming",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQa00yOFhtMllyTW5HS3ZxT0Q2R2swYnp1bmlQcThIellPS1ZTelNOSGs1SjdHT1Vwam5TUU1UOVlvcDBiTl81Y2lIQlNnUjdTbXBkX2VnbUQ4ZVk0TlB3RmItWm9fckRxVVJLZi1sNHhsVUtiRXBuRnZ4TWRkZXpXUVEyOEdrREdGWDhuYkJYaS1SRV9ZN1NKMFE2bkM4TV94MWJDVzdUR214Tk90VlR5cDcxZnJuajlRaHNqcDBicTEyYXJNX0Y4WVNhR240TmdpamM3bFg0TzJjenEwWFpWelZjSmoxbDMxTTNkN09xQTZGaU9ibGxZdWhIckpEMHdKbjBvdkY5WVlLUDFjdksxS29ZVFdFYU9H?oc=5"
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "《歐陸風雲 V》免費玩 完整遊戲開放體驗",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUFUyejh0ZlhITzJvaGVTLV9KTXhNREZpUDRDbVVwZXNWaU9Xa1lBdGRJMGZlcUZDYmgwcVcwd3I5Qmtza1NDY0FITmg0cG9QUzU1cEhLQWcwd2R4dXhWbUI1dkxjendBeTlGbGxteVpzdWotYTVTTGJZTzZ6MGZLdg?oc=5"
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "跨平台年末免費遊戲開跑 Epic神秘喜加一與Steam限免接力登場",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQUDBzcURJRm1jMVNuM0R5TjBITDN1TkE5TVgwdm95N0R0UjhlRFQzbU9VUnFzOXFTNTRwLTVPVjMwODQ3LVNabHVmNXNDeU1aUmZaamdQNDEtNEswMFJueC0xaWFoTm5LUVRfTjVxbVV2U045LU5HTUpZTzRXSWlxcmRHSlFQTm0xbnZ3Y1FOc2FwR3JWZ3ZWdkVXTkJYOGNVWldNVGRpTDAxVXU1WjdRb0JRX01iRGZnV2VPRExESXBESnFDMmdpdlVnbEh4WERfbFdqamJwZURtZExMdXZEYTlOOWIzUXZMeHJrYUN4NmhpRzctQUpzZVZFRTVRVG5JNlBUcmhzQWhpUUFaLUdsZF9ISjlob2dKTlB4UjF1UFlWa1puaThJTGw1MHpqNW5rNUN0WjlydTl2cTlUNGNfSkhUemc5MkJ5RFBBb1Z4RWtrWDJlRHpsVm9HRGNOdmhxZ28zQWRmNF9GNi1IZzZGNmc5RElmdFIxdDIwcU9BTE5yZDJhc1ZR?oc=5"
     }
   ],
   "market": {},
