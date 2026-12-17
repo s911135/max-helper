@@ -1,5 +1,5 @@
 {
-  "updated_at": "12/17 23:40",
+  "updated_at": "12/17 23:45",
   "deals": [
     {
       "category": "px",
@@ -15,30 +15,19 @@
     {
       "category": "px",
       "store": "全聯",
-      "title": "Uber Eats首攜全聯、王品推外送火鍋季　指定餐點買一送一、跨品牌折100元",
-      "unit_price": "$50 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "火鍋食材優惠接力！全聯湯底第2件5折大全聯生鮮滿588元贈50元券- 生活新聞",
-      "unit_price": "$294 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
       "title": "全聯不要等周日才去買！內行主婦都挑「這2天」優惠最多：買一送一、 更便宜折價超省",
       "unit_price": "依活動實付均價",
+      "tip": "搭配全支付／PX Pay結帳回饋",
+      "tags": [
+        "全聯"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "px",
+      "store": "全聯",
+      "title": "Uber Eats首攜全聯、王品推外送火鍋季　指定餐點買一送一、跨品牌折100元",
+      "unit_price": "$50 / 份",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
@@ -61,6 +50,17 @@
       "store": "全聯",
       "title": "全聯140項商品買一送一！咖啡14元、氣泡水12元，萬聖節糖果、衛生紙必買",
       "unit_price": "$105 / 串",
+      "tip": "搭配全支付／PX Pay結帳回饋",
+      "tags": [
+        "全聯"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "px",
+      "store": "全聯",
+      "title": "火鍋食材優惠接力！全聯湯底第2件5折大全聯生鮮滿588元贈50元券- 生活新聞",
+      "unit_price": "$294 / 份",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
@@ -102,12 +102,12 @@
     },
     {
       "category": "px",
-      "store": "全聯",
-      "title": "全聯買一送一！洗髮精、保健品都有　萬家福零食泡麵5折",
-      "unit_price": "$27.5 / 碗",
-      "tip": "搭配全支付／PX Pay結帳回饋",
+      "store": "家樂福",
+      "title": "家樂福全面退場！全台門市今天改名「買一送一、天天10元」， 優惠促銷時間地點一次看",
+      "unit_price": "$5 / 份",
+      "tip": "刷家樂福聯名卡／OPEN錢包更省",
       "tags": [
-        "全聯"
+        "家樂福"
       ],
       "is_low": false
     },
@@ -268,17 +268,6 @@
     {
       "category": "free",
       "store": "免費好康",
-      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "免費好康"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "free",
-      "store": "免費好康",
       "title": "換機好時機！中華電信5G購機最高5500元優惠、手機0元",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
@@ -301,6 +290,17 @@
     {
       "category": "free",
       "store": "免費好康",
+      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
+      "unit_price": "$0 / 份",
+      "tip": "搭配高回饋行動支付結帳更划算",
+      "tags": [
+        "免費好康"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "free",
+      "store": "免費好康",
       "title": "歲末換機好時機　中華電信5G購機最高享5500元優惠、熱門家電與手機0元",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
@@ -312,7 +312,7 @@
     {
       "category": "free",
       "store": "免費好康",
-      "title": "中華電信年終優惠一次看！5G手機最高折5500元、指定平板與家電0元入手",
+      "title": "熊貓Pro會員免費領義大利麵！NU PASTA優惠碼曝光 兌換期限一次看",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
@@ -323,7 +323,7 @@
     {
       "category": "free",
       "store": "免費好康",
-      "title": "熊貓Pro會員免費領義大利麵！NU PASTA優惠碼曝光 兌換期限一次看",
+      "title": "中華電信年終優惠一次看！5G手機最高折5500元、指定平板與家電0元入手",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
@@ -378,6 +378,17 @@
     {
       "category": "gamefree",
       "store": "Steam",
+      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "tags": [
+        "Steam"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "Steam",
       "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
@@ -400,17 +411,6 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
       "title": "Free Game Claimer 自動領五大平台限免遊戲｜Steam、Epic、GOG、IndieGala、Prime Gaming",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
@@ -421,34 +421,23 @@
     },
     {
       "category": "gamefree",
-      "store": "Steam",
-      "title": "跨平台年末免費遊戲開跑 Epic神秘喜加一與Steam限免接力登場",
+      "store": "Epic",
+      "title": "Epic 台灣商店限免《怒海戰記》豪華版 12 月 18 日凌晨 0 時截止",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
-        "Steam"
+        "Epic"
       ],
       "is_low": false
     },
     {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "Steam《歐陸風雲 V》免費玩 完整遊戲開放體驗",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "category": "local",
+      "store": "全台",
+      "title": "獨／珍奶放9小時半價賣 鮮奶酸、珍珠硬",
+      "unit_price": "依活動實付均價",
+      "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
-        "Steam"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "Steam限免：極度好評西部射擊《Call of Juarez: Gunslinger》免費化身賞金獵人挑戰傳奇亡命之徒",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
+        "全台"
       ],
       "is_low": false
     },
@@ -466,7 +455,7 @@
     {
       "category": "local",
       "store": "全台",
-      "title": "獨／珍奶放9小時半價賣 鮮奶酸、珍珠硬",
+      "title": "獨家爆料｜退貨珍奶放常溫9hr. 分店半價賣「酸奶硬珍珠」！迷客夏道歉",
       "unit_price": "依活動實付均價",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
@@ -545,17 +534,6 @@
       "store": "高雄",
       "title": "高雄百貨美食開戰！壽司郎巨幕迴轉壽司登場麻辣鍋背詩享半價- 生活",
       "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "高雄"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "高雄",
-      "title": "討論牆 | 高雄「旗津X哈瑪星盛夏優惠券」7/25登場 搭船、聽歌、住宿、消費獲30元券",
-      "unit_price": "$30 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
         "高雄"
