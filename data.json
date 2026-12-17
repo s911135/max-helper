@@ -1,414 +1,131 @@
 {
-  "updated_at": "2026-12-17 11:30:05",
-  "deals": [
-    {
-      "store": "全聯",
-      "cat": "px",
-      "name": "全聯買一送一拚黑五！小雪火鍋湯底第二件5折 今滿千贈80",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oai0yemlHeU1FVGtjUFJkd3dPQmNJQldmb2JLenk0OWZzakZ6X2h2TlJ1WHVlUmktRHVtVmZGcjZSd1RQdmVTa1FpMHI?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
+  "updated_at": "2026/12/17 11:47",
+  "indices": {
+    "tse": {
+      "val": "0.00",
+      "chg": "0.00",
+      "pct": "0.00%"
     },
-    {
-      "store": "全聯",
-      "cat": "px",
-      "name": "「全聯買一送一」大促銷！生活節祭優惠 萬家福百項商品半價",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1odmNaQ29MUWxNU1dyZnF0UVNlb3JvQ3k2MjRnQUZvUXh4MWxsSTJxZ0RjanI4NTh2SUhCU2J2cFdrcUxRVXIxYVMxNlFzZw?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
+    "otc": {
+      "val": "0.00",
+      "chg": "0.00",
+      "pct": "0.00%"
     },
-    {
-      "store": "全聯",
-      "cat": "px",
-      "name": "五省級／全聯逾300款商品買一送一 好市多黑五同步開跑",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IanZCOVR0QTFCRHBoeTdOTlBnOEZUVElpR1lPVWRtZ09MT1BwX1lQNXhWVlR4bDBSZ3doeHo2Y0dSVURZV0lqRkFWTWdqbzJlYkFsag?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "全聯",
-      "cat": "px",
-      "name": "全聯限時買一送一！洗髮精、保健品都有　萬家福零食泡麵5折",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iaVpwTTlndWtyd2wwMG9YcGFMTG1OYlM5eGZ4b2YtSDl0NVV0QzZKS2NWcERXMVItZ0lrNEZtZ1VKTlZERF9XVHZ6VE5EbXFkR1FzN0hiZWZWSDhUclHSAUtBVV95cUxNMTU2ZTdJVEE1V2xPM1pLTGozdkFNX0FTS0xGOWtIXzhtN1ZnSFlSbWg1TzJkT08wMG1qRm5FS2JwTXNpdkNGNkhuY0U?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "全聯",
-      "cat": "px",
-      "name": "全聯、萬家福「百項商品買1送1」！　拉拉熊、角落小夥伴集",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pQ2lKQ0ZNajFlbENQeVBCRnZ5a2F4aS0zYTc4ZmJyY29uSUt6cFZ0ei1jcmxvNjIweklsSjhuOF9xUkEwZTdVTtIBTEFVX3lxTE5XOGJ3djZmRkVRMUZUSVB4UGEwMndkNWl6N2RwOVlsSDJ4Qy0xMXdjUDlkTWFxWlM3ZWhBTGV0TDF1UkF4Wjh2aVNrVGo?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "全家拿鐵10元「只有5天」！柳橙綠茶10元 7-11美式",
-      "unit_price": 4.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SWWhVcmwwVXlKY1RpM1pSM3FZWWMzYi1SbzlSSzBCei1MSFVkSnJ4akVXeHBkRXhRMlhfRHp3bXhoeVdwTHlWUFZYVnM?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $4.8 / 件"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1",
-      "unit_price": 23.3,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDhPRS14RTkyT3MwbGFCaXd6UW4xZC1ScDg5SzdGbnJ6aDY0a3ZMOUo0RnJreUk0anp0bWdJTkdmQkhBNXhDalRhSjhDX2dHUzczWjJPQW9ZSG85ME5DOUZCS1RteTQ4TUV4alZZWjNuUnVyMUg2djhWNXljZ3poTjdUVEJfWGZxVVNYNGxtcw?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $23.3 / 件"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "7-11咖啡買一送一！可寄杯拿鐵買12送6 全家2顆茶葉",
-      "unit_price": 18.5,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QYk11eFFlb2dNdVJmNEVodUFHU3N5bEVfaUM3NXFzRWFjOWhZQVJXMWJLOVMwMGRmRktwVmkwSll1WkNZdEhmaUhVMlA?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $18.5 / 件"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
-      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
-      "unit_price": 13.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $13.8 / 件"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
-      "name": "超商雙12霜淇淋買一送一！7-11、全家口味優惠速看 最",
-      "unit_price": 13.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXSFkxUkpPMDZYcV82Tk1Mc1JhMUcyRy1KTUw3Z0VhQTh4dmw2RkQ4T0JHT0JxM1NyTmtPZm9aOGk3T3hoSjlPdHFaTVk?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $13.8 / 件"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
-      "name": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時",
-      "unit_price": 13.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWjRndFYxWWNrZ2FMNjVqck5hZXNZSUhQclBjSEloTnA1aE5rWEFkOTA0RlJaZjJHODFIX0tmdFZPNTE2ZnhIWTlTdjdBemxPR1VhQTJsRTFWVkE?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $13.8 / 件"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
-      "name": "雙12超商優惠開搶！咖啡買12送12、冰品買一送一，全家",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "foodpanda",
-      "cat": "delivery",
-      "name": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NZU1pOUxXeHg1ZEEzRVFlU1hKRVZoSFhzYWlnU1hVLXRaMUtzZGRsUEZxUmpvbS0wd3J2bDB1a2h4VDZ1cWMtUTBFM0RjQQ?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "foodpanda",
-      "cat": "delivery",
-      "name": "全台國際珍奶日優惠懶人包！手搖買一送一、半價、超商折扣總",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UM2RzLWVmZEE4MUxkekI0eEplOS1EX2Uwc0VvdXB2Y3ltc21pZ2FGaUdPekFkdTA0LXp5ZXZ5QlFXVlRPMUhMbEEtMTFnbldUeFln?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "台中/苗栗",
-      "cat": "local",
-      "name": "台中太陽餅文化節17日登場特定產品「買一送一」還可抽大獎",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RY3BCSEtNR18tZVNqLV9TTWhibE1IblJvVzhtdnBGQ1BzeE5Db0NEdVIydnBoN3F4Y2NGekpFT3BCOGllVjJLbmhR?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "台中/苗栗",
-      "cat": "local",
-      "name": "【縣市加碼】2026國旅補助，可累加使用！抽獎、買一送一",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1Hekt0blJVSDNKZFQwVnR3UlFPTjFuWFZha1F2OFVWd1FJRGdyUV9BX3ZXSEZobkJBZTJfWQ?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "台中/苗栗",
-      "cat": "local",
-      "name": "2026中元普渡採買攻略！萬家福、全聯買一送一，愛買推媽",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiLUJaaFo5bi1CTDlEZkg2X1Bqc2gtbGtzb21meEczbkpnWXV3VVowOEZKQnk5UHhIcTlJVHVDZFNNSGRjcXVQR1d0cXducnZZX1ln?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fOGpNNDFhaGFzcTByOEU3dk9MUjY0YlMxeE5HdlcwQVVWN3ZfRlU2UE1YZ2ZTN1J6ajBCN3daQ3pVb29HOVBzUmExYnQxZw?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
-      "name": "超商周末優惠！7-11美式「買12送12」　霜淇淋「買1",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yMzU2UWZiVTRrRFRsR3M3VlljX054d3ZNVFphZ0p5WXNVNnJkZTV6SU5xdlBlei04LWVTTU0tSjZ2VEV4TkdmLTlFcjZtb2VGRHQtd1hmNlNSa2FvdnfSAUtBVV95cUxQQWpOWUY5UTRmVDNaQi1MdmRJeExzNVZTeVhoNzBKX250elI0MXBfT1F3WEZLQi1ZV3Z3bEpTdWpsWXpabUtVTUpDRk0?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
-      "name": "十月自取優惠！每週三 5 折順路點",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RNjZhY0NlOEs2SGVvd2FPY3BLYWFqcnBuWlRQUFpNTGk3ME1DM29VQ2xCQzBGZzM4eTl5R0k4LVoxWFMzLWNIWll5aGdDYnlnMzc5akNJN3BGUmpzZkNsVDFvcw?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
-      "name": "免費送必勝客披薩！11月「美食＋手搖」優惠，可不可、吉野",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XZXZBRDlJWjRadzhVU2VDWUhWc0FNcU93aVBqalEtcHl4VUdmNDlwMTlEU1NKZDJjaERBVDRfNHVCLVNwaTRyMWRiM2ZzMkdIRXZyRQ?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
-      "name": "2026外送優惠碼》10月Foodpanda、Ubere",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
-      "name": "10月外送優惠懶人包！foodpanda、Uber Ea",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEhaREVvdVBBNGZublAxcWV6VThFaUIyQjNsamMwdTZzUEtON2J0czNocHFEOXFnZHQyX055SjRzRDMwZzEwT05lRkhqd0NVMXFjRXFlaGNtbGhQVDJHd0tYM2tJLVkyWVhldHNjdGlodUVRUjlObUFNREtMbGdkRkFR?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    }
-  ],
-  "indices": {},
-  "stocks": [
-    {
-      "code": "2883",
-      "name": "凱基金",
-      "price": 27.25,
-      "change_text": "▲ 0.35 (1.3%)",
-      "trend": "up",
-      "volume": 32255
-    },
-    {
-      "code": "0050",
-      "name": "元大台灣50",
-      "price": 89.2,
-      "change_text": "▲ 2.7 (3.12%)",
-      "trend": "up",
-      "volume": 87817
-    },
-    {
-      "code": "00922",
-      "name": "國泰台灣領袖50",
-      "price": 32.55,
-      "change_text": "▲ 1.05 (3.33%)",
-      "trend": "up",
-      "volume": 4395
-    },
-    {
-      "code": "009816",
-      "name": "凱基台灣TOP50",
-      "price": 13.14,
-      "change_text": "▲ 0.39 (3.05%)",
-      "trend": "up",
-      "volume": 70418
-    },
-    {
-      "code": "1802",
-      "name": "台玻",
-      "price": 58.6,
-      "change_text": "▲ 5.3 (9.94%)",
-      "trend": "up",
-      "volume": 55092
-    },
-    {
-      "code": "3715",
-      "name": "定穎投控",
-      "price": 169.0,
-      "change_text": "▲ 9.5 (5.95%)",
-      "trend": "up",
-      "volume": 29153
-    },
-    {
-      "code": "8046",
-      "name": "南電",
-      "price": 540.0,
-      "change_text": "▲ 37.0 (7.35%)",
-      "trend": "up",
-      "volume": 2948
-    }
-  ],
+    "vol": "0億",
+    "up_down": "0 / 0"
+  },
+  "stocks": [],
+  "deals": [],
   "news": [
     {
-      "id": "n_2017065016362357099",
-      "cat": "tw",
-      "source": "自由時報",
-      "time": "11:30 更新",
-      "title": "焦點股》雙鴻：12月量產ASIC散熱 強攻漲停",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5675408",
-      "oneliner": "雙鴻靠AI散熱題材發威，今天股價直接衝上漲停板！",
-      "bullets": [
-        "台股今天氣勢很好，AI供應鏈跟著沾光。",
-        "雙鴻準備在12月大量生產AI晶片散熱零件。",
-        "因為看好未來賺錢能力，買氣太旺直接攻頂漲停。"
-      ]
+      "id": "a9d968b90b11",
+      "cat": "intl",
+      "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
+      "summary": "美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。...",
+      "points": [
+        "美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
     },
     {
-      "id": "n_8259372232419994122",
-      "cat": "tw",
-      "source": "自由時報",
-      "time": "11:30 更新",
-      "title": "「馬德」涉共諜案交保橋檢二度抗告成功  橋院今14：30重開羈押庭",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675434",
-      "oneliner": "前主播林宸佑涉共諜案交保被推翻，下午要重開羈押庭了。",
-      "bullets": [
-        "檢方不滿他先前交保，一路抗告成功打回票。",
-        "高雄高分院要求地院重新審理這起共諜案。",
-        "下午兩點半就會再次開庭決定要不要繼續關。"
-      ]
+      "id": "f09843d6b757",
+      "cat": "intl",
+      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+      "summary": "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。...",
+      "points": [
+        "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
     },
     {
-      "id": "n_8637081908784597823",
-      "cat": "tw",
-      "source": "自由時報",
-      "time": "11:30 更新",
-      "title": "網傳明年台北恐爆發疫病 疾管署駁斥：散播謠言最高可罰3萬元",
-      "url": "https://health.ltn.com.tw/article/breakingnews/5675427",
-      "oneliner": "網路瘋傳明年台北有疫情叫大家別去，疾管署出來打臉說是假的！",
-      "bullets": [
-        "社群軟體最近流傳台北明年會大爆發疫情的謠言。",
-        "疾管署澄清根本沒有這回事，大家別自己嚇自己。",
-        "亂散播這種會讓人恐慌的假消息，最高可罰3萬元。"
-      ]
+      "id": "a076f5c9fb35",
+      "cat": "intl",
+      "title": "BBC新收費每戶每年150英鎊，為何難以說服英國民眾？",
+      "summary": "為何英國政府和BBC要說服公眾接受改革後的電視牌照費制度，將面臨重重挑戰？...",
+      "points": [
+        "為何英國政府和BBC要說服公眾接受改革後的電視牌照費制度，將面臨重重挑戰？"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
     },
     {
-      "id": "n_3766416298801213650",
-      "cat": "tw",
-      "source": "自由時報",
-      "time": "11:30 更新",
-      "title": "下腹鼓起「兩顆雞蛋」痛到得躺平 英籍男疝氣手術無痕救援",
-      "url": "https://health.ltn.com.tw/article/breakingnews/5675389",
-      "oneliner": "老外肚子痛到像塞了兩顆雞蛋，靠達文西手術無痕搞定！",
-      "bullets": [
-        "64歲英國男得了疝氣，兩邊腫得跟雞蛋一樣大。",
-        "痛到走路都有困難，甚至必須躺平才能緩解。",
-        "後來花錢做單孔機器人手術，順利擺脫痛苦。"
-      ]
+      "id": "cea328c0f898",
+      "cat": "intl",
+      "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+      "summary": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。...",
+      "points": [
+        "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
     },
     {
-      "id": "n_1444452524394678821",
-      "cat": "tw",
-      "source": "自由時報",
-      "time": "11:30 更新",
-      "title": "出獄後再犯情殺案 桃園男勒斃前女友判無期徒刑",
-      "url": "https://news.ltn.com.tw/news/society/breakingnews/5675405",
-      "oneliner": "恐怖情人出獄又勒斃前女友，國民法官重判無期徒刑。",
-      "bullets": [
-        "男子以前就曾勒死女友，坐牢出來死性不改。",
-        "去年又把前女友勒死還棄屍，自己割腕獲救後自首。",
-        "法院交給國民法官審理，最後判他無期徒刑。"
-      ]
+      "id": "5801a7c0bd9b",
+      "cat": "intl",
+      "title": "你身體內住著其他人的細胞，它們如何影響你的健康？",
+      "summary": "我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重...",
+      "points": [
+        "我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重寫人類對遺傳的認知。"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
     },
     {
-      "id": "n_1360452026063384945",
-      "cat": "tw",
-      "source": "自由時報",
-      "time": "11:30 更新",
-      "title": "「鄭盧會」談了什麼？ 盧秀燕稱聚焦2項議題、沒提總統大選",
-      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675402",
-      "oneliner": "盧秀燕證實「鄭盧會」只聊在野黨司法問題，沒談大選。",
-      "bullets": [
-        "盧秀燕今天最後一次以市長身分出席行政院會。",
-        "她透露跟行政院長會面時，主要在談在野黨遭司法追殺。",
-        "她特別強調兩人私下聊天完全沒有提到總統大選。"
-      ]
+      "id": "616e14aaebc0",
+      "cat": "intl",
+      "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+      "summary": "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。...",
+      "points": [
+        "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
+    },
+    {
+      "id": "0da763dc407a",
+      "cat": "intl",
+      "title": "Nvidia醜聞會否讓競爭對手得利？",
+      "summary": "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？...",
+      "points": [
+        "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
+    },
+    {
+      "id": "c1d976bd5e8b",
+      "cat": "intl",
+      "title": "唐寧街調查英國大使特朗普簡報如何外洩",
+      "summary": "《泰晤士報》詳細披露了披露了英國駐美大使向首相貝安德提交的一份備忘錄。...",
+      "points": [
+        "《泰晤士報》詳細披露了披露了英國駐美大使向首相貝安德提交的一份備忘錄。"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
+    },
+    {
+      "id": "ab3bd70e817b",
+      "cat": "intl",
+      "title": "普京在G20發表演說後  特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
+      "summary": "這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。...",
+      "points": [
+        "這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
+    },
+    {
+      "id": "17985629f691",
+      "cat": "intl",
+      "title": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+      "summary": "特斯拉表示，這項批准是有關技術朝着向英國推出邁出了「積極一步」，但倡議人士對其安全性提出疑慮。...",
+      "points": [
+        "特斯拉表示，這項批准是有關技術朝着向英國推出邁出了「積極一步」，但倡議人士對其安全性提出疑慮。"
+      ],
+      "ts": 1797479271.577251,
+      "time": "12/17 11:47"
     }
   ]
 }
