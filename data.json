@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:00:06",
+  "updated_at": "2026-12-17 10:15:06",
   "deals": [
     {
       "store": "全聯",
@@ -90,24 +90,13 @@
       "price_text": "均價 $18.5 / 件"
     },
     {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "快來喝咖啡！超商拿鐵+10元多一杯 還有超省優惠組合快囤",
-      "unit_price": 4.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNTlMwTnVSVFhZVTZiMTlSb0hwcldETUY3Y1QxLU1VV0pISnBsYy1lNHBDVEstMm9TeEZRV1prZk1tb050clFtTTBlZENndHI2ZFUzYXVaLTBrWndzY0lmZUlXanN6RWpNcWFIU2VHaGp4U3JLYldtYU9OY09tVHVtZlBCelFoZW5SUXY1VEUxOThhQnBrTjFBWVI4TklQMVBFcy1OQnZUZk4tZHVYc1dpcUZyc2F3SHh1b2pLWi11Wmg1T3ZmUkxWQUhYUjZwbWM5Tkt2bGhtU3RjWEE4QWM3bERZbjY1U1lKMDBKbDZfMTZ1T3lFWlV2bUFpQWZjeW5SWmREaXhZVzI1SkRqaTNFWGRuNkZrcHI4VzI0azVJaEEyRjEyN2FKQ1luSTdNeEppbUY2LUpwVVQ3d0VZWlpqMC0tbF8wVzkyRklCWjdjcWU4S0E1bDBacGNXLWNxbTdDeEln?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $4.8 / 件"
-    },
-    {
       "store": "全家",
       "cat": "cvs",
       "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
       "unit_price": 13.8,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
       "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXR4SllmUnM3R05RZ1ZkYTJDS1VMajJ5ZWxxc1lsM3FHM213c2IyOTBENENvMkptdm4wNjdqeDVub3l2QjBtbUx3akVfM1g2ZHJHY05iQ2psOGE0R0lybVRNbWdtMkx6Zjl1bmdKeV9Qc3c5RmhvNXJNd1YyV3NmT24zczJ0NVNacXBLQVNYRmYtQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTB3cHlQaEVhQkVRcmhFZHEzb0tmSEFua29WTVFwcjROMTZsaFdQdXlzR3otZkJYWnczWGk1dzhyZW5RNFFFVzFiLWh6emJOY3pBWDkxT19ycDBncmNLV19wdTZGZTZCT0xlUW91RTdtTzFOX09nNTN3UHJVemZiVk5TZE5ydTl0UnVKUkh4MDRTdw?oc=5",
       "is_atl": true,
       "price_text": "均價 $13.8 / 件"
     },
@@ -200,6 +189,17 @@
       "price_text": "門市/活動半價起"
     },
     {
+      "store": "台中/苗栗",
+      "cat": "local",
+      "name": "星巴克咖啡買一送一！單杯不到70元，「1縣市」新門市贈品",
+      "unit_price": 35.0,
+      "pay_tag": "門市現折價",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hVW8yZW5ZSVBhbk5ZSkV1X2kta0dORWxVcUNXTlVVTTFZQ2FlRDlaWjZweXVTbk1zZXJEVEZyNFZaaFFxdHFELWp4a0tXQ2Qz?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $35.0 / 件"
+    },
+    {
       "store": "7-11",
       "cat": "cvs",
       "name": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2",
@@ -207,6 +207,17 @@
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "5折以下免訂閱",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fOGpNNDFhaGFzcTByOEU3dk9MUjY0YlMxeE5HdlcwQVVWN3ZfRlU2UE1YZ2ZTN1J6ajBCN3daQ3pVb29HOVBzUmExYnQxZw?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     },
@@ -246,17 +257,6 @@
     {
       "store": "Uber Eats",
       "cat": "delivery",
-      "name": "2026外送優惠碼》10月Foodpanda、Ubere",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
       "name": "10月外送優惠懶人包！foodpanda、Uber Ea",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
@@ -266,50 +266,39 @@
       "price_text": "門市/活動半價起"
     }
   ],
-  "indices": {
-    "twii": {
-      "price": 38265.7,
-      "change_text": "▲ 1399.18 (3.8%)",
-      "trend": "up"
-    },
-    "otc": {
-      "price": 302.82,
-      "change_text": "▲ 11.9 (4.09%)",
-      "trend": "up"
-    }
-  },
+  "indices": {},
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 26.55,
-      "change_text": "▼ 0.35 (1.3%)",
+      "price": 26.45,
+      "change_text": "▼ 0.45 (1.67%)",
       "trend": "down",
-      "volume": 14918
+      "volume": 19305
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 89.6,
-      "change_text": "▲ 3.1 (3.58%)",
+      "price": 89.1,
+      "change_text": "▲ 2.6 (3.0%)",
       "trend": "up",
-      "volume": 64135
+      "volume": 69814
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 32.69,
-      "change_text": "▲ 1.19 (3.77%)",
+      "price": 32.52,
+      "change_text": "▲ 1.02 (3.23%)",
       "trend": "up",
-      "volume": 2430
+      "volume": 2986
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 13.18,
-      "change_text": "▲ 0.43 (3.37%)",
+      "price": 13.11,
+      "change_text": "▲ 0.36 (2.82%)",
       "trend": "up",
-      "volume": 44023
+      "volume": 50933
     },
     {
       "code": "1802",
@@ -317,108 +306,108 @@
       "price": 58.6,
       "change_text": "▲ 5.3 (9.94%)",
       "trend": "up",
-      "volume": 53507
+      "volume": 53811
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 173.0,
-      "change_text": "▲ 13.5 (8.46%)",
+      "price": 170.0,
+      "change_text": "▲ 10.5 (6.58%)",
       "trend": "up",
-      "volume": 22378
+      "volume": 24782
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 538.0,
-      "change_text": "▲ 35.0 (6.95%)",
+      "price": 539.0,
+      "change_text": "▲ 36.0 (7.15%)",
       "trend": "up",
-      "volume": 2079
+      "volume": 2357
     }
   ],
   "news": [
     {
-      "id": "n_7603814041330993708",
+      "id": "n_6196914921446160294",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
+      "time": "10:15 更新",
       "title": "川習四會內幕！美官員：迄今未考慮讓賴清德訪美川普只是重申現狀| 國際焦點| 全球 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FeGNuSVh4ZFBMeVZ4eERqTTRDSnVqZnJENWdKSktiRjJLTlFqWV9ORXg1VmlRcExzMFdhRTN2bUROUVRTNnlJXzl4TUFxbC1E?oc=5",
-      "oneliner": "美方說根本沒討論讓賴清德訪美，川普只是講老話啦！",
+      "oneliner": "川習會談到台灣？美方說根本沒談讓賴清德訪美啦！",
       "bullets": [
-        "美國官員澄清，川習會根本沒考慮讓賴清德去美國。",
-        "學者分析中國是想藉機操作，幫習近平2027年連任鋪路。",
-        "外交部跟陸委會都痛罵對岸，是在搞惡意的政治宣傳。"
+        "美國官員澄清，目前根本沒考慮讓賴清德訪美，川普只是重申一貫立場。",
+        "中國趁機大作文章宣稱川普不支持台灣，惹得我國外交部跟陸委會大力反擊。",
+        "白宮還沒發布正式會談聲明，外界猜測這可能跟2028大選佈局有關聯。"
       ]
     },
     {
-      "id": "n_7615467312043909545",
+      "id": "n_2711923408027444890",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
-      "title": "今、周六水氣增 吳德榮：首波大陸冷氣團下周日報到低溫8度以下 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05U2tXOFZfajRsdEJpeDVWQTR1Q0NvWmFVMDJvQ0ZFM2wxUU1BSlpGMWl1RmlUcHpENXlvdWFKT1Y3eGZDV0NDQVV6ckZkMlZs0gFWQVVfeXFMTWRlU2pvQmplLTNjZE5SRXBueW5sV2NTVUtzM1lSTlNvUC1kREhlSTZaeHUwb0ZpWXZjWGdrcVFJekdSd1p6QnMwaGg1SU9JQ0ZCenhVM1E?oc=5",
-      "oneliner": "今年第一波大陸冷氣團要來囉！週日北台灣低溫跌破8度。",
+      "time": "10:15 更新",
+      "title": "天氣》急凍10度！首波冷氣團2天最冷 明起大雨先炸 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOb284Y3NkTGJ6bF93Ykc5Y0J1eGdKUGEyMWdlYUNkUV9ENkdoNElDYWV2UVdNUXY0Q1Z4OXZ1N2pvQmlfRWxCSThxQWp2dlFNdmhCOW4zeFVKcnZ3a0ZvTmwxU3VEcVFVNjdTSVc5QmJyS0Y2UG5BcXdZT29nY25SZ2x6UWtFY0ZsS0xjZFkxODAwY3JfbUhTNlBDcHZRMjJtU3pGUE5fcGxORERYWVJXbWRVSXBTLWlKaTNka0ljdGREbm91dXFkdFRFWnlGUVFrOGRySnJfQWdNLTBsWkRONGZ6bzQwNkZzaERZRW82MnZUTGRfdDl6aXMyWHpwdHZ2YTRXbUduam1udUxqbmMteVpfakQ4OXo1SjZuUFdDQnc1cHdwalRnYlJxRVpHVWdaS2tfZE5jeE9jTnpPY1o0?oc=5",
+      "oneliner": "入冬最強冷氣團要來了！下週低溫直接掉到10度以下。",
       "bullets": [
-        "這幾天水氣多又濕又冷，大家出門記得帶傘加外套。",
-        "首波大陸冷氣團下週日報到，苗栗以北低溫剩不到8度。",
-        "專家提醒最冷的時間點就在這兩天，保暖衣物快拿出來。"
+        "明天開始全台水氣變多、到處都在下雨，出門記得帶傘。",
+        "入冬第一波大陸冷氣團週日報到，下週一各地開始冷爆。",
+        "氣象專家提醒，下週中北部低溫恐探至8到10度，要注意保暖。"
       ]
     },
     {
-      "id": "n_7259863347237092893",
+      "id": "n_4210578533578576713",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
+      "time": "10:15 更新",
+      "title": "民眾黨發函北大查沈伯洋！陳智菡急護航喊「合理監督」反遭網灌爆 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzenFYbmVPanV5U1JnaG02UHVVX1Juc2lTWUxvYi1pdVMxbjRFNFZTMzhLaVBSR29FMXJjVFJZZjBRQWx4Z1JMRtIBTEFVX3lxTE5vUkFqV193Yy04MzFyaE03VndOdXdPemVVYlVGVEtxaUZadExBRFBuZTJ4WWk3YnUwWjFJZGhGZEpwSW9BYTZIRkJUcTE?oc=5",
+      "oneliner": "民眾黨查沈伯洋教職惹議，陳智菡緩頰反被網友罵翻。",
+      "bullets": [
+        "民眾黨發函台北大學調閱沈伯洋過去的兼職資料，被外界質疑是秋後算帳。",
+        "陳智菡跳出來護航說是合理監督，結果貼文馬上被大批網友灌爆。",
+        "沈伯洋痛批民眾黨自己不交兼職資料卻跑來查他，根本就是雙重標準。"
+      ]
+    },
+    {
+      "id": "n_5815922680447620419",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "10:15 更新",
       "title": "陶晶瑩主持雙城論壇挨轟！沈玉琳力挺「主持是她的工作」：錢到位婚喪喜慶都接 | 蕭宥宸 | 新聞 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xNUtRQkFqbE4zUzdGbmhsbzFnNVBfZExYYmItdnQybmxHaXIzaktlQzFtX0JWMXJkRG1ndTY0QjNpUEJwVTZjT05vQXdBdw?oc=5",
-      "oneliner": "陶晶瑩主持雙城論壇被罵翻，沈玉琳挺她說有錢賺就接。",
+      "oneliner": "陶晶瑩主持雙城論壇被罵翻，沈玉琳挺她說賺錢不分顏色。",
       "bullets": [
-        "陶晶瑩接下雙城論壇主持棒引發爭議，網友跟各界罵聲不斷。",
-        "沈玉琳跳出來力挺老友，直言主持本來就是工作、給錢就賺。",
-        "陳沂則點名蔡康永，順便酸台灣人根本不懂什麼是民主自由。"
+        "陶晶瑩接下雙城論壇主持棒引發爭議，各界對她的評價兩極。",
+        "沈玉琳跳出來力挺老朋友，直言主持就是工作，錢到位連婚喪喜慶都接。",
+        "同時蔣萬安在論壇上喊話減少軍事對峙，但也引來學者質疑講得不夠清楚。"
       ]
     },
     {
-      "id": "n_3638060651661160824",
+      "id": "n_6532205254949820635",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
+      "time": "10:15 更新",
       "title": "李馬宋蔡賴都能 鄭麗文為何不能？ - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vekhWclEtNkZnbS1nMnNKTTZKY3pkRFZ2WVpLb1YtMGt1a19KcHctTXY5UkExYVZxdHg4RnZaY0QzcmlCYVdJNUE5M214NVI1?oc=5",
-      "oneliner": "鄭麗文能不能去？各路人馬能不能去吵成一團。",
+      "oneliner": "國民黨拋出總統提名時程，藍委內部喬不攏掀起茶壺風暴。",
       "bullets": [
-        "政壇名人能不能去特定場合，一直都是大家熱議的話題。",
-        "各派政治人物標準不一，常引發支持者與反對者激烈辯論。",
-        "這類政治爭安常成為新聞焦點，藍綠白各陣營各有解讀。"
+        "國民黨團突然拋出要在明年三月中旬完成總統參選人提名。",
+        "外界好奇鄭麗文能不能選，黨內則強調制度不該因人而設或是因人而廢。",
+        "有評論指出藍營內部其實暗潮洶湧，提前提名背後藏了不少政治考量。"
       ]
     },
     {
-      "id": "n_2300027460254250645",
+      "id": "n_7870956588937554107",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:00 更新",
+      "time": "10:15 更新",
       "title": "2027起教召改每年1召、每次14天 各項實施細節一次看 - 公視新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TNUE0VnU0dDFnbWtLZFRKSTlFbTYweEhvZmotcXV2RUdBTVBZaWxmRjM4VEZOM0x1cnlKWFlCY1BHUzJkQzVLb2xNVEhERHc?oc=5",
-      "oneliner": "國防部新規定！2027年起教召改成每年一次、每次14天。",
+      "oneliner": "國防部拍板！2027年起教召改成年年都要去、每次14天。",
       "bullets": [
-        "國防部拍板定案，2027年開始教召改為年年都得去。",
-        "每次訓練時間拉長到14天，要全面提升後備部隊的戰力。",
-        "立委建議配套要做好、折抵役期也要彈性，不能太鐵板一塊。"
-      ]
-    },
-    {
-      "id": "n_4760176831654256980",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "10:00 更新",
-      "title": "農曆年前恐難普發1萬？賴清德說話了 - 東森新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85eU5kdHlpbloxUXQxNnRjRDl3NTh3TG9KbEZRbWJGeU9mWFp3Zl9vMjFuYnctVmdrRjA4dVBMYWNQQU0wby1RejBKS3JaWVVCemJ5T0Rkdw?oc=5",
-      "oneliner": "過年前想拿到普發一萬元現金？賴清德喊話立法院快審預算！",
-      "bullets": [
-        "農曆年前能不能領到一萬元現金變變數，賴清德親自開口了。",
-        "藍委提議先動支預算，但財政部跟主計總處有不同考量。",
-        "總預算案還卡在委員會，總統呼籲朝野趕快審查讓錢快點發下去。"
+        "國防部宣佈從2027年開始，教召制度改為一年一召、一次14天。",
+        "新制上路後被抽中的機率大增，立委跟民眾也紛紛討論相關民怨與折抵問題。",
+        "軍方強調是要強化後備戰力，同時也會盡量兼顧被召員的權益。"
       ]
     }
   ]
