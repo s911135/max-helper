@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 16:20",
+  "updated_at": "2026/12/17 16:21",
   "indices": {
     "tse": {
       "val": "0.00",
@@ -15,8 +15,726 @@
     "up_down": "0 / 0"
   },
   "stocks": [],
-  "deals": [],
+  "deals": [
+    {
+      "id": "f9ed4392ac",
+      "cat": "px",
+      "store": "全聯",
+      "title": "7-11拿鐵買一送一！小葉奶茶25元喝法 全家美式、拿鐵10元多一杯 | 生活消費 | 生活",
+      "price": "$12.5 / 件",
+      "detail": "原價 $25 折後均價｜搭支付約 $12.0",
+      "tags": [
+        "🏆 史低",
+        "全支付再折4%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "8f8a2dc4fb",
+      "cat": "px",
+      "store": "全聯",
+      "title": "全聯、萬家福「百項商品買1送1」！　拉拉熊、角落小夥伴集點開跑",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "60558e194f",
+      "cat": "px",
+      "store": "全聯",
+      "title": "全聯不要等周日才去買！內行主婦都挑「這2天」優惠最多：買一送一、 更便宜折價超省",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "2e2a604ebc",
+      "cat": "px",
+      "store": "全聯",
+      "title": "「全聯買一送一」大促銷！生活節祭優惠 萬家福百項商品半價",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "6ecf353f0b",
+      "cat": "px",
+      "store": "全聯",
+      "title": "五省級／全聯逾300款商品買一送一 好市多黑五同步開跑",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "179c9cda76",
+      "cat": "px",
+      "store": "全聯",
+      "title": "全聯限時買一送一！洗髮精、保健品都有　萬家福零食泡麵5折",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "7bf5b7c33b",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "限5天！7-11買一送一 全家半價餅乾15元、美廉社大罐洗碗精34元 | 生活消費 | 生活",
+      "price": "$7.5 / 件",
+      "detail": "原價 $15 折後均價｜搭支付約 $7.1",
+      "tags": [
+        "🏆 史低",
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "9a1412499f",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1、拿鐵、 金桔揪喝檸49元，4款飲品優惠一次看！",
+      "price": "$24.5 / 件",
+      "detail": "原價 $49 折後均價｜搭支付約 $23.3",
+      "tags": [
+        "🏆 史低",
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "39cfd5637a",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "全家拿鐵10元「只有5天」！柳橙綠茶10元 7-11美式拿鐵買一送一 | 生活消費 | 生活",
+      "price": "$5.0 / 件",
+      "detail": "原價 $10 折後均價｜搭支付約 $4.8",
+      "tags": [
+        "🏆 史低",
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "c5a4fc1810",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元，霜淇淋優惠一次看！",
+      "price": "$14.5 / 件",
+      "detail": "原價 $29 折後均價｜搭支付約 $13.8",
+      "tags": [
+        "🏆 史低",
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "743875c65d",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "超商雙12霜淇淋買一送一！7-11、全家口味優惠速看 最低單支29元 | 生活消費 | 生活",
+      "price": "$14.5 / 件",
+      "detail": "原價 $29 折後均價｜搭支付約 $13.8",
+      "tags": [
+        "🏆 史低",
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "2ae6320c3a",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折",
+      "price": "$14.5 / 件",
+      "detail": "原價 $29 折後均價｜搭支付約 $13.8",
+      "tags": [
+        "🏆 史低",
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "b98f956479",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "全家咖啡牛乳霜淇淋回歸！29元買一支就特價 奶蓋雪糕都買一送一 | 生活消費 | 生活",
+      "price": "$14.5 / 件",
+      "detail": "原價 $29 折後均價｜搭支付約 $13.8",
+      "tags": [
+        "🏆 史低",
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "e21f14c9df",
+      "cat": "local",
+      "store": "台中/苗栗",
+      "title": "「雙12旅遊優惠」懶人包！ 樂園買1送1、日韓機票99元起、星級飯店+國旅補助每人百元起",
+      "price": "$49.5 / 件",
+      "detail": "原價 $99 折後均價",
+      "tags": [
+        "🏆 史低"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
+      "id": "423dfa9513",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "超商祭「超狂咖啡折扣」！買一送一優惠懶人包",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "47a9a20e72",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2杯5元",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "9eb8d3b8c8",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣，限時8天、12款咖啡、茶飲優惠一次看！",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "d821180352",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "雙12超商優惠開搶！咖啡買12送12、冰品買一送一，全家異國食堂新登場",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "1f7c3717ac",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "全家「咖啡買20送20」12/21開賣，冬至優惠限時2天，美式、拿鐵半價開喝！",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "67125ff296",
+      "cat": "free",
+      "store": "免費好康",
+      "title": "中華電信618抽運動錶 台灣大辦門號免費追劇",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "$0免任務"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "a8758b21aa",
+      "cat": "free",
+      "store": "免費好康",
+      "title": "LINE Pay Money開通教學！最新優惠、轉帳提領方式...19銀行合作，LINE Pay錢包餘額移轉攻略",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "$0免任務"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "e4b036437f",
+      "cat": "free",
+      "store": "免費好康",
+      "title": "LINE要開始收費了！LINE Premium是什麼？月費怎麼算、有哪些功能？",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "$0免任務"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "a8758b21aa",
+      "cat": "free",
+      "store": "免費好康",
+      "title": "LINE Pay Money不到3天破百萬會員！「3+1年零手續費」怎麼領？完整攻略一次看| 劉芯衣| 新聞",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "$0免任務"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "27992c23dd",
+      "cat": "free",
+      "store": "免費好康",
+      "title": "中信兄弟奪冠封王優惠來了 手搖飲、啤酒買一送一",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "$0免任務"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "07c3084aae",
+      "cat": "free",
+      "store": "免費好康",
+      "title": "中華電信寵會員！完成註冊即享專屬好禮及跨界合作優惠送東森、昇恆昌購物金及LINE TAXI乘車券每月壽星再贈Hami Point",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "$0免任務"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "ef0a8aa6e7",
+      "cat": "delivery",
+      "store": "Uber Eats",
+      "title": "2026外送優惠碼》12月Foodpanda、Ubereats免運/折扣整理！",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "含運6折內"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "c613cbda56",
+      "cat": "delivery",
+      "store": "Uber Eats",
+      "title": "2026 年 11 月 Uber Eats 優惠",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "含運6折內"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "11fa338313",
+      "cat": "delivery",
+      "store": "Uber Eats",
+      "title": "UberEats12月優惠》2026最新隱藏優惠碼、外送免運折扣碼懶人包",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "含運6折內"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "5e22ac714a",
+      "cat": "delivery",
+      "store": "Uber Eats",
+      "title": "2026 年 7 月 Uber 及 Uber Eats 優惠",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "含運6折內"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "a57511c73b",
+      "cat": "delivery",
+      "store": "Uber Eats",
+      "title": "2026外送優惠碼》10月Foodpanda、Ubereats免運/折扣整理！",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "含運6折內"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "f243c2e055",
+      "cat": "delivery",
+      "store": "Uber Eats",
+      "title": "10月外送優惠懶人包！foodpanda、Uber Eats美食買1送1、生鮮5折起",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "含運6折內"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "eee761b410",
+      "cat": "local",
+      "store": "台中/苗栗",
+      "title": "台中福華歡慶31週年「平日有請」！雙12優惠最低51折 飯店再推永續藝術展",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "52ab547d5c",
+      "cat": "local",
+      "store": "台中/苗栗",
+      "title": "手搖、冰淇淋買一送一、烤玉米67折！24家連鎖名店超狂優惠，再抽必勝客披薩券（中獎公布）",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "64f2b02599",
+      "cat": "local",
+      "store": "台中/苗栗",
+      "title": "2026年8月壽星生日餐廳優惠！火鍋、燒烤、吃到飽，90+餐廳生日優惠一覽",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "f9513e656d",
+      "cat": "local",
+      "store": "台中/苗栗",
+      "title": "星巴克今起「連兩天」買一送一！星禮程會員多賺一杯",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "e9826e618e",
+      "cat": "local",
+      "store": "台中/苗栗",
+      "title": "【縣市加碼】2026國旅補助，可累加使用！抽獎、買一送一、第三晚補貼",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "16e2be66d2",
+      "cat": "freebie",
+      "store": "限免情報",
+      "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TWl9vN0pPS0RuUkhFRVdUamZWR0ZyV1BiM1JDeHFEVmdNdEZJQjhnRXk4NEZES28wbWJYTzNmaldvdnZLU1NoRkc3U2dqQm0xN3c?oc=5"
+    },
+    {
+      "id": "e879ca6562",
+      "cat": "freebie",
+      "store": "限免情報",
+      "title": "Epic Games聖誕倒數限免活動回來了！本周《奇物齋》排除台灣 安卓可免費領手遊",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXgyNlVJdkl2OFhHSnBidHpVNktTdDhBUG10VzVlSjdwWERPRGRHeERRdUxDbUVSOFUyT19wSDU4WTlHUWVkRlU4X3ZLLU5kS19Dd3EySl9jeURNQUwtYUd1aTZTR0tQc0YycDVEVjNQWUl6R3FFcUNPU01SdVd4emt4eEtfZWdPR201OTF4cVZNdHhtZ1Z6MFM3WHZla0dqRXdubTZCQVdVdzVwbm82ZGx1eUJ4c2t5dVE?oc=5"
+    },
+    {
+      "id": "a79e55d744",
+      "cat": "freebie",
+      "store": "限免情報",
+      "title": "Steam/Epic 限免《又一個僵屍塔防 HD》《暗夜同行》等 8 款遊戲限時免費領取遊玩",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xZVFWU19pTWtLRGhBMDkzTHZXZUs3MUQtWlpXaUFSMk1rRThiclNOYXE3V3hTcFJCNzFHcEJUZGZLaENWUDhQTlZGc0bSAVJBVV95cUxOZi1DU1lpM3VyQWRxTEdnS3ZOQWxBbUVlRTRKRnhQcXBDS09LOVZMVGgzZ2Jaek9PVHRRM1FjS2R0dDhsaE54U0xqRWdhWUtpenlR?oc=5"
+    },
+    {
+      "id": "7cb45aa2f5",
+      "cat": "freebie",
+      "store": "限免情報",
+      "title": "5月Steam限時免費永久遊戲總整理！隨時更新當月必拿神作遊戲",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EVGhoekZVRVY0Y1liS19xUG9MVUZyZHpZSGU0c05vWkxaU0hUNWVYXzNibEFHOHEwbnBiTVlqY2tCWVlaaTVnVnZJUmY5bnFyWmRPZTMxLUlLdw?oc=5"
+    },
+    {
+      "id": "a79e55d744",
+      "cat": "freebie",
+      "store": "限免情報",
+      "title": "Steam/Epic 限免《Radiant Exodus》《斯凱爾儀式》等 2 款好評射擊遊戲免費領",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iZWpMU2JNQzFqWlRFU2JWYTZYNlZCcTkyMWFjX3p0WklBOVJ2RU94RGtSeGFTME1nSzhnT19Cb1lzNHpNbzJKTi10bnfSAVJBVV95cUxNOUQzNmhuczZKaGFNX2R5Mk5aMWpyT29DOVMta2gxajZySjA5TGhSX3lQNnVPSmxCSU41M1F1eFFrQXF0U1VrakdOT09uWVdFTzNB?oc=5"
+    },
+    {
+      "id": "a20acaa88a",
+      "cat": "freebie",
+      "store": "限免情報",
+      "title": "《Sorry We’re Closed》Epic限免下載！霓虹復古生存恐怖遊戲免費領",
+      "price": "免費領取",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [],
+      "is_atl": false,
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TMHpUck1PdllyN1RnS1ExUUxXQ0U0S2EwbDJfMXVfZWRJSlBhSlZBM0pUTlZ2Qy1FaFpJV0p2T21MTEJ5ZTFIc3haVUZ3em1KSGhudGRzUTRvX3VS?oc=5"
+    }
+  ],
   "news": [
+    {
+      "id": "4e346fac1cb3",
+      "cat": "tw",
+      "title": "郵局重要新制「今天起全國統一實施」！存款規定有變動，最新ATM 規則一次看",
+      "summary": "郵局存款跟提款機規定有新調整，今天起全國一起改版。",
+      "points": [
+        "郵局推出全新規定",
+        "全國同步正式實施",
+        "存款與ATM規則變動"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "32c581689d58",
+      "cat": "tw",
+      "title": "金融業超級法說周登場！新舊制獲利結構、股利政策生變？金控雙雄成焦點- 日報",
+      "summary": "金控雙雄法說會登場，今年賺錢方式跟發股利方式備受關注。",
+      "points": [
+        "金融業超級法說周開始",
+        "金控雙雄是全場焦點",
+        "獲利結構與股利有變數"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "b95c1ff13ba4",
+      "cat": "tw",
+      "title": "保險業2026三大新制倒數，壽險準備金破兆元，如何重塑金融產業版圖？-財經焦點情報站",
+      "summary": "保險業2026年將迎三大新規定，壽險業準備金破兆元。",
+      "points": [
+        "保險業面臨三大新制",
+        "壽險準備金超過兆元",
+        "將改變整體金融生態"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "ba64400e130c",
+      "cat": "tw",
+      "title": "職安新制上路 高溫防護成企業治理新課題",
+      "summary": "新的勞工安全規定上路，公司老闆得注意防範高溫上工。",
+      "points": [
+        "職安新規定正式上路",
+        "高溫防護成企業新考題",
+        "老闆得顧好員工防暑"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "7c7e55f282e6",
+      "cat": "tw",
+      "title": "屋頂型新政策8月上路 太陽能模組廠迎百億商機",
+      "summary": "屋頂型太陽能新政策8月上路，模組廠準備賺百億商機。",
+      "points": [
+        "屋頂型新政策8月實施",
+        "太陽能模組廠迎來利多",
+        "預估有百億商機可賺"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "e4ec32d9f0e3",
+      "cat": "tw",
+      "title": "台灣1銀行新制明天上路！這類帳戶「提款上限縮水至2萬元」，ATM、 簽帳金融卡都受影響",
+      "summary": "某家銀行明天起改規定，特定帳戶提款上限縮減到2萬元。",
+      "points": [
+        "銀行帳戶新制明天上路",
+        "特定帳戶提款降到2萬",
+        "ATM與簽帳卡都受影響"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "dd8f7d02fe6f",
+      "cat": "tw",
+      "title": "＜財經週報-退休理財＞勞退純舊制開放銜接新制 11.5萬資深勞工可結存移入享收益",
+      "summary": "勞退舊制開放轉新制，11.5萬名資深勞工可把錢移過去賺收益。",
+      "points": [
+        "勞退舊制可銜接新制",
+        "11.5萬資深勞工受惠",
+        "舊制結存移入可享收益"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "d89a128e32e3",
+      "cat": "tw",
+      "title": "台灣1銀行新規9/1起實施！「沒注意戶頭有錢領不出」提款轉帳大縮水，全國7 大銀行新制一文看",
+      "summary": "多家銀行9月起緊縮提款跟轉帳，沒注意可能錢領不出來。",
+      "points": [
+        "7大銀行新制9/1上路",
+        "提款跟轉帳額度縮水",
+        "小心戶頭有錢卻領不出"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "a60d43017308",
+      "cat": "tw",
+      "title": "回應美智庫央行反駁：壽險匯率會計新制無關匯率政策| 產經",
+      "summary": "央行回應美智庫，強調壽險匯率會計新制跟匯率政策無關。",
+      "points": [
+        "央行回應美國智庫說法",
+        "澄清壽險會計新制爭議",
+        "強調與匯率政策無關"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "7fcfe6c21da6",
+      "cat": "tw",
+      "title": "澳洲推天然氣新制限制出口　經濟部：不影響台灣採購合約",
+      "summary": "澳洲限制天然氣出口，經濟部表示台灣買天然氣不受影響。",
+      "points": [
+        "澳洲推出天然氣出口新制",
+        "經濟部出面說明狀況",
+        "台灣採購合約不受影響"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "d2b0e64abba6",
+      "cat": "yt",
+      "title": "富邦證券YouTube訂閱突破50萬深化數位金融教育打造全民投資學習新標竿| 理財",
+      "summary": "富邦證券YouTube訂閱突破50萬深化數位金融教育打造全民投資學習新標竿| 理財&nbsp;&nbsp;非凡新聞台...",
+      "points": [
+        "富邦證券YouTube訂閱突破50萬深化數位金融教育打造全民投資學習新標竿| 理財&nbsp;&nbsp;非凡新聞台"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "0cbd80451b2e",
+      "cat": "yt",
+      "title": "AI股還能抱？蔡明翰曝：何時止跌盯1指標",
+      "summary": "AI股還能抱？蔡明翰曝：何時止跌盯1指標&nbsp;&nbsp;鏡週刊Mirror Media...",
+      "points": [
+        "AI股還能抱？蔡明翰曝：何時止跌盯1指標&nbsp;&nbsp;鏡週刊Mirror Media"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "ca6dbf41b961",
+      "cat": "yt",
+      "title": "Intel財報大驚喜 AI需求真的全面回來了？",
+      "summary": "Intel財報大驚喜 AI需求真的全面回來了？&nbsp;&nbsp;鏡週刊Mirror Media...",
+      "points": [
+        "Intel財報大驚喜 AI需求真的全面回來了？&nbsp;&nbsp;鏡週刊Mirror Media"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "8ce630d03077",
+      "cat": "yt",
+      "title": "富邦證券榮獲金融教育貢獻獎「最佳創新獎金質獎」",
+      "summary": "富邦證券榮獲金融教育貢獻獎「最佳創新獎金質獎」&nbsp;&nbsp;中央社 CNA...",
+      "points": [
+        "富邦證券榮獲金融教育貢獻獎「最佳創新獎金質獎」&nbsp;&nbsp;中央社 CNA"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
+    {
+      "id": "a201a445f955",
+      "cat": "yt",
+      "title": "台灣多少YouTube頻道靠粉絲贊助賺錢？在台經營16年，YouTube解密3 大影音趨勢",
+      "summary": "台灣多少YouTube頻道靠粉絲贊助賺錢？在台經營16年，YouTube解密3 大影音趨勢&nbsp;&nbsp;風傳媒...",
+      "points": [
+        "台灣多少YouTube頻道靠粉絲贊助賺錢？在台經營16年，YouTube解密3 大影音趨勢&nbsp;&nbsp;風傳媒"
+      ],
+      "ts": 1797495678.313764,
+      "time": "12/17 16:21"
+    },
     {
       "id": "e9aa07b29233",
       "cat": "tw",
