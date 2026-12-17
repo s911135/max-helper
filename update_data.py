@@ -9,30 +9,95 @@ HISTORY_FILE = os.path.join(BASE_DIR, 'history_prices.json')
 NEWS_CACHE_FILE = os.path.join(BASE_DIR, 'news_cache.json')
 CONFIG_FILE = os.path.join(BASE_DIR, 'config.json')
 
-NOISE_KW = ('5折起', '折起', '抽獎', '有機會', '加價購', '滿額贈', 'Uber One', 'pandapro', '訂閱制', '會員制')
+PRICE_CACHE_FILE = os.path.join(BASE_DIR, 'price_cache.json')
+DM_CACHE_FILE = os.path.join(BASE_DIR, 'dm_cache.json')
+
+NOISE_KW = ('5折起', '折起', '抽獎', '有機會', '加價購', '滿額贈', 'Uber One', 'pandapro', '訂閱制', '會員制', '指定商品', '特選飲品')
 BASE_PRICE_DB = {
     '大杯美式': (45, '杯'), '大杯拿鐵': (55, '杯'), '特大美式': (60, '杯'), '特大拿鐵': (70, '杯'),
     '濃萃美式': (50, '杯'), '濃萃拿鐵': (60, '杯'), '那堤': (135, '杯'), '美式咖啡': (115, '杯'),
     '星冰樂': (150, '杯'), '衛生紙': (210, '串'), '鮮乳': (92, '瓶'), '茶葉蛋': (13, '顆'),
     '霜淇淋': (49, '支'), '思樂冰': (39, '杯'), '珍珠奶茶': (65, '杯'), '泡麵': (55, '碗'),
     '水餃': (120, '包'), '哈根達斯': (129, '杯'), '礦泉水': (20, '瓶'), '可樂': (29, '瓶'),
-    '啤酒': (45, '罐'), '威士忌': (750, '瓶'), '紅酒': (450, '瓶'), '高粱': (550, '瓶')
+    '啤酒': (45, '罐'), '威士忌': (750, '瓶'), '紅酒': (450, '瓶'), '高粱': (550, '瓶'),
+    '雞胸肉': (59, '片'), '地瓜': (35, '顆'), '御飯糰': (35, '顆'), '便當': (89, '份'),
+    '洗衣精': (169, '瓶'), '洗髮精': (199, '瓶'), '牙膏': (89, '條'), '食用油': (159, '瓶')
 }
 TW_CITIES = ('台北', '新北', '桃園', '台中', '台南', '高雄', '基隆', '新竹', '苗栗', '彰化', '南投', '雲林', '嘉義', '屏東', '宜蘭', '花蓮', '台東', '澎湖', '金門', '連江')
 BRAND_MAP = {
     'px': [('全聯', ['全聯', 'PX Mart']), ('家樂福', ['家樂福', 'Carrefour']), ('大潤發', ['大潤發']), ('好市多', ['好市多', 'Costco'])],
     'cvs': [('7-11', ['7-11', '7-ELEVEN', '小七']), ('全家', ['全家', 'FamilyMart']), ('萊爾富', ['萊爾富']), ('OK超商', ['OK超商']), ('星巴克', ['星巴克', 'Starbucks'])],
     'delivery': [('Uber Eats', ['Uber Eats', 'UberEats']), ('foodpanda', ['foodpanda', '熊貓'])],
-    'gamefree': [('Steam', ['Steam']), ('Epic', ['Epic Games', 'Epic']), ('iOS', ['iOS', 'App Store']), ('Android', ['Android', 'Google Play'])]
+    'gamefree': [('Steam', ['Steam']), ('Epic', ['Epic Games', 'Epic']), ('iOS', ['iOS', 'App Store'])]
 }
 RSS_QUERIES = [
     ('px', '全聯 OR 家樂福 OR 好市多 買一送一 OR 半價 OR 5折'),
     ('cvs', '7-11 OR 全家 OR 星巴克 買一送一 OR 5折 OR 半價'),
     ('delivery', 'Uber Eats OR foodpanda 優惠碼 OR 折扣 OR 買一送一'),
     ('free', '免費領 OR 0元 OR 免費兌換 優惠'),
-    ('gamefree', 'Steam OR Epic 限免 OR 限時免費'),
+    ('gamefree', 'Steam OR Epic OR iOS 限免 OR 限時免費'),
     ('local', '台中 OR 苗栗 OR 高雄 OR 台北 半價 OR 優惠券 OR 折抵')
 ]
+
+def lookup_unit_price(title, p_cache):
+    m = re.search(r'(\d+)\s*元', title)
+    if m and int(m.group(1)) > 5:
+        return int(m.group(1)), '份'
+    for kw, (bp, u_name) in BASE_PRICE_DB.items():
+        if kw in title:
+            return bp, u_name
+    key = re.sub(r'[^\w\u4e00-\u9fff]', '', title)[:12]
+    if key in p_cache:
+        return p_cache[key][0], p_cache[key][1]
+    if len(key) >= 3:
+        for it in fetch_rss(key + ' 原價 元', 4):
+            txt = (it.findtext('title') or '') + ' ' + (it.findtext('description') or '')
+            pm = re.search(r'原價[^\d]{0,4}(\d{2,4})\s*元', txt)
+            if pm:
+                val = int(pm.group(1))
+                p_cache[key] = [val, '份']
+                return val, '份'
+    return 0, '份'
+
+def fetch_dm_deals(cfg, dm_cache):
+    week_key = datetime.now().strftime('%Y-W%W')
+    if dm_cache.get('week') == week_key and isinstance(dm_cache.get('items'), list):
+        return dm_cache['items']
+    dm_raw = []
+    for store_q in ('全聯 檔期 DM 買一送一', '家樂福 檔期 DM 買一送一'):
+        for it in fetch_rss(store_q, 6):
+            t = (it.findtext('title') or '').split(' - ')[0].strip()
+            d = re.sub(r'<[^>]+>', '', it.findtext('description') or '')[:120]
+            if t:
+                dm_raw.append(t + '：' + d)
+    api_key = cfg.get('gemini_api_key', '')
+    if not dm_raw or not api_key:
+        return dm_cache.get('items', [])
+    try:
+        from google import genai
+        from google.genai import types
+        client = genai.Client(api_key=api_key)
+        prompt = (
+            '從以下量販檔期資訊提取嚴格符合「買一送一」或「5折」的真實商品（上限15筆，無則回傳[]），禁用「指定商品」等假字。'
+            '回傳 JSON 陣列，每筆含 store(全聯或家樂福)、title(純品名)、orig_price(整數原價)、unit(量詞如串/瓶/包)。\n'
+            + '\n'.join(dm_raw[:8])
+        )
+        for mname in ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']:
+            try:
+                r = client.models.generate_content(
+                    model=mname, contents=prompt,
+                    config=types.GenerateContentConfig(response_mime_type='application/json')
+                )
+                arr = json.loads((r.text or '').strip())
+                if isinstance(arr, list) and arr:
+                    dm_cache['week'] = week_key
+                    dm_cache['items'] = arr[:15]
+                    return dm_cache['items']
+            except Exception:
+                time.sleep(4)
+    except Exception:
+        pass
+    return dm_cache.get('items', [])
 
 def load_json(path, default):
     if not os.path.exists(path):
@@ -68,35 +133,7 @@ def fetch_rss(query, limit=12):
     except Exception:
         return []
 
-def parse_deal_item(cat, raw, history, cfg):
-    if any(nk in raw for nk in NOISE_KW):
-        return None
-    if cat in ('px', 'cvs') and not any(k in raw for k in ('買一送一', '買1送1', '5折', '半價')):
-        return None
-    if cat == 'free' and not any(k in raw for k in ('0元', '免費', '$0')):
-        return None
-    if cat == 'delivery' and not any(k in raw for k in ('買一送一', '5折', '6折', '半價', '折抵', '優惠碼')):
-        return None
-
-    store = '精選優惠'
-    if cat == 'local':
-        store = next((c for c in TW_CITIES if c in raw), '全台')
-    elif cat == 'free':
-        store = 'LINE' if 'LINE' in raw.upper() else '免費好康'
-    else:
-        for b_name, kws in BRAND_MAP.get(cat, []):
-            if any(k.lower() in raw.lower() for k in kws):
-                store = b_name
-                break
-
-    title = re.sub(r'【[^】]+】|\[[^\]]+\]|(快衝|限時|今起|連續\d+天|僅此一天|大放送|快搶)[！!：:，,]*', '', raw).strip()
-    m = re.search(r'(\d+)\s*元', title)
-    raw_p, unit = (int(m.group(1)), '份') if m else (0, '份')
-    for kw, (bp, u_name) in BASE_PRICE_DB.items():
-        if kw in title:
-            raw_p, unit = bp, u_name
-            break
-
+def build_deal_card(cat, store, title, raw_p, unit, history, cfg, link=''):
     val = 0.0
     if cat == 'free':
         price_str = '$0 / 份'
@@ -109,8 +146,7 @@ def parse_deal_item(cat, raw, history, cfg):
         val = round(raw_p * 0.6, 1)
         price_str = '$' + (str(int(val)) if val.is_integer() else str(val)) + ' / ' + unit
     else:
-        val = float(raw_p)
-        price_str = ('$' + str(raw_p) + ' / ' + unit) if raw_p > 0 else '依活動實付均價'
+        return None
 
     tips = {'全聯': '搭配全支付／PX Pay結帳回饋', '家樂福': '刷家樂福聯名卡／OPEN錢包更省', '7-11': 'OPEN錢包綁指定卡享加碼', '全家': '全盈+PAY／台新Pay結帳優惠', '星巴克': '星禮程或LINE Pay結帳適用', 'Uber Eats': '台中地區可使用｜結帳輸入優惠碼實付6折以下', 'foodpanda': '台中地區可使用｜套用外送折扣碼享均價'}
     tip = '限時免費截止前登入官方帳號領取永久保留' if cat == 'gamefree' else tips.get(store, '搭配高回饋行動支付結帳更划算')
@@ -124,18 +160,62 @@ def parse_deal_item(cat, raw, history, cfg):
                 is_low = True
                 tags.insert(0, '🏆 史低')
                 send_tg('🏆 史低警報：' + store + ' - ' + title + ' (' + price_str + ')', cfg)
-    return {'category': cat, 'store': store, 'title': title, 'unit_price': price_str, 'tip': tip, 'tags': tags, 'is_low': is_low}
+    out = {'category': cat, 'store': store, 'title': title, 'unit_price': price_str, 'tip': tip, 'tags': tags, 'is_low': is_low}
+    if link:
+        out['link'] = link
+    return out
+
+def parse_deal_item(cat, raw, history, cfg, p_cache, link=''):
+    if any(nk in raw for nk in NOISE_KW):
+        return None
+    if cat in ('px', 'cvs') and not any(k in raw for k in ('買一送一', '買1送1', '5折', '半價')):
+        return None
+    if cat == 'free' and not any(k in raw for k in ('0元', '免費', '$0')):
+        return None
+    if cat == 'delivery' and not any(k in raw for k in ('買一送一', '5折', '6折', '半價', '折抵', '優惠碼')):
+        return None
+    store = '精選優惠'
+    if cat == 'local':
+        store = next((c for c in TW_CITIES if c in raw), '全台')
+    elif cat == 'free':
+        store = 'LINE' if 'LINE' in raw.upper() else '免費好康'
+    else:
+        for b_name, kws in BRAND_MAP.get(cat, []):
+            if any(k.lower() in raw.lower() for k in kws):
+                store = b_name
+                break
+    title = re.sub(r'【[^】]+】|\[[^\]]+\]|(快衝|限時|今起|連續\d+天|僅此一天|大放送|快搶)[！!：:，,]*', '', raw).strip()
+    raw_p, unit = lookup_unit_price(title, p_cache)
+    return build_deal_card(cat, store, title, raw_p, unit, history, cfg, link)
+
 def fetch_deals(history, cfg):
+    p_cache = load_json(PRICE_CACHE_FILE, {})
+    dm_cache = load_json(DM_CACHE_FILE, {})
     deals, seen = [], set()
+    for dm in fetch_dm_deals(cfg, dm_cache):
+        st, tt = str(dm.get('store', '全聯')).strip(), str(dm.get('title', '')).strip()
+        op, un = int(dm.get('orig_price', 0)), str(dm.get('unit', '件')).strip()
+        if tt and op > 0 and tt not in seen:
+            seen.add(tt)
+            card = build_deal_card('px', st, tt + ' 買一送一', op, un, history, cfg)
+            if card:
+                deals.append(card)
     for cat, q in RSS_QUERIES:
         for it in fetch_rss(q, 10):
             raw = (it.findtext('title') or '').split(' - ')[0].strip()
             if not raw or raw in seen:
                 continue
             seen.add(raw)
-            parsed = parse_deal_item(cat, raw, history, cfg)
+            lnk = ''
+            if cat == 'gamefree':
+                desc = it.findtext('description') or ''
+                m = re.search(r'href="(https?://[^"]+)"', desc)
+                lnk = m.group(1) if m else (it.findtext('link') or '').strip()
+            parsed = parse_deal_item(cat, raw, history, cfg, p_cache, lnk)
             if parsed:
                 deals.append(parsed)
+    save_json(PRICE_CACHE_FILE, p_cache)
+    save_json(DM_CACHE_FILE, dm_cache)
     return deals
 
 def fetch_market(cfg, old_mkt):

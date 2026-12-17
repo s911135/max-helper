@@ -106,6 +106,35 @@ html.font-large .grid-auto, html.font-xlarge .grid-auto { grid-template-columns:
 .news-summary { font-weight:600; color:var(--accent); margin-bottom:6px; font-size:0.92em; line-height:1.45; }
 .news-points { padding-left:18px; font-size:0.88em; color:var(--text); }
 .news-points li { margin-bottom:4px; }
+
+/* === Tab 1: Daily Deals (.deal-*) === */
+.deal-filters { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 8px; padding: 4px 0 12px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.deal-filters::-webkit-scrollbar { display: none; }
+.deal-pill { flex: 0 0 auto; padding: 6px 14px; border-radius: 999px; font-size: 0.9em; font-weight: 600; background: var(--bg-pill); color: var(--text-sub); border: 1px solid var(--border-color); cursor: pointer; }
+.deal-pill.active { background: var(--bg-pill-active); color: #ffffff; border-color: var(--bg-pill-active); }
+.deal-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+@media (min-width: 600px) { .deal-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 901px) {
+  .deal-grid { grid-template-columns: repeat(6, 1fr); }
+  html.font-large .deal-grid, html.font-xlarge .deal-grid { grid-template-columns: repeat(3, 1fr); }
+}
+html.font-large .deal-grid, html.font-xlarge .deal-grid { grid-template-columns: 1fr; }
+@media (min-width: 901px) {
+  html.font-large .deal-grid, html.font-xlarge .deal-grid { grid-template-columns: repeat(3, 1fr); }
+}
+.deal-grid.is-gamefree { grid-template-columns: 1fr; }
+@media (min-width: 901px) {
+  .deal-grid.is-gamefree { grid-template-columns: repeat(2, 1fr); }
+  html.font-large .deal-grid.is-gamefree, html.font-xlarge .deal-grid.is-gamefree { grid-template-columns: 1fr; }
+}
+.deal-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 12px; box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between; text-decoration: none; color: inherit; }
+.deal-store { font-size: 0.85em; font-weight: 700; color: var(--text-brand); margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deal-title { font-size: 0.96em; font-weight: 600; color: var(--text-main); line-height: 1.38; height: 2.76em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin-bottom: 6px; }
+.deal-price { font-size: 1.12em; font-weight: 800; color: var(--text-price); margin-bottom: 6px; }
+.deal-tip { font-size: 0.82em; color: var(--text-muted); line-height: 1.35; border-top: 1px dashed var(--border-color); padding-top: 6px; }
+.deal-low-badge { display: inline-block; background: #FFF3CD; color: #856404; font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-right: 4px; }
+.deal-empty { text-align: center; padding: 36px 16px; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; grid-column: 1 / -1; }
+
 </style>
 </head>
 <body>
@@ -132,7 +161,18 @@ html.font-large .grid-auto, html.font-xlarge .grid-auto { grid-template-columns:
   </div>
 </header>
 
-<section id="tab-1" class="tab-section active"><div class="container" style="padding-top:12px;"><div class="empty-box">每日優惠容器就緒</div></div></section>
+<section id="tab-1" class="tab-section active">
+  <div class="deal-filters" id="dealFilters">
+    <button type="button" class="deal-pill active" data-dcat="all">全部</button>
+    <button type="button" class="deal-pill" data-dcat="px">量販</button>
+    <button type="button" class="deal-pill" data-dcat="cvs">超商</button>
+    <button type="button" class="deal-pill" data-dcat="free">免費</button>
+    <button type="button" class="deal-pill" data-dcat="delivery">外送</button>
+    <button type="button" class="deal-pill" data-dcat="local">地區</button>
+    <button type="button" class="deal-pill" data-dcat="gamefree">限免</button>
+  </div>
+  <div class="deal-grid" id="dealGrid"></div>
+</section>
 <section id="tab-2" class="tab-section"><div class="container" style="padding-top:12px;"><div class="empty-box">市場觀察容器就緒</div></div></section>
 
 <section id="tab-3" class="tab-section">
@@ -162,7 +202,79 @@ html.font-large .grid-auto, html.font-xlarge .grid-auto { grid-template-columns:
 
 <script>
 window.APP_DATA = null;
-window.renderTab1 = window.renderTab1 || function(data) {};
+window._dealsCache = [];
+window._dealCat = 'all';
+
+function escDealHtml(str) {
+  return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function drawDeals() {
+  var grid = document.getElementById('dealGrid');
+  if (!grid) return;
+  var cat = window._dealCat || 'all';
+  var list = window._dealsCache || [];
+  var filtered = [];
+  var i, item;
+  for (i = 0; i < list.length; i++) {
+    item = list[i];
+    if (!item) continue;
+    if (cat === 'all') {
+      if (item.category !== 'gamefree') filtered.push(item);
+    } else if (item.category === cat) {
+      filtered.push(item);
+    }
+  }
+  grid.className = (cat === 'gamefree') ? 'deal-grid is-gamefree' : 'deal-grid';
+  if (!filtered.length) {
+    grid.innerHTML = '<div class="deal-empty">目前無符合嚴格門檻之新優惠</div>';
+    return;
+  }
+  var html = [];
+  for (i = 0; i < filtered.length; i++) {
+    item = filtered[i];
+    var isGame = (item.category === 'gamefree' && item.link);
+    var tagOpen = isGame ? '<a class="deal-card" href="' + escDealHtml(item.link) + '" target="_blank" rel="noopener noreferrer">' : '<div class="deal-card">';
+    var tagClose = isGame ? '</a>' : '</div>';
+    var badge = item.is_low ? '<span class="deal-low-badge">🏆 史低</span>' : '';
+    var storeTxt = escDealHtml(item.store || '');
+    var titleTxt = escDealHtml(item.title || '');
+    var priceTxt = escDealHtml(item.unit_price || '');
+    var tipTxt = escDealHtml(item.tip || '');
+    html.push(
+      tagOpen +
+      '<div>' +
+      '<div class="deal-store">' + storeTxt + '</div>' +
+      '<div class="deal-title">' + titleTxt + '</div>' +
+      '<div class="deal-price">' + priceTxt + '</div>' +
+      '</div>' +
+      '<div class="deal-tip">' + badge + tipTxt + '</div>' +
+      tagClose
+    );
+  }
+  grid.innerHTML = html.join('');
+}
+
+window.renderTab1 = function(data) {
+  window._dealsCache = (data && data.deals && data.deals.length) ? data.deals : [];
+  var box = document.getElementById('dealFilters');
+  if (box && !box._bound) {
+    box._bound = true;
+    box.onclick = function(e) {
+      var btn = e.target || e.srcElement;
+      if (!btn || !btn.getAttribute) return;
+      var c = btn.getAttribute('data-dcat');
+      if (!c) return;
+      window._dealCat = c;
+      var pills = box.getElementsByClassName('deal-pill');
+      for (var j = 0; j < pills.length; j++) {
+        pills[j].className = (pills[j].getAttribute('data-dcat') === c) ? 'deal-pill active' : 'deal-pill';
+      }
+      drawDeals();
+    };
+  }
+  drawDeals();
+};
 window.renderTab2 = window.renderTab2 || function(data) {};
 
 (function() {

@@ -1,44 +1,11 @@
 {
-  "updated_at": "12/17 23:56",
+  "updated_at": "12/18 00:30",
   "deals": [
     {
       "category": "px",
       "store": "全聯",
       "title": "雙12全聯買一送一！不倒翁拉麵14元、五香瓜子31元 橙子每顆13元 | 生活消費 | 生活",
       "unit_price": "$7 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "全聯不要等周日才去買！內行主婦都挑「這2天」優惠最多：買一送一、 更便宜折價超省",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "火鍋食材優惠接力！全聯湯底第2件5折大全聯生鮮滿588元贈50元券- 生活新聞",
-      "unit_price": "$294 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "五省級／全聯逾300款商品買一送一 好市多黑五同步開跑",
-      "unit_price": "依活動實付均價",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
@@ -60,7 +27,30 @@
       "category": "px",
       "store": "全聯",
       "title": "全聯140項商品買一送一！咖啡14元、氣泡水12元，萬聖節糖果、衛生紙必買",
-      "unit_price": "$105 / 串",
+      "unit_price": "$7 / 份",
+      "tip": "搭配全支付／PX Pay結帳回饋",
+      "tags": [
+        "🏆 史低",
+        "全聯"
+      ],
+      "is_low": true
+    },
+    {
+      "category": "px",
+      "store": "全聯",
+      "title": "火鍋食材優惠接力！全聯湯底第2件5折大全聯生鮮滿588元贈50元券- 生活新聞",
+      "unit_price": "$294 / 份",
+      "tip": "搭配全支付／PX Pay結帳回饋",
+      "tags": [
+        "全聯"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "px",
+      "store": "全聯",
+      "title": "全聯買一送一！洗髮精、保健品都有　萬家福零食泡麵5折",
+      "unit_price": "$27.5 / 碗",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
@@ -75,171 +65,6 @@
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "Uber Eats十週年！王品鍋物買一送一、全聯火鍋食材6折",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "Uber Eats跨品牌火鍋季登場！全聯、王品推優惠人氣鍋物買一送一- 生活",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "家樂福",
-      "title": "家樂福全面退場！全台門市今天改名「買一送一、天天10元」， 優惠促銷時間地點一次看",
-      "unit_price": "$5 / 份",
-      "tip": "刷家樂福聯名卡／OPEN錢包更省",
-      "tags": [
-        "家樂福"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克今天買一送一！12/14週一限定「好友分享日」，大杯飲料免費多一杯",
-      "unit_price": "依活動實付均價",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "全家",
-      "title": "全家「咖啡買1送1」12/14開賣，3天美式買1送1、拿鐵、 金桔揪喝檸49元，4款飲品優惠一次看！",
-      "unit_price": "$24.5 / 份",
-      "tip": "全盈+PAY／台新Pay結帳優惠",
-      "tags": [
-        "全家"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "精選優惠",
-      "title": "85度C平安夜大杯咖啡「第二杯30元」 麵包第2件半價",
-      "unit_price": "$15 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "精選優惠"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "7-11",
-      "title": "限5天！7-11超多半價商品 全家買1送1飲料15元、美廉社炊粉19元 | 生活消費 | 生活",
-      "unit_price": "$7.5 / 份",
-      "tip": "OPEN錢包綁指定卡享加碼",
-      "tags": [
-        "7-11"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克買一送一12/7「1天」！焦糖瑪奇朵、星冰樂、太妃核果那堤都有？加碼「第2杯半價」優惠期間曝光",
-      "unit_price": "$67.5 / 杯",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克買一送一！太妃核果第２杯半價、矮袋鼠聯名萌翻，CAMA買100送17",
-      "unit_price": "依活動實付均價",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "1天！85℃大杯咖啡30元　星巴克買1送1活動倒數",
-      "unit_price": "$15 / 份",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "「星巴克第2杯半價」優惠12/15開賣，9大飲品快閃3天，﻿太妃核果那堤、星冰樂全都有！",
-      "unit_price": "$67.5 / 杯",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克買一送一！太妃核果那堤半價、星沁爽99元、星冰樂送餅乾 | 美食旅遊 | 生活",
-      "unit_price": "$67.5 / 杯",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克12／16起金星「大杯以上買一送一」 非會員推「第二杯半價」",
-      "unit_price": "依活動實付均價",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "delivery",
-      "store": "精選優惠",
-      "title": "免費送必勝客披薩！11月「美食＋手搖」優惠，可不可、吉野家買一送一",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "精選優惠"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "delivery",
-      "store": "Uber Eats",
-      "title": "Uber Eats 買一送一！週週抽東京機票、iPhone 台灣用戶 10 年來「最愛美食」大公開",
-      "unit_price": "依活動實付均價",
-      "tip": "台中地區可使用｜結帳輸入優惠碼實付6折以下",
-      "tags": [
-        "Uber Eats"
       ],
       "is_low": false
     },
@@ -267,12 +92,12 @@
     },
     {
       "category": "free",
-      "store": "免費好康",
-      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
+      "store": "LINE",
+      "title": "基隆82家有愛店家推聖誕優惠！加LINE輸入4個字免費領 買一送一、滿千折百都有",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
-        "免費好康"
+        "LINE"
       ],
       "is_low": false
     },
@@ -289,12 +114,12 @@
     },
     {
       "category": "free",
-      "store": "LINE",
-      "title": "基隆82家有愛店家推聖誕優惠！加LINE輸入4個字免費領 買一送一、滿千折百都有",
+      "store": "免費好康",
+      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
-        "LINE"
+        "免費好康"
       ],
       "is_low": false
     },
@@ -351,7 +176,8 @@
       "tags": [
         "Epic"
       ],
-      "is_low": false
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXgyNlVJdkl2OFhHSnBidHpVNktTdDhBUG10VzVlSjdwWERPRGRHeERRdUxDbUVSOFUyT19wSDU4WTlHUWVkRlU4X3ZLLU5kS19Dd3EySl9jeURNQUwtYUd1aTZTR0tQc0YycDVEVjNQWUl6R3FFcUNPU01SdVd4emt4eEtfZWdPR201OTF4cVZNdHhtZ1Z6MFM3WHZla0dqRXdubTZCQVdVdzVwbm82ZGx1eUJ4c2t5dVE?oc=5"
     },
     {
       "category": "gamefree",
@@ -362,7 +188,8 @@
       "tags": [
         "Steam"
       ],
-      "is_low": false
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52QWpQZnkzMVBjbmVycTYzY1lvZ1YyQklEZzd2VHFlNktvRjNkR1RFN3g5X1FpTEl3NFlVeTFmN3dZa1VHYklGaWxJUldiX1N3NkHSAVJBVV95cUxOdkFqUGZ5MzFQY25lcnE2M2NZb2dWMkJJRGc3dlRxZTZLb0YzZEdURTd4OV9RaUxJdzRZVXkxZjd3WWtVR2JJRmlsSVJXYl9TdzZB?oc=5"
     },
     {
       "category": "gamefree",
@@ -373,18 +200,8 @@
       "tags": [
         "Steam"
       ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qTEZ6OUd6QkFULXFxam8ydWhRVVE5X2xNU0VJUDdxWHFVQkdIeTZSczM4b2NTcUZ4M0RkaUM4amRYa3c2Y2ROZzRHTmx4ZzQ4STJyQlNSdkdoRGlfTC1J?oc=5"
     },
     {
       "category": "gamefree",
@@ -395,7 +212,20 @@
       "tags": [
         "Steam"
       ],
-      "is_low": false
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TWl9vN0pPS0RuUkhFRVdUamZWR0ZyV1BiM1JDeHFEVmdNdEZJQjhnRXk4NEZES28wbWJYTzNmaldvdnZLU1NoRkc3U2dqQm0xN3c?oc=5"
+    },
+    {
+      "category": "gamefree",
+      "store": "Steam",
+      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "tags": [
+        "Steam"
+      ],
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81akNWRXlXNThfWF9BZnhiU0Vwak0wd0MwVzlDSGNJQXUyaGQxMVdaZGRWY3RVZmZmNldaQ2QwZXpMTzU4TThwaG1aYUdMeFpDTzVKRlZsSFVHWlg3X2ZzaEtFcUFzTDNIMXpWVElST0xWRGx3SFE?oc=5"
     },
     {
       "category": "gamefree",
@@ -406,7 +236,8 @@
       "tags": [
         "Epic"
       ],
-      "is_low": false
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tX19iY3h5RGEwVGlaRUpLRklabDJNT3JNOGs2QjRyR3NYbGJKTGlEQ201Wmc2UW1OVmRscThZblhzNVZVU0psNGlfZFHSAVJBVV95cUxPaVhwVjhpQlRzUUszMkUySHpHQ1pwMTVSSVVkMGNTN1kxdGZEVVJPVldaam1QNVRuU3JNOV8tMThYRkJUTEdBblo5UXg5VnFsUnZ3?oc=5"
     },
     {
       "category": "gamefree",
@@ -417,154 +248,50 @@
       "tags": [
         "Steam"
       ],
-      "is_low": false
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQa00yOFhtMllyTW5HS3ZxT0Q2R2swYnp1bmlQcThIellPS1ZTelNOSGs1SjdHT1Vwam5TUU1UOVlvcDBiTl81Y2lIQlNnUjdTbXBkX2VnbUQ4ZVk0TlB3RmItWm9fckRxVVJLZi1sNHhsVUtiRXBuRnZ4TWRkZXpXUVEyOEdrREdGWDhuYkJYaS1SRV9ZN1NKMFE2bkM4TV94MWJDVzdUR214Tk90VlR5cDcxZnJuajlRaHNqcDBicTEyYXJNX0Y4WVNhR240TmdpamM3bFg0TzJjenEwWFpWelZjSmoxbDMxTTNkN09xQTZGaU9ibGxZdWhIckpEMHdKbjBvdkY5WVlLUDFjdksxS29ZVFdFYU9H?oc=5"
     },
     {
       "category": "gamefree",
-      "store": "Steam",
-      "title": "跨平台年末免費遊戲開跑 Epic神秘喜加一與Steam限免接力登場",
+      "store": "Epic",
+      "title": "Epic 台灣商店限免《怒海戰記》豪華版 12 月 18 日凌晨 0 時截止",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
-        "Steam"
+        "Epic"
       ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "Steam限免：極度好評西部射擊《Call of Juarez: Gunslinger》免費化身賞金獵人挑戰傳奇亡命之徒",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "Steam 兩款末日生存遊戲免費 轉收費前領取可永久保留",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "台北",
-      "title": "台北第１間「涮之華」來了！連３天吃到飽５折，250元起現切肉品、甜點暢吃",
-      "unit_price": "$250 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "台北"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "全台",
-      "title": "獨／珍奶放9小時半價賣 鮮奶酸、珍珠硬",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "全台"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "台北",
-      "title": "松菸插畫市集！2026台北插畫藝術節超過100攤，入場就送優惠券、打卡抽好禮|生活",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "台北"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "台中",
-      "title": "國旅補助 台中加碼 週週住台中 度假一整年",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "台中"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "台北",
-      "title": "台北、高雄麻辣鍋「開幕半價」！12/8起限3天說密語 整桌全部5折 | 美食旅遊 | 生活",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "台北"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "全台",
-      "title": "台灣知名麻辣火鍋宣布全面5折！雙店「連3天整桌半價」，訂位、 優惠規則曝光",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "全台"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "高雄",
-      "title": "「涮之華」南部首店插旗高雄夢時代！12月30日開幕，前2天指定時段吃到飽半價",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "高雄"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "全台",
-      "title": "高階健檢、自費疫苗可用！部立醫院健康幣折抵「最高200元」",
-      "unit_price": "$200 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "全台"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "高雄",
-      "title": "高雄百貨美食開戰！壽司郎巨幕迴轉壽司登場麻辣鍋背詩享半價- 生活",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "高雄"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "高雄",
-      "title": "討論牆 | 高雄「旗津X哈瑪星盛夏優惠券」7/25登場 搭船、聽歌、住宿、消費獲30元券",
-      "unit_price": "$30 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "高雄"
-      ],
-      "is_low": false
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40bnFHWnNjWG40eVh6MnJ2aVhia25USHBBN0NEZGlMc3B4WXpIZzdCQmh1dkxuV2JVMmIza1VMdWZ1NXd6SHlPWmxUTTZNZDFTb3NfUTlESnlWMWN2S2c?oc=5"
     }
   ],
   "market": {},
   "news": [
+    {
+      "id": "6e93016a7dce",
+      "cat": "tw",
+      "title": "今AI題材點燃投資買盤 6檔半導體ETF誰最夯？ | 民視新聞網 - LINE TODAY",
+      "ts": 1797503994,
+      "summary": "AI相關話題熱絡，帶動半導體ETF買氣升溫。",
+      "bullets": [
+        "市場資金明顯集中在人工智慧相關的半導體ETF產品。",
+        "直接讓台股的半導體與高科技ETF交易量放大、價格上揚。",
+        "整體偏向利多，好處是參與科技成長門檻降低，風險是短線追高容易買在相對高點。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "3e5a655eb7df",
+      "cat": "tw",
+      "title": "台股反攻千點！該追還是該賣？下一波布局！ - 鉅亨網",
+      "ts": 1797499939,
+      "summary": "台股出現千點反彈，投資人需思考進場或獲利了結。",
+      "bullets": [
+        "大盤指數單日或近期出現超過千點的大幅漲跌變動。",
+        "影響台股所有類股，特別是波動大的電子股與權值股。",
+        "整體多空不明，好處是提供交易機會，風險在於盤勢震盪劇烈容易受傷。"
+      ],
+      "ai_done": true
+    },
     {
       "id": "6e5fa08f41ed",
       "cat": "tw",
@@ -575,6 +302,188 @@
         "在人工智慧相關題材的資金追捧下，國內多檔半導體ETF股價止跌回升。",
         "這直接激勵台股科技類股與相關ETF投資人的帳面資產轉虧為盈。",
         "整體偏向利多，好處是投資人賺到資本利得，風險是AI題材若漲多過熱容易引發短線震盪。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "0846fe2713df",
+      "cat": "tw",
+      "title": "【即時新聞】聯電ADR狂飆5.99%！半導體強勢反攻帶動市場情緒 - CMoney投資網誌",
+      "ts": 1797494168,
+      "summary": "聯電ADR大漲，帶動半導體族群反攻氣氛。",
+      "bullets": [
+        "在美股交易的聯電存託憑證出現顯著漲幅，帶動隔日台股情緒。",
+        "直接激勵台股聯電及相關晶圓代工族群的買氣。",
+        "整體偏向利多，好處是提振短線投資信心，風險是美股若盤後翻黑隔天台股容易受影響。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "e3950e455686",
+      "cat": "yt",
+      "title": "MIC發布2027科技十大趨勢AI邁入主權與代理新賽局- 新聞 - MoneyDJ",
+      "ts": 1797492780,
+      "summary": "科技產業預測AI將走向主權與代理新賽局，創造新需求。",
+      "bullets": [
+        "資策會預估未來幾年科技趨勢，各國與企業將更強調自主AI與自動化代理系統。",
+        "這對台股的AI伺服器、半導體代工與軟體整合族群是明確的中長期業務成長機會。",
+        "整體偏向利多，好處是打開新的軟硬體採購需求，風險在於技術變動太快可能增加企業研發成本。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "45b5225a3550",
+      "cat": "tw",
+      "title": "【即時新聞】台股狂飆逾1300點帶動高價股走揚，川湖隨族群同步上漲！ - CMoney投資網誌",
+      "ts": 1797483461,
+      "summary": "台股大漲帶動高價股向上，特定個股跟著受惠。",
+      "bullets": [
+        "大盤大漲超過千點，帶動整體高價族群同步走高。",
+        "直接讓台股高價電子股與相關概念股如川湖等股價上揚。",
+        "整體偏向利多，好處是強勢股帶動市場氣氛，風險在於高價股回檔力道通常也很大。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "523acc424448",
+      "cat": "tw",
+      "title": "AI重塑半導體材料產業 SEMI揭五大結構性轉變 - 自由財經",
+      "ts": 1797421676,
+      "summary": "AI帶動半導體材料改變，產業面臨結構轉變。",
+      "bullets": [
+        "人工智慧發展促使半導體材料與製程需求出現五大結構性變化。",
+        "直接影響國內半導體化學品、材料供應商與設備廠的營運方向。",
+        "整體偏向利多，好處是創造新的技術與營收成長點，風險是業者若無法跟上技術轉型會被淘汰。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "b66c7e8052d5",
+      "cat": "tw",
+      "title": "台股市值前10大洗牌！台積電暴增30倍 4家新崛起 4家消失 - Newtalk新聞",
+      "ts": 1797400215,
+      "summary": "台股市值排行榜大洗牌，企業興衰交替速度加快。",
+      "bullets": [
+        "台積電市值暴增，同時有多家新公司擠進前十大，舊公司退場。",
+        "影響台股市值型ETF的成分股權重與投資組合表現。",
+        "整體多空參半，好處是代表產業不斷創新進步，風險是舊產業投資人資產可能縮水。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "a57903af7e42",
+      "cat": "tw",
+      "title": "台韓半導體產業現差距？南韓經研院最新報告：台灣晶片業對GDP貢獻達韓國2.5倍 | 張大任 | 新聞 - 風傳媒",
+      "ts": 1797345000,
+      "summary": "台灣晶片業對GDP貢獻遠超南韓，突顯產業實力。",
+      "bullets": [
+        "研究報告指出台灣半導體對國內生產毛額的貢獻度是南韓的多倍。",
+        "證明台灣半導體供應鏈在全球市場的關鍵地位與經濟價值。",
+        "整體偏向利多，好處是鞏固台股科技權值股的地位，風險是國際競爭對手隨時可能追趕上來。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "e3968701cf7e",
+      "cat": "intl",
+      "title": "TWA00 加權指數- 台幣今天爆量重貶創近一年新低，看懂「匯率風向球」的看盤心法- 股市爆料同學會 - CMoney",
+      "ts": 1797341873,
+      "summary": "新台幣近期重貶創下波段新低，反映資金外流與國際匯市的最新變化。",
+      "bullets": [
+        "台幣對美元匯率大幅滑落，代表外資匯出或是美元相對變強，國內資金動能受到壓抑。",
+        "對台股的電子出口族群匯兌收益有利，但對進口成本、海外旅遊族群與消費者的錢包較為不利。",
+        "整體偏向利空，好處是出口商財報可能較好看，風險是民生物品進口成本增加，通膨壓力上升。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "c5eef21c9437",
+      "cat": "intl",
+      "title": "不賣美股也能重創美元？「科技美元」藏1大破口台日韓資金成關鍵- 財經 - 中時新聞網",
+      "ts": 1797332883,
+      "summary": "亞洲國家龐大的美股投資部位成為影響全球匯率的重要隱藏變數。",
+      "bullets": [
+        "台日韓的民間與法人資金大量配置在美國資產，這些資金的匯率避險動作會牽動美元走向。",
+        "對美股大型股及國際匯市的波動度有顯著影響。",
+        "整體偏向潛在風險提醒，好處是讓投資人注意資產分散，風險是匯率突變會侵蝕投資報酬率。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "1ffbc9085e0a",
+      "cat": "tw",
+      "title": "台股今年20大飆股、重災股出列！南亞年飆逾3倍，「這三檔」股價卻腰斬？【2026年度回顧】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "ts": 1797321600,
+      "summary": "年度個股表現極端，強勢飆股與慘跌重災股同時出現。",
+      "bullets": [
+        "部分個股一年內價格翻倍，但也有少數個股股價腰斬。",
+        "影響持有特定傳產或電子飆股與地雷股的投資人荷包。",
+        "整體多空參半，好處是選對股票報酬率驚人，風險是選錯股票虧損慘重。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "ff3300fb68f8",
+      "cat": "tw",
+      "title": "大摩：全球 AI 半導體需求成長快速 看好台積電、聯發科等23檔台股 - 經濟日報",
+      "ts": 1797321600,
+      "summary": "外資法人看好AI晶片需求，點名多檔台廠受惠。",
+      "bullets": [
+        "大型外資機構預期全球人工智慧半導體需求將持續快速成長。",
+        "直接利好台積電、聯發科等台灣重量級晶片與半導體供應鏈。",
+        "整體偏向利多，好處是產業長線訂單有保障，風險是市場對財報期待過高若不如預期容易下跌。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "d0fbf268d74f",
+      "cat": "tw",
+      "title": "股災求生／台股力守36,000點！蔡明翰透露35,000點已加碼3檔股 下次出手等這點位 - 鏡週刊Mirror Media",
+      "ts": 1797317940,
+      "summary": "台股在高點震盪，專家建議分批進場布局。",
+      "bullets": [
+        "台股在相對高檔區間震盪，投資人關注拉回時的加碼點位。",
+        "影響一般散戶的持股信心與資金配置策略。",
+        "整體偏向中性，好處是提醒風險控管，風險在於若判斷錯跌幅可能套牢。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "105dfb025318",
+      "cat": "intl",
+      "title": "「科技美元」風光背後有隱憂 彭博：台日韓不賣美股也能重創美元 - 世界新聞網",
+      "ts": 1797314031,
+      "summary": "亞洲國家投資美股的資金規模龐大，若資金撤出將對美國匯市造成顯著壓力。",
+      "bullets": [
+        "台灣、日本與韓國累積了龐大的美股部位，這些資金的流向會直接牽動全球匯率的穩定。",
+        "對美股與美元匯率的影響最大，一旦亞洲資金大規模調整，可能導致美元出現較大波動。",
+        "整體偏向利空潛在風險，對一般人的好處是能看清國際資金動向，風險是匯率劇烈變化會影響進口物價。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "1cf65749118e",
+      "cat": "intl",
+      "title": "台日韓手握2.49兆美元美股 「科技美元」成美元新隱憂 - 鉅亨網",
+      "ts": 1797297061,
+      "summary": "亞洲三地投資美股金額龐大，匯集而成的資金結構成為影響美元的新變數。",
+      "bullets": [
+        "台日韓投資人手中握有巨額美股，這些跨國資金的匯兌需求足以左右美元的強弱走勢。",
+        "對跨國投資人與美股科技類股的資金動向有直接影響，須注意資金移動時的匯損。",
+        "整體偏向中性觀望，好處是提醒投資人注意匯率風險，風險是資金若同時撤出可能引發市場震盪。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "b66d3a780749",
+      "cat": "tw",
+      "title": "盤中速報 - 半導體業類股表現疲軟，跌幅2.02%，總成交額233.63億 - TradingView",
+      "ts": 1797296664,
+      "summary": "半導體類股盤中表現疲弱，出現拉回修正。",
+      "bullets": [
+        "半導體類股在交易中出現超過百分之二的跌幅與百億成交額。",
+        "直接影響台股半導體製造與相關供應鏈的短期股價表現。",
+        "整體偏向利空，好處是提供逢低撿便宜的機會，風險是短線賣壓可能尚未消化完畢。"
       ],
       "ai_done": true
     }
