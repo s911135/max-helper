@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 17:58",
+  "updated_at": "2026/12/17 18:00",
   "indices": {
     "tse": {
       "val": "38,267.23",
@@ -20,11 +20,12 @@
       "id": "d_0",
       "cat": "px",
       "store": "全聯福利中心",
-      "title": "品名",
-      "price": "$0",
-      "detail": "優惠明細",
+      "title": "h",
+      "price": "買一送一",
+      "detail": "t",
       "tags": [
-        "特價"
+        "全聯",
+        "買一送一"
       ],
       "is_atl": false
     },
@@ -32,11 +33,12 @@
       "id": "d_1",
       "cat": "cvs",
       "store": "7-ELEVEN",
-      "title": "品名",
-      "price": "買一送一",
-      "detail": "優惠明細",
+      "title": "h",
+      "price": "$22.5/杯",
+      "detail": "t",
       "tags": [
-        "超商"
+        "超商",
+        "咖啡"
       ],
       "is_atl": false
     },
@@ -44,23 +46,25 @@
       "id": "d_2",
       "cat": "cvs",
       "store": "全家便利商店",
-      "title": "品名",
-      "price": "$0",
-      "detail": "優惠明細",
+      "title": "h",
+      "price": "5折",
+      "detail": "t",
       "tags": [
-        "超商"
+        "超商",
+        "半價"
       ],
       "is_atl": false
     },
     {
       "id": "d_3",
       "cat": "free",
-      "store": "活動平台",
-      "title": "品名",
+      "store": "線上活動",
+      "title": "h",
       "price": "$0 限免",
-      "detail": "限免期限",
+      "detail": "t",
       "tags": [
-        "免費"
+        "免費",
+        "限時"
       ],
       "is_atl": false
     },
@@ -68,23 +72,25 @@
       "id": "d_4",
       "cat": "delivery",
       "store": "Uber Eats",
-      "title": "品名",
-      "price": "$0",
-      "detail": "折扣明細",
+      "title": "h",
+      "price": "5折",
+      "detail": "t",
       "tags": [
-        "外送"
+        "外送",
+        "優惠碼"
       ],
       "is_atl": false
     },
     {
       "id": "d_5",
       "cat": "local",
-      "store": "台北｜大安",
-      "title": "品名",
-      "price": "$0",
-      "detail": "折扣明細",
+      "store": "台中｜北屯",
+      "title": "h",
+      "price": "$88/串",
+      "detail": "t",
       "tags": [
-        "在地"
+        "在地美食",
+        "台中"
       ],
       "is_atl": false
     },
@@ -92,11 +98,12 @@
       "id": "d_6",
       "cat": "gamefree",
       "store": "Steam",
-      "title": "品名",
+      "title": "h",
       "price": "$0 限免",
-      "detail": "限免期限",
+      "detail": "t",
       "tags": [
-        "限免"
+        "Steam",
+        "限時免費"
       ],
       "is_atl": false
     }
