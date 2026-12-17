@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17 11:15:06",
+  "updated_at": "2026-12-17 11:30:05",
   "deals": [
     {
       "store": "全聯",
       "cat": "px",
-      "name": "全聯買一送一拚黑五！小雪火鍋湯底第二件5折　今滿千贈80",
+      "name": "全聯買一送一拚黑五！小雪火鍋湯底第二件5折 今滿千贈80",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oai0yemlHeU1FVGtjUFJkd3dPQmNJQldmb2JLenk0OWZzakZ6X2h2TlJ1WHVlUmktRHVtVmZGcjZSd1RQdmVTa1FpMHLSAVJBVV95cUxNdmFFRkY1TXVhWC1yX2NyMklscnJpeTRibEEwQ1VOWG5DRDdZWmFDSU9sMEduLXBWY0U3bXFHUGN6V0VKQ1NDX3ZrbkFDejE4cnJR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oai0yemlHeU1FVGtjUFJkd3dPQmNJQldmb2JLenk0OWZzakZ6X2h2TlJ1WHVlUmktRHVtVmZGcjZSd1RQdmVTa1FpMHI?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
     },
@@ -74,7 +74,7 @@
       "unit_price": 23.3,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
       "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVBGTmhjLTc0ejhuQzVBUEdCdVh1UWhzZDdOek1HeWNzN0Z0dWJyRkJ4dUlEVlMwa3ZnS2YyZUpHRUludjdDeHc2ek00bkIycUNBcXVnV3pJeTlJdzltaThtSzkwNkszMElWTndweHNuOUtNSWlxSTRHbEdlTEdzR0ZURXR4SjhhLXZ5eEhkMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDhPRS14RTkyT3MwbGFCaXd6UW4xZC1ScDg5SzdGbnJ6aDY0a3ZMOUo0RnJreUk0anp0bWdJTkdmQkhBNXhDalRhSjhDX2dHUzczWjJPQW9ZSG85ME5DOUZCS1RteTQ4TUV4alZZWjNuUnVyMUg2djhWNXljZ3poTjdUVEJfWGZxVVNYNGxtcw?oc=5",
       "is_atl": true,
       "price_text": "均價 $23.3 / 件"
     },
@@ -178,6 +178,17 @@
       "price_text": "門市/活動半價起"
     },
     {
+      "store": "台中/苗栗",
+      "cat": "local",
+      "name": "2026中元普渡採買攻略！萬家福、全聯買一送一，愛買推媽",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiLUJaaFo5bi1CTDlEZkg2X1Bqc2gtbGtzb21meEczbkpnWXV3VVowOEZKQnk5UHhIcTlJVHVDZFNNSGRjcXVQR1d0cXducnZZX1ln?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
+    },
+    {
       "store": "7-11",
       "cat": "cvs",
       "name": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2",
@@ -253,63 +264,41 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEhaREVvdVBBNGZublAxcWV6VThFaUIyQjNsamMwdTZzUEtON2J0czNocHFEOXFnZHQyX055SjRzRDMwZzEwT05lRkhqd0NVMXFjRXFlaGNtbGhQVDJHd0tYM2tJLVkyWVhldHNjdGlodUVRUjlObUFNREtMbGdkRkFR?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
-      "name": "2026年12月優惠懶人包｜外送平台、速食品牌、超商超市",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iM3VDY3h4eXBfU0xxSDIzdXJPeVRBekhHemNLaTd5am1ldmxmN2VLSDZ5QUpnVHpzY2dqMFgwZk56UWl2c253RjZpMC1VQQ?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
     }
   ],
-  "indices": {
-    "twii": {
-      "price": 38173.98,
-      "change_text": "▲ 1307.46 (3.55%)",
-      "trend": "up"
-    },
-    "otc": {
-      "price": 302.75,
-      "change_text": "▲ 11.83 (4.07%)",
-      "trend": "up"
-    }
-  },
+  "indices": {},
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 27.15,
-      "change_text": "▲ 0.25 (0.92%)",
+      "price": 27.25,
+      "change_text": "▲ 0.35 (1.3%)",
       "trend": "up",
-      "volume": 29436
+      "volume": 32255
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 89.3,
-      "change_text": "▲ 2.8 (3.23%)",
+      "price": 89.2,
+      "change_text": "▲ 2.7 (3.12%)",
       "trend": "up",
-      "volume": 85537
+      "volume": 87817
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 32.65,
-      "change_text": "▲ 1.15 (3.65%)",
+      "price": 32.55,
+      "change_text": "▲ 1.05 (3.33%)",
       "trend": "up",
-      "volume": 4166
+      "volume": 4395
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 13.16,
-      "change_text": "▲ 0.41 (3.21%)",
+      "price": 13.14,
+      "change_text": "▲ 0.39 (3.05%)",
       "trend": "up",
-      "volume": 66568
+      "volume": 70418
     },
     {
       "code": "1802",
@@ -317,108 +306,108 @@
       "price": 58.6,
       "change_text": "▲ 5.3 (9.94%)",
       "trend": "up",
-      "volume": 54952
+      "volume": 55092
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 170.0,
-      "change_text": "▲ 10.5 (6.58%)",
+      "price": 169.0,
+      "change_text": "▲ 9.5 (5.95%)",
       "trend": "up",
-      "volume": 28650
+      "volume": 29153
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 539.0,
-      "change_text": "▲ 36.0 (7.15%)",
+      "price": 540.0,
+      "change_text": "▲ 37.0 (7.35%)",
       "trend": "up",
-      "volume": 2859
+      "volume": 2948
     }
   ],
   "news": [
     {
-      "id": "n_2387042270250464502",
+      "id": "n_2017065016362357099",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "11:15 更新",
-      "title": "今、周六水氣增 吳德榮：首波大陸冷氣團下周日報到低溫8度以下 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05U2tXOFZfajRsdEJpeDVWQTR1Q0NvWmFVMDJvQ0ZFM2wxUU1BSlpGMWl1RmlUcHpENXlvdWFKT1Y3eGZDV0NDQVV6ckZkMlZs0gFWQVVfeXFMTWRlU2pvQmplLTNjZE5SRXBueW5sV2NTVUtzM1lSTlNvUC1kREhlSTZaeHUwb0ZpWXZjWGdrcVFJekdSd1p6QnMwaGg1SU9JQ0ZCenhVM1E?oc=5",
-      "oneliner": "這幾天水氣多又會變天，下周日入冬首波冷氣團報到，低溫恐跌破8度！",
+      "source": "自由時報",
+      "time": "11:30 更新",
+      "title": "焦點股》雙鴻：12月量產ASIC散熱 強攻漲停",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5675408",
+      "oneliner": "雙鴻靠AI散熱題材發威，今天股價直接衝上漲停板！",
       "bullets": [
-        "今明兩天水氣變多，周末全台各地都有機會下雨。",
-        "下周日迎來入冬第一波冷氣團，氣溫溜滑梯式下降。",
-        "最冷的時候可能出現在下周，低溫甚至會掉到8度以下。"
+        "台股今天氣勢很好，AI供應鏈跟著沾光。",
+        "雙鴻準備在12月大量生產AI晶片散熱零件。",
+        "因為看好未來賺錢能力，買氣太旺直接攻頂漲停。"
       ]
     },
     {
-      "id": "n_1602738946650131851",
+      "id": "n_8259372232419994122",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "11:15 更新",
-      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "川習晚宴達成合作共識，中方說川普願意賣更多晶片給他們。",
+      "source": "自由時報",
+      "time": "11:30 更新",
+      "title": "「馬德」涉共諜案交保橋檢二度抗告成功  橋院今14：30重開羈押庭",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675434",
+      "oneliner": "前主播林宸佑涉共諜案交保被推翻，下午要重開羈押庭了。",
       "bullets": [
-        "川習會後雙方同意繼續談經貿與晶片合作。",
-        "中方聲稱川普願意賣更多晶片，並提到不支持台灣領導人。",
-        "我方陸委會與各界立刻跳出來痛批這是造假消息。"
+        "檢方不滿他先前交保，一路抗告成功打回票。",
+        "高雄高分院要求地院重新審理這起共諜案。",
+        "下午兩點半就會再次開庭決定要不要繼續關。"
       ]
     },
     {
-      "id": "n_9206457417147567213",
+      "id": "n_8637081908784597823",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "11:15 更新",
-      "title": "民眾黨索資北大查沈伯洋！林智群神比喻狠酸「法盲」：難怪一堆人被抓 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TSFQtcW1lVnhtdEpFZTBnOHhWTWgyd3F0NFRIakxiaVNGYlo2UjJwUm44dm1CU1c2VUhaR1dtNHNVVXVrMnhwStIBTEFVX3lxTE0zUHNMRklpR09SRFd2ZnZuMWh5RkNpTy1qeVZIZ1dKa09EdGJwSGxTYjZucGFxTWM4VVpuSnZ6QjdOa2xEQXV5cVZTUW4?oc=5",
-      "oneliner": "民眾黨跟北大調資料查沈伯洋，被律師酸是法盲還被本人笑辦公室很近幹嘛不直接問。",
+      "source": "自由時報",
+      "time": "11:30 更新",
+      "title": "網傳明年台北恐爆發疫病 疾管署駁斥：散播謠言最高可罰3萬元",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5675427",
+      "oneliner": "網路瘋傳明年台北有疫情叫大家別去，疾管署出來打臉說是假的！",
       "bullets": [
-        "民眾黨要求台北大學提供沈伯洋的相關資料，引發爭議。",
-        "沈伯洋吐槽大家辦公室那麼近，走過來問一下就好是在幹嘛。",
-        "律師也跳出來開酸民眾黨不懂裝懂，根本是法盲行為。"
+        "社群軟體最近流傳台北明年會大爆發疫情的謠言。",
+        "疾管署澄清根本沒有這回事，大家別自己嚇自己。",
+        "亂散播這種會讓人恐慌的假消息，最高可罰3萬元。"
       ]
     },
     {
-      "id": "n_3519781590659752378",
+      "id": "n_3766416298801213650",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "11:15 更新",
-      "title": "獨／花蓮選票袋遭拆封「不只一處」！警比對指紋鎖定男嫌到案 - ETtoday新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNGlQcGxrQXBlU2EwR2xYWEpGd29XSWtkYkpnQkw2OVQybk13LTFUMHdrQ2xpUUJwYUM2U1RLWlJpVmRGNmVwZkFPU0ptSmQwTU00cGhmWG9ORlNvTGfSAUtBVV95cUxPMk1oVThwOWlhTHVCcDJtMElieTJra09ZalJPQzdDZFRtTmxNbDVsYXNTbG9USnBvZ3BQclVOR0liQ0lJS3FucWd1Q28?oc=5",
-      "oneliner": "花蓮縣長選舉驗票沒翻盤，但選票袋被發現遭人拆封，警方已循線抓到嫌犯。",
+      "source": "自由時報",
+      "time": "11:30 更新",
+      "title": "下腹鼓起「兩顆雞蛋」痛到得躺平 英籍男疝氣手術無痕救援",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5675389",
+      "oneliner": "老外肚子痛到像塞了兩顆雞蛋，靠達文西手術無痕搞定！",
       "bullets": [
-        "花蓮縣長驗票結果出爐，維持原狀沒有翻盤成功。",
-        "不過卻被抓包選票袋竟然有好幾處遭到莫名拆封。",
-        "警方透過指紋比對迅速鎖定男嫌並將人帶案調查。"
+        "64歲英國男得了疝氣，兩邊腫得跟雞蛋一樣大。",
+        "痛到走路都有困難，甚至必須躺平才能緩解。",
+        "後來花錢做單孔機器人手術，順利擺脫痛苦。"
       ]
     },
     {
-      "id": "n_8356645302075915982",
+      "id": "n_1444452524394678821",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "11:15 更新",
-      "title": "國民黨中央不甩黨團聲明！拒總統候選人主導不分區：要尊重制度 | 政治快訊 | 要聞 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yNUhhRWFJWlRMUWNhMGhRYlUtb2lJSUQ1dG5uSjBxa3FqVWRDZGpmZXFhSkRjanNyRmlldnJYRGJSSmp2VmI5WnJkeTI?oc=5",
-      "oneliner": "國民黨中央不甩黨團想讓總統候選人主導不分區的提議，堅持要照制度走。",
+      "source": "自由時報",
+      "time": "11:30 更新",
+      "title": "出獄後再犯情殺案 桃園男勒斃前女友判無期徒刑",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5675405",
+      "oneliner": "恐怖情人出獄又勒斃前女友，國民法官重判無期徒刑。",
       "bullets": [
-        "藍營黨團希望由未來的總統參選人來主導不分區立委名單。",
-        "但黨中央直接打臉拒絕，強調黨內制度絕對不能因人而廢。",
-        "另外盧秀燕出席行政院會，透露跟鄭麗文談話及卸任任務。"
+        "男子以前就曾勒死女友，坐牢出來死性不改。",
+        "去年又把前女友勒死還棄屍，自己割腕獲救後自首。",
+        "法院交給國民法官審理，最後判他無期徒刑。"
       ]
     },
     {
-      "id": "n_7022598746267147201",
+      "id": "n_1360452026063384945",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "11:15 更新",
-      "title": "北市議長風雲變／獨家！汪志冰遭羈押！藍搶北市議長過半缺關鍵1票 國民黨排除藍白搭檔 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GNlBPREF2eE15UXo3R0N1M0RJalV6WHF1S1h1cFRJenpJWThVbE5KZV9rNThLMjJ0TDZzLW9fOURyclZsaXlFZmlkenVCNGFpbHhrVVN0SGl6bVU?oc=5",
-      "oneliner": "北市資深議員汪志冰涉嫌詐領助理費被羈押，讓國民黨爭議長面臨關鍵變數。",
+      "source": "自由時報",
+      "time": "11:30 更新",
+      "title": "「鄭盧會」談了什麼？ 盧秀燕稱聚焦2項議題、沒提總統大選",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675402",
+      "oneliner": "盧秀燕證實「鄭盧會」只聊在野黨司法問題，沒談大選。",
       "bullets": [
-        "國民黨資深議員汪志冰因為涉嫌詐領助理費遭到法院羈押。",
-        "這讓藍營在搶台北市議長過半席次少掉非常關鍵的一票。",
-        "同時國民黨也直接表態，排除了未來跟民眾黨搭檔合作的可能。"
+        "盧秀燕今天最後一次以市長身分出席行政院會。",
+        "她透露跟行政院長會面時，主要在談在野黨遭司法追殺。",
+        "她特別強調兩人私下聊天完全沒有提到總統大選。"
       ]
     }
   ]
