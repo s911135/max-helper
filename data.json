@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 16:44",
+  "updated_at": "2026/12/17 16:45",
   "indices": {
     "tse": {
       "val": "38,267.23",
@@ -234,6 +234,52 @@
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "4a094511eb",
+      "cat": "free",
+      "store": "台灣大哥大",
+      "title": "辦門號免費追劇",
+      "price": "$0 免費領",
+      "detail": "免訂閱制",
+      "tags": [
+        "$0免任務"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "3417f8b221",
+      "cat": "local",
+      "store": "台北｜八曜和茶",
+      "title": "飲料買一送一",
+      "price": "5折起",
+      "detail": "免訂閱制",
+      "tags": [],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "fd319315d4",
+      "cat": "local",
+      "store": "Mister Donut",
+      "title": "甜點買5送2",
+      "price": "5折起",
+      "detail": "免訂閱制",
+      "tags": [],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "4a65a1877e",
+      "cat": "local",
+      "store": "陶板屋",
+      "title": "套餐買一送一",
+      "price": "5折起",
+      "detail": "免訂閱制",
+      "tags": [],
       "is_atl": false,
       "url": ""
     },
