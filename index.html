@@ -11,20 +11,16 @@
 :root {
   --bg-page: #F5F7FA; --bg-card: #FFFFFF; --bg-header: #FFFFFF;
   --bg-pill: #EDF2F7; --bg-pill-active: #1A73E8;
-  --text-main: #1A202C; --text-sub: #4A5568; --text-muted: #718096;
+  --text-main: #1A202C; --text-sub: #4A5568; --text-muted: #64748B;
   --text-brand: #1A73E8; --text-price: #E53E3E; --border-color: #E2E8F0;
-  --tag-bg: #EDF2F7; --tag-text: #2D3748;
-  --tag-low-bg: #FEFCBF; --tag-low-text: #975A16;
-  --shadow: 0 1px 3px rgba(0,0,0,0.06);
+  --bg-drawer: #F8FAFC; --shadow: 0 1px 3px rgba(0,0,0,0.06);
 }
 body.dark-mode {
   --bg-page: #0F172A; --bg-card: #1E293B; --bg-header: #1E293B;
   --bg-pill: #334155; --bg-pill-active: #3B82F6;
-  --text-main: #F8FAFC; --text-sub: #CBD5E1; --text-muted: #94A3B8;
+  --text-main: #F8FAFC; --text-sub: #E2E8F0; --text-muted: #CBD5E1;
   --text-brand: #60A5FA; --text-price: #F87171; --border-color: #334155;
-  --tag-bg: #334155; --tag-text: #E2E8F0;
-  --tag-low-bg: #422006; --tag-low-text: #FDE047;
-  --shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --bg-drawer: #0F172A; --shadow: 0 1px 3px rgba(0,0,0,0.3);
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html { font-size: 16px; }
@@ -33,14 +29,13 @@ html.font-xlarge { font-size: 21.6px; }
 body {
   margin: 0; padding: 0 0 calc(64px + env(safe-area-inset-bottom)) 0;
   background: var(--bg-page); color: var(--text-main);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
-  line-height: 1.4;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif; line-height: 1.45;
 }
 body.mode-b { height: 100dvh; overflow: hidden; padding-bottom: 0; display: flex; flex-direction: column; }
 .top-bar {
   position: sticky; top: 0; z-index: 100; background: var(--bg-header);
   border-bottom: 1px solid var(--border-color); padding: 10px 12px;
-  display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 6px;
 }
 .title-wrap { display: flex; align-items: baseline; gap: 8px; min-width: 0; flex: 1; }
 .app-title { font-size: 1.05rem; font-weight: 800; white-space: nowrap; }
@@ -53,47 +48,59 @@ body.mode-b { height: 100dvh; overflow: hidden; padding-bottom: 0; display: flex
 .font-btn.active { background: #1A202C; color: #FFF; border-color: #1A202C; }
 body.dark-mode .font-btn.active { background: #3B82F6; border-color: #3B82F6; }
 .container { padding: 0 12px 16px 12px; max-width: 1080px; margin: 0 auto; width: 100%; }
+.filter-bar { display: flex; gap: 6px; padding: 10px 12px; overflow-x: auto; max-width: 1080px; margin: 0 auto; }
+.filter-bar::-webkit-scrollbar { display: none; }
+.pill-btn {
+  border: none; background: var(--bg-pill); color: var(--text-sub);
+  font-size: 0.85rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap; flex-shrink: 0;
+}
+.pill-btn.active { background: var(--bg-pill-active); color: #FFF; }
+.news-meta-bar {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;
+  font-size: 0.76rem; color: var(--text-muted); margin-bottom: 10px; padding: 0 2px;
+}
+.unread-badge { background: var(--bg-pill-active); color: #FFF; padding: 2px 8px; border-radius: 999px; font-weight: 700; }
 .grid-auto { display: grid; grid-template-columns: 1fr; gap: 10px; }
 @media (min-width: 600px) { .grid-auto { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 900px) { .grid-auto { grid-template-columns: repeat(3, 1fr); } }
-html.font-large .grid-auto, html.font-xlarge .grid-auto, .grid-auto.single-col { grid-template-columns: 1fr !important; }
-.card {
+html.font-large .grid-auto, html.font-xlarge .grid-auto { grid-template-columns: 1fr !important; }
+.news-card {
   background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px;
-  padding: 12px; box-shadow: var(--shadow);
+  padding: 12px 14px; box-shadow: var(--shadow); cursor: pointer; transition: opacity 0.2s;
 }
+.news-card.is-read { opacity: 0.58; }
+.news-head { display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; margin-bottom: 5px; }
+.news-cat-tag { color: var(--text-brand); font-weight: 700; }
+.news-time { color: var(--text-muted); }
+.news-title { font-size: 0.96rem; font-weight: 700; color: var(--text-main); line-height: 1.4; }
+.news-drawer {
+  display: none; margin-top: 10px; padding: 10px 12px; border-radius: 8px;
+  background: var(--bg-drawer); border: 1px solid var(--border-color); font-size: 0.85rem;
+}
+.news-card.open .news-drawer { display: block; }
+.news-summary { font-weight: 700; color: var(--text-brand); margin-bottom: 6px; line-height: 1.45; }
+.news-points { margin: 0; padding-left: 18px; color: var(--text-sub); }
+.news-points li { margin-bottom: 4px; }
 .tab-section { display: none; }
 .tab-section.active { display: block; }
-body.mode-b #tab-4.active { flex: 1; display: flex; flex-direction: column; overflow: hidden; padding-bottom: calc(54px + env(safe-area-inset-bottom)); }
 .empty-box {
   background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px;
   padding: 24px 16px; text-align: center; color: var(--text-muted); font-size: 0.9rem;
 }
 .bottom-nav {
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 100; background: var(--bg-header);
-  border-top: 1px solid var(--border-color); display: flex;
+  border-top: 1px solid var(--border-color); display: flex; justify-content: center;
   height: calc(54px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
 }
+.bottom-nav-inner { display: flex; width: 100%; max-width: 1080px; }
 .nav-item {
   flex: 1; border: none; background: transparent; color: var(--text-muted);
   font-size: 0.88rem; font-weight: 700; cursor: pointer; border-top: 3px solid transparent;
 }
 .nav-item.active { color: var(--text-brand); border-top-color: var(--text-brand); }
-.auth-overlay {
-  position: fixed; inset: 0; z-index: 999; background: var(--bg-page);
-  display: flex; align-items: center; justify-content: center; padding: 20px;
-}
-.auth-box {
-  background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px;
-  padding: 24px 20px; width: 100%; max-width: 340px; text-align: center; box-shadow: var(--shadow);
-}
-.auth-input {
-  width: 100%; padding: 10px 12px; font-size: 1rem; border: 1px solid var(--border-color);
-  border-radius: 8px; margin-bottom: 12px; text-align: center; background: var(--bg-page); color: var(--text-main);
-}
-.auth-submit {
-  width: 100%; padding: 10px; font-size: 0.95rem; font-weight: 700;
-  border: none; border-radius: 8px; background: #1A73E8; color: #FFF; cursor: pointer;
-}
+.auth-overlay { position: fixed; inset: 0; z-index: 999; background: var(--bg-page); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.auth-box { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 24px 20px; width: 100%; max-width: 340px; text-align: center; box-shadow: var(--shadow); }
+.auth-input { width: 100%; padding: 10px 12px; font-size: 1rem; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 12px; text-align: center; background: var(--bg-page); color: var(--text-main); }
+.auth-submit { width: 100%; padding: 10px; font-size: 0.95rem; font-weight: 700; border: none; border-radius: 8px; background: #1A73E8; color: #FFF; cursor: pointer; }
 .auth-err { color: #E53E3E; font-size: 0.8rem; margin-top: 8px; min-height: 1.2em; }
 </style>
 </head>
@@ -123,94 +130,162 @@ body.mode-b #tab-4.active { flex: 1; display: flex; flex-direction: column; over
 
 <section id="tab-1" class="tab-section active"><div class="container" style="padding-top:12px;"><div class="empty-box">每日優惠容器就緒</div></div></section>
 <section id="tab-2" class="tab-section"><div class="container" style="padding-top:12px;"><div class="empty-box">市場觀察容器就緒</div></div></section>
-<section id="tab-3" class="tab-section"><div class="container" style="padding-top:12px;"><div class="empty-box">要聞速讀容器就緒</div></div></section>
+
+<section id="tab-3" class="tab-section">
+  <div class="filter-bar" id="newsFilters">
+    <button type="button" class="pill-btn active" data-ncat="all">全部</button>
+    <button type="button" class="pill-btn" data-ncat="tw">台灣要聞</button>
+    <button type="button" class="pill-btn" data-ncat="intl">國際快譯</button>
+    <button type="button" class="pill-btn" data-ncat="yt">影音精華報</button>
+  </div>
+  <div class="container">
+    <div class="news-meta-bar">
+      <span>72H 未讀保留池・已讀跨日自動清除</span>
+      <span id="newsUnreadBadge" class="unread-badge">未讀 0 則</span>
+    </div>
+    <div id="newsGrid" class="grid-auto"></div>
+  </div>
+</section>
+
 <section id="tab-4" class="tab-section"><div class="container" style="padding-top:12px;"><div class="empty-box">私人助手容器就緒</div></div></section>
 
 <nav class="bottom-nav" id="bottomNav">
-  <button type="button" class="nav-item active" data-tab="1">每日優惠</button>
-  <button type="button" class="nav-item" data-tab="2">市場觀察</button>
-  <button type="button" class="nav-item" data-tab="3">要聞速讀</button>
-  <button type="button" class="nav-item" id="navAiBtn" data-tab="4" style="display:none;">私人助手</button>
+  <div class="bottom-nav-inner">
+    <button type="button" class="nav-item active" data-tab="1">每日優惠</button>
+    <button type="button" class="nav-item" data-tab="2">市場觀察</button>
+    <button type="button" class="nav-item" data-tab="3">要聞速讀</button>
+    <button type="button" class="nav-item" id="navAiBtn" data-tab="4" style="display:none;">私人助手</button>
+  </div>
 </nav>
 
 <script>
 window.APP_DATA = null;
 window.renderTab1 = window.renderTab1 || function(data) {};
 window.renderTab2 = window.renderTab2 || function(data) {};
-window.renderTab3 = window.renderTab3 || function(data) {};
-window.renderTab4 = window.renderTab4 || function() {};
 
 (function() {
-  var GUEST_CODE = '8888';
-  var ADMIN_CODE = '9999';
-  var KEY_ROLE = 'max_helper_role_v025';
-  var KEY_FONT = 'max_helper_font_v025';
-  var KEY_THEME = 'max_helper_theme_v025';
+  var KEY_ROLE = 'max_helper_role_v025', KEY_FONT = 'max_helper_font_v025';
+  var KEY_THEME = 'max_helper_theme_v025', KEY_READ = 'max_helper_news_read_v025';
+  var currentNewsCat = 'all', openNewsMap = {};
 
   function qs(s) { return document.querySelector(s); }
   function qsa(s) { return document.querySelectorAll(s); }
+  function esc(str) {
+    return !str ? '' : String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function todayStr() {
+    var d = new Date();
+    return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  }
+  function getReadMap() {
+    try { return JSON.parse(localStorage.getItem(KEY_READ) || '{}'); } catch (e) { return {}; }
+  }
+  function setReadMap(m) {
+    try { localStorage.setItem(KEY_READ, JSON.stringify(m)); } catch (e) {}
+  }
+
+  window.renderTab3 = function(data) {
+    var list = (data && data.news) ? data.news : [];
+    var grid = qs('#newsGrid'), badge = qs('#newsUnreadBadge');
+    if (!grid) return;
+    var readMap = getReadMap(), today = todayStr(), nowSec = Date.now() / 1000;
+    var catLabel = { tw: '台灣要聞', intl: '國際快譯', yt: '影音精華報' };
+    var unread = [], readToday = [], totalUnread = 0;
+
+    for (var i = 0; i < list.length; i++) {
+      var n = list[i], nid = n.id || ('n_' + i);
+      var readDay = readMap[nid];
+      if (readDay && readDay !== today) continue;
+      if (!readDay && n.ts && (nowSec - Number(n.ts)) > 259200) continue;
+      if (!readDay) totalUnread++;
+      if (currentNewsCat !== 'all' && n.cat !== currentNewsCat) continue;
+      if (readDay === today) readToday.push(n); else unread.push(n);
+    }
+    if (badge) badge.textContent = '未讀 ' + totalUnread + ' 則';
+
+    var merged = unread.concat(readToday);
+    if (merged.length === 0) {
+      grid.innerHTML = '<div class="empty-box" style="grid-column:1/-1;">目前此分類無未讀要聞</div>';
+      return;
+    }
+    var html = '';
+    for (var j = 0; j < merged.length; j++) {
+      var item = merged[j], id = item.id || ('n_' + j);
+      var isRead = (readMap[id] === today), isOpen = !!openNewsMap[id];
+      var cls = 'news-card' + (isRead ? ' is-read' : '') + (isOpen ? ' open' : '');
+      var pts = item.points || [];
+      html += '<article class="' + cls + '" data-nid="' + esc(id) + '">';
+      html += '<div class="news-head"><span class="news-cat-tag">' + esc(catLabel[item.cat] || '要聞') + '</span><span class="news-time">' + (isRead ? '[已讀] ' : '') + esc(item.time || '') + '</span></div>';
+      html += '<div class="news-title">' + esc(item.title || '') + '</div>';
+      html += '<div class="news-drawer"><div class="news-summary">' + esc(item.summary || item.title || '') + '</div>';
+      if (pts.length > 0) {
+        html += '<ul class="news-points">';
+        for (var p = 0; p < pts.length; p++) html += '<li>' + esc(pts[p]) + '</li>';
+        html += '</ul>';
+      }
+      html += '</div></article>';
+    }
+    grid.innerHTML = html;
+
+    var cards = grid.querySelectorAll('.news-card');
+    for (var c = 0; c < cards.length; c++) {
+      cards[c].addEventListener('click', function() {
+        var cid = this.getAttribute('data-nid');
+        openNewsMap[cid] = !openNewsMap[cid];
+        var rm = getReadMap();
+        if (!rm[cid]) { rm[cid] = todayStr(); setReadMap(rm); }
+        window.renderTab3(window.APP_DATA);
+      });
+    }
+  };
+
+  var nPills = qsa('#newsFilters .pill-btn');
+  for (var np = 0; np < nPills.length; np++) {
+    nPills[np].addEventListener('click', function() {
+      for (var k = 0; k < nPills.length; k++) nPills[k].classList.remove('active');
+      this.classList.add('active');
+      currentNewsCat = this.getAttribute('data-ncat');
+      window.renderTab3(window.APP_DATA);
+    });
+  }
 
   function applyTheme(isDark) {
-    var btn = qs('#themeBtn');
     document.body.classList[isDark ? 'add' : 'remove']('dark-mode');
-    if (btn) btn.textContent = isDark ? '🌙' : '☀️';
+    qs('#themeBtn').textContent = isDark ? '🌙' : '☀️';
   }
-
-  function initTheme() {
-    var saved = localStorage.getItem(KEY_THEME);
-    if (saved === 'dark' || saved === 'light') { applyTheme(saved === 'dark'); return; }
-    var now = new Date();
-    var mins = now.getHours() * 60 + now.getMinutes();
-    applyTheme(mins >= 1110 || mins < 360);
-  }
-
+  var savedTheme = localStorage.getItem(KEY_THEME);
+  if (savedTheme === 'dark' || savedTheme === 'light') applyTheme(savedTheme === 'dark');
+  else { var mins = new Date().getHours() * 60 + new Date().getMinutes(); applyTheme(mins >= 1110 || mins < 360); }
   qs('#themeBtn').addEventListener('click', function() {
-    var nextDark = !document.body.classList.contains('dark-mode');
-    localStorage.setItem(KEY_THEME, nextDark ? 'dark' : 'light');
-    applyTheme(nextDark);
+    var next = !document.body.classList.contains('dark-mode');
+    localStorage.setItem(KEY_THEME, next ? 'dark' : 'light');
+    applyTheme(next);
   });
 
-  function applyFont(size) {
-    var html = document.documentElement;
-    html.classList.remove('font-large', 'font-xlarge');
-    if (size === 'large') html.classList.add('font-large');
-    if (size === 'xlarge') html.classList.add('font-xlarge');
-    var btns = qsa('.font-btn');
-    for (var i = 0; i < btns.length; i++) {
-      btns[i].classList[btns[i].getAttribute('data-size') === size ? 'add' : 'remove']('active');
-    }
-    localStorage.setItem(KEY_FONT, size);
+  function applyFont(sz) {
+    var h = document.documentElement;
+    h.classList.remove('font-large', 'font-xlarge');
+    if (sz === 'large') h.classList.add('font-large');
+    if (sz === 'xlarge') h.classList.add('font-xlarge');
+    var fb = qsa('.font-btn');
+    for (var i = 0; i < fb.length; i++) fb[i].classList[fb[i].getAttribute('data-size') === sz ? 'add' : 'remove']('active');
+    localStorage.setItem(KEY_FONT, sz);
   }
+  applyFont(localStorage.getItem(KEY_FONT) || 'normal');
+  var fBtns = qsa('.font-btn');
+  for (var f = 0; f < fBtns.length; f++) fBtns[f].addEventListener('click', function() { applyFont(this.getAttribute('data-size')); });
 
-  var fontBtns = qsa('.font-btn');
-  for (var i = 0; i < fontBtns.length; i++) {
-    fontBtns[i].addEventListener('click', function() { applyFont(this.getAttribute('data-size')); });
-  }
-
-  function switchTab(tabId) {
-    var navs = qsa('.nav-item');
-    for (var k = 0; k < navs.length; k++) {
-      navs[k].classList[navs[k].getAttribute('data-tab') === tabId ? 'add' : 'remove']('active');
-    }
-    var secs = qsa('.tab-section');
-    for (var s = 0; s < secs.length; s++) secs[s].classList.remove('active');
-    var target = qs('#tab-' + tabId);
-    if (target) target.classList.add('active');
-    document.body.classList[tabId === '4' ? 'add' : 'remove']('mode-b');
-    if (tabId !== '4') document.body.style.height = '';
-    if (tabId === '4') window.renderTab4();
-  }
-
-  var navItems = qsa('.nav-item');
-  for (var j = 0; j < navItems.length; j++) {
-    navItems[j].addEventListener('click', function() { switchTab(this.getAttribute('data-tab')); });
-  }
-
-  if (window.visualViewport) {
-    window.visualViewport.addEventListener('resize', function() {
-      if (document.body.classList.contains('mode-b')) {
-        document.body.style.height = window.visualViewport.height + 'px';
-      }
+  var navs = qsa('.nav-item');
+  for (var n = 0; n < navs.length; n++) {
+    navs[n].addEventListener('click', function() {
+      var tid = this.getAttribute('data-tab');
+      for (var k = 0; k < navs.length; k++) navs[k].classList.remove('active');
+      this.classList.add('active');
+      var secs = qsa('.tab-section');
+      for (var s = 0; s < secs.length; s++) secs[s].classList.remove('active');
+      qs('#tab-' + tid).classList.add('active');
+      document.body.classList[tid === '4' ? 'add' : 'remove']('mode-b');
+      if (tid !== '4') document.body.style.height = '';
     });
   }
 
@@ -218,53 +293,33 @@ window.renderTab4 = window.renderTab4 || function() {};
     var xhr = new XMLHttpRequest();
     xhr.open('GET', 'data.json?t=' + Date.now(), true);
     xhr.onreadystatechange = function() {
-      if (xhr.readyState === 4) {
-        if (xhr.status === 200) {
-          try {
-            window.APP_DATA = JSON.parse(xhr.responseText);
-            if (window.APP_DATA.updated_at) qs('#updateTime').textContent = '更新 ' + window.APP_DATA.updated_at;
-            window.renderTab1(window.APP_DATA);
-            window.renderTab2(window.APP_DATA);
-            window.renderTab3(window.APP_DATA);
-          } catch (e) {
-            qs('#updateTime').textContent = '資料格式異常';
-          }
-        } else {
-          qs('#updateTime').textContent = '等待後端更新';
-        }
+      if (xhr.readyState === 4 && xhr.status === 200) {
+        try {
+          window.APP_DATA = JSON.parse(xhr.responseText);
+          if (window.APP_DATA.updated_at) qs('#updateTime').textContent = '更新 ' + window.APP_DATA.updated_at;
+          window.renderTab1(window.APP_DATA);
+          window.renderTab2(window.APP_DATA);
+          window.renderTab3(window.APP_DATA);
+        } catch (e) { qs('#updateTime').textContent = '資料格式異常'; }
       }
     };
     xhr.send();
   }
 
-  function unlockRole(role) {
+  function unlock(role) {
     qs('#authOverlay').style.display = 'none';
     qs('#navAiBtn').style.display = (role === 'admin') ? 'block' : 'none';
     loadData();
   }
-
-  function handleLogin() {
-    var val = (qs('#passInput').value || '').replace(/^\s+|\s+$/g, '');
-    if (val === ADMIN_CODE || val === GUEST_CODE) {
-      var role = (val === ADMIN_CODE) ? 'admin' : 'guest';
-      localStorage.setItem(KEY_ROLE, role);
-      unlockRole(role);
-    } else {
-      qs('#authErr').textContent = '通行碼錯誤，請重新輸入';
-    }
+  function login() {
+    var v = (qs('#passInput').value || '').replace(/^\s+|\s+$/g, '');
+    if (v === '9999' || v === '8888') { var r = (v === '9999') ? 'admin' : 'guest'; localStorage.setItem(KEY_ROLE, r); unlock(r); }
+    else qs('#authErr').textContent = '通行碼錯誤，請重新輸入';
   }
-
-  qs('#passBtn').addEventListener('click', handleLogin);
-  qs('#passInput').addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.keyCode === 13) handleLogin(); });
-
-  initTheme();
-  applyFont(localStorage.getItem(KEY_FONT) || 'normal');
-  var savedRole = localStorage.getItem(KEY_ROLE);
-  if (savedRole === 'admin' || savedRole === 'guest') {
-    unlockRole(savedRole);
-  } else {
-    qs('#authOverlay').style.display = 'flex';
-  }
+  qs('#passBtn').addEventListener('click', login);
+  qs('#passInput').addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.keyCode === 13) login(); });
+  var sr = localStorage.getItem(KEY_ROLE);
+  if (sr === 'admin' || sr === 'guest') unlock(sr); else qs('#authOverlay').style.display = 'flex';
 })();
 </script>
 </body>
