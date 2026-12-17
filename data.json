@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 16:45",
+  "updated_at": "2026/12/17 16:58",
   "indices": {
     "tse": {
       "val": "38,267.23",
@@ -147,19 +147,6 @@
       "url": ""
     },
     {
-      "id": "ddae53e67e",
-      "cat": "cvs",
-      "store": "全家",
-      "title": "金桔檸檬",
-      "price": "$49 / 杯",
-      "detail": "全盈+PAY/LINE Pay再折5%",
-      "tags": [
-        "全盈+PAY/LINE Pay再折5%"
-      ],
-      "is_atl": false,
-      "url": ""
-    },
-    {
       "id": "89cbf75e07",
       "cat": "cvs",
       "store": "萊爾富",
@@ -186,11 +173,11 @@
       "url": ""
     },
     {
-      "id": "09885d0409",
+      "id": "9bfe298638",
       "cat": "cvs",
       "store": "全家",
-      "title": "美式、拿鐵咖啡買20送20",
-      "price": "5折起",
+      "title": "茶葉蛋2顆+咖啡39元",
+      "price": "$39 / 餐",
       "detail": "全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
@@ -212,6 +199,19 @@
       "url": ""
     },
     {
+      "id": "e28ed76d24",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "穀粒醇奶茶第2件8折",
+      "price": "5折起",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
       "id": "72ba764193",
       "cat": "cvs",
       "store": "全家",
@@ -225,10 +225,23 @@
       "url": ""
     },
     {
-      "id": "e28ed76d24",
+      "id": "09885d0409",
       "cat": "cvs",
       "store": "全家",
-      "title": "穀粒醇奶茶第2件8折",
+      "title": "美式、拿鐵咖啡買20送20",
+      "price": "5折起",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "c34c6b1493",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "奶蓋雪糕買一送一",
       "price": "5折起",
       "detail": "全盈+PAY/LINE Pay再折5%",
       "tags": [
@@ -247,6 +260,28 @@
       "tags": [
         "$0免任務"
       ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "df69073086",
+      "cat": "local",
+      "store": "星巴克",
+      "title": "指定飲品買一送一",
+      "price": "5折起",
+      "detail": "免訂閱制",
+      "tags": [],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "f8244b922a",
+      "cat": "local",
+      "store": "手搖店",
+      "title": "手搖飲品新品買一送一",
+      "price": "5折起",
+      "detail": "免訂閱制",
+      "tags": [],
       "is_atl": false,
       "url": ""
     },
@@ -273,10 +308,10 @@
       "url": ""
     },
     {
-      "id": "4a65a1877e",
+      "id": "9625421bf5",
       "cat": "local",
-      "store": "陶板屋",
-      "title": "套餐買一送一",
+      "store": "連鎖名店",
+      "title": "可頌捲買一送一",
       "price": "5折起",
       "detail": "免訂閱制",
       "tags": [],
@@ -317,15 +352,15 @@
       "url": "https://steampowered.com"
     },
     {
-      "id": "2d458bd0f5",
+      "id": "eda4afbe69",
       "cat": "freebie",
       "store": "限免情報",
-      "title": "《Sorry We’re Closed》Epic限免下載！霓虹復古生存恐怖遊戲免費領",
+      "title": "5月Steam限時免費永久遊戲總整理！隨時更新當月必拿神作遊戲",
       "price": "限時免費",
       "detail": "免訂閱制",
       "tags": [],
       "is_atl": false,
-      "url": "https://epicgames.com"
+      "url": "https://steampowered.com"
     },
     {
       "id": "faff212af7",
@@ -339,15 +374,15 @@
       "url": "https://steampowered.com"
     },
     {
-      "id": "eda4afbe69",
+      "id": "2d458bd0f5",
       "cat": "freebie",
       "store": "限免情報",
-      "title": "5月Steam限時免費永久遊戲總整理！隨時更新當月必拿神作遊戲",
+      "title": "《Sorry We’re Closed》Epic限免下載！霓虹復古生存恐怖遊戲免費領",
       "price": "限時免費",
       "detail": "免訂閱制",
       "tags": [],
       "is_atl": false,
-      "url": "https://steampowered.com"
+      "url": "https://epicgames.com"
     }
   ],
   "news": [
