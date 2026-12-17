@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 08:00:08",
+  "updated_at": "2026-12-17 08:15:05",
   "deals": [
     {
       "store": "全聯",
@@ -77,6 +77,17 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVBGTmhjLTc0ejhuQzVBUEdCdVh1UWhzZDdOek1HeWNzN0Z0dWJyRkJ4dUlEVlMwa3ZnS2YyZUpHRUludjdDeHc2ek00bkIycUNBcXVnV3pJeTlJdzltaThtSzkwNkszMElWTndweHNuOUtNSWlxSTRHbEdlTEdzR0ZURXR4SjhhLXZ5eEhkMA?oc=5",
       "is_atl": true,
       "price_text": "均價 $23.3 / 件"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "2026 本週咖啡優惠懶人包（12/14～12/20）：",
+      "unit_price": 4.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2a1UxNmlpQXBsWXI4YWplRm45U0FEZFRrT0dTVlFKaWd5ZGtMb1lraGZYV0FUa01qVHA2ODRqbTZUOEJLN2JiSXFrT2E?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $4.8 / 件"
     },
     {
       "store": "7-11",
@@ -211,17 +222,6 @@
       "price_text": "門市/活動半價起"
     },
     {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
-    },
-    {
       "store": "Uber Eats",
       "cat": "delivery",
       "name": "十月自取優惠！每週三 5 折順路點",
@@ -327,81 +327,87 @@
   ],
   "news": [
     {
-      "id": "n_4552731780494086977",
+      "id": "n_8224590582165036496",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:00 更新",
+      "time": "08:15 更新",
       "title": "今冬首波冷氣團來了！週日苗栗以北「低溫破8度」 最冷2時段曝光 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQbmQyNXV2aWRydGdOMF81MG1xTVBoUTdta2J4ZktfZmNJenFyaGRhSVI4cE9jazBVRlBoMFNxbGhDSUQ5Um5VUmJpbkhBMmpnT0p1MEdvYzNVdWRkMmZJdk9tSU9CWHk1aWUwOHhuazZYOGtadmNCQVNQVmxqeDFEeU8zNVg3WnVfZDNuQ214MXlzZDRQWDBEbDdISVZ0QXR3cDRHd2NzbWRWU0lONkRteU44UWM3dU92aXJpVmRaVWVrWFpYLVR4R0kxeTNqRWdxdXlJSFBfX2I0dmV4cDc1QnRtZkVUZl91WmFLUDhEYzl6NFU2cUJ1a1BiYUVDTWhJV3RaTkU1VHhjTHBndjBUQ3JaczUzXzVuWlYzdFEtMEVOR25nSU5ubjhvYjZyUzhuLUd6a3otVVpFY3NScmtwUGl3X3NHSTJxa3FXbmYzelI4RmZIZUFtSzNxRU01LUJOWUtjR1NocFpxWUhCNWtweFJxLXdYVVkxMXJQc2xfbmo4TV9vU2c?oc=5",
-      "oneliner": "重點：今冬首波冷氣團來了！週日苗栗以北「低溫破8度」 最冷2時段曝光 - Yahoo新聞",
+      "oneliner": "今年第一波冷氣團要來啦！週日苗栗以北低溫直接掉到8度以下，大家皮繃緊一點。",
       "bullets": [
-        "今冬首波冷氣團來了！週日苗栗以北「低溫破8度」 最冷2時段曝光&nbsp;&nbsp;Yahoo新聞今好轉明後水氣增多週...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "這週水氣變多又濕又冷，週末全台都有機會下雨。",
+        "最冷的時間點落在週日跟下週一，出門一定要穿厚一點。",
+        "中部以北跟宜蘭低溫也會降到12度左右，保暖千萬要做足。"
       ]
     },
     {
-      "id": "n_3916075339608408741",
+      "id": "n_7806352205292669376",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:00 更新",
+      "time": "08:15 更新",
       "title": "鄭盧定調 立委補選後再談總統選舉 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MDJSNWE5OEhUVmtaQXdxSldKVlVwczEwN2RoRTF0eElVOERzYXBpU2VpSmNhY01UYTRGcUQ0MWJlajJwM0Y5dm52NmkwNXY5bzNv0gFYQVVfeXFMTWVOTUhoZWhTYndERk9zUzVTQTM0Q1pWMXBCR3I3TmhZNnJjNDk3OVR0MGpNM09mY3lyeGFqNmRlYmNWbmRDVjNtX3o3WGt2a2owUmFLTC1Oag?oc=5",
-      "oneliner": "重點：鄭盧定調 立委補選後再談總統選舉 - UDN",
+      "oneliner": "藍營內部喬不攏，立委補選沒結束前，總統大選的事先放一邊不要吵。",
       "bullets": [
-        "鄭盧定調 立委補選後再談總統選舉&nbsp;&nbsp;UDN前往 Google 新聞瀏覽更多頭條新聞和觀點",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "黨內傳出希望2027年3月就要把總統人選確定下來。",
+        "盧秀燕表態卸任後會繼續為國家付出，動向備受關注。",
+        "黨團跟黨中央對提名權有些意見分歧，內部還在喬。"
       ]
     },
     {
-      "id": "n_6308002014531262402",
+      "id": "n_4109056997488349865",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:00 更新",
-      "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
-      "oneliner": "重點：主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征 - 三立新聞",
+      "time": "08:15 更新",
+      "title": "陶晶瑩主持雙城論壇挨轟！沈玉琳力挺「主持是她的工作」：錢到位婚喪喜慶都接 | 蕭宥宸 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xNUtRQkFqbE4zUzdGbmhsbzFnNVBfZExYYmItdnQybmxHaXIzaktlQzFtX0JWMXJkRG1ndTY0QjNpUEJwVTZjT05vQXdBdw?oc=5",
+      "oneliner": "陶晶瑩接雙城論壇主持被網友罵翻，沈玉琳跳出來力挺說賺錢而已沒那麼嚴重。",
       "bullets": [
-        "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征&nbsp;&nbsp;三立新聞陶晶瑩主持雙城論壇挨轟！陳沂...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "陶晶瑩去主持雙城論壇遭到大批網友出征跟批評。",
+        "沈玉琳幫忙緩頰說主持就是工作，錢到位的話什麼場子都接。",
+        "網紅陳沂也拿這件事跟蔡康永做對比，引發外界熱烈討論。"
       ]
     },
     {
-      "id": "n_8576469001635176740",
+      "id": "n_7806580968951540277",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:00 更新",
+      "time": "08:15 更新",
       "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "oneliner": "川習會達成合作共識，中方說川普願意賣更多晶片，不過對台言論被政府打臉。",
       "bullets": [
-        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網川普不支持賴清德想法？陸委會轟造假、...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "川習兩人碰面談好要合作，中方聲稱美方願意賣晶片給中國。",
+        "涉台說法引起關注，外交部跟陸委會痛批北京誤導國際認知。",
+        "外界也解析中方的說法其實是為了劍指後面的大選。"
       ]
     },
     {
-      "id": "n_2034931844144231777",
+      "id": "n_7507797067140446130",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:00 更新",
-      "title": "民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wR0dFTjk1ZG9WRkZjUkNwRUZyYTdhSEZlTTd2bXpwQ3RYZTAwSWl0X0FhY0FWWGlGTFNNM2hSRVdsaVZuZ092MGxsX1pROXQ3bTg0SGZLMUd1Z1BodTNJ?oc=5",
-      "oneliner": "重點：民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治 - 中央社 CNA",
-      "bullets": [
-        "民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治&nbsp;&nbsp;中央社 CNA民眾黨發函北大查沈伯洋！前黨員...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_7824786703012895496",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "08:00 更新",
+      "time": "08:15 更新",
       "title": "政治獻金案挨罰240萬！柯文哲律師聲請「停止訴訟」　監察院：不會和解 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WM1F4dkdRQjI4Si1UeWFBVXJhaDhYc0UwU3V6SlV0dFNLWjNkODVJWlVnc0hsUkI5TFNGOEdQcXIzX1JMTHZ1MtIBTEFVX3lxTE4zVVppTmRNbzFPSTVhOXd6LWZucWZOV3Jta1ZyNElEcGhrSkNjMHozVElGMWtGeGdGMzZoQmxPbEdvSGloejRPaGdabVE?oc=5",
-      "oneliner": "重點：政治獻金案挨罰240萬！柯文哲律師聲請「停止訴訟」　監察院：不會和解 - 三立新聞",
+      "oneliner": "柯文哲因為政治獻金案被罰了240萬，律師想叫法官停審，但監察院硬起來說不和解。",
       "bullets": [
-        "政治獻金案挨罰240萬！柯文哲律師聲請「停止訴訟」 監察院：不會和解&nbsp;&nbsp;三立新聞前往 Google ...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "柯文哲團隊因為政治獻金的問題吞下240萬罰單。",
+        "他的律師已經向法院聲請把訴訟停下來。",
+        "監察院態度很硬，直接表明雙方不會坐下來和解。"
+      ]
+    },
+    {
+      "id": "n_3742796594944704328",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "08:15 更新",
+      "title": "2027起教召改每年1召、每次14天 各項實施細節一次看 - 公視新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TNUE0VnU0dDFnbWtLZFRKSTlFbTYweEhvZmotcXV2RUdBTVBZaWxmRjM4VEZOM0x1cnlKWFlCY1BHUzJkQzVLb2xNVEhERHc?oc=5",
+      "oneliner": "國防部拍板！2027年開始教召改成一年一次、一次14天，台積電員工平時不用去。",
+      "bullets": [
+        "從2027年開始，教召會改成一年一次，每次都要當好當滿14天。",
+        "國防部已經證實，台積電的員工在平時是可以不用去教召的。",
+        "新規定一出引發不少討論，有人覺得勞民傷財，也有人提出建議。"
       ]
     }
   ]
