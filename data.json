@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:30:08",
+  "updated_at": "2026-12-17 09:45:11",
   "deals": [
     {
       "store": "全聯",
@@ -266,50 +266,39 @@
       "price_text": "門市/活動半價起"
     }
   ],
-  "indices": {
-    "twii": {
-      "price": 38067.1,
-      "change_text": "▲ 1200.58 (3.26%)",
-      "trend": "up"
-    },
-    "otc": {
-      "price": 302.05,
-      "change_text": "▲ 11.13 (3.83%)",
-      "trend": "up"
-    }
-  },
+  "indices": {},
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 26.95,
-      "change_text": "▲ 0.05 (0.18%)",
-      "trend": "up",
-      "volume": 8453
+      "price": 26.7,
+      "change_text": "▼ 0.2 (0.74%)",
+      "trend": "down",
+      "volume": 11733
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 89.05,
-      "change_text": "▲ 2.55 (2.94%)",
+      "price": 89.45,
+      "change_text": "▲ 2.95 (3.41%)",
       "trend": "up",
-      "volume": 48373
+      "volume": 58273
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 32.51,
-      "change_text": "▲ 1.01 (3.2%)",
+      "price": 32.65,
+      "change_text": "▲ 1.15 (3.65%)",
       "trend": "up",
-      "volume": 1759
+      "volume": 2225
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 13.11,
-      "change_text": "▲ 0.36 (2.82%)",
+      "price": 13.15,
+      "change_text": "▲ 0.4 (3.13%)",
       "trend": "up",
-      "volume": 31355
+      "volume": 40896
     },
     {
       "code": "1802",
@@ -317,108 +306,108 @@
       "price": 58.6,
       "change_text": "▲ 5.3 (9.94%)",
       "trend": "up",
-      "volume": 52059
+      "volume": 52804
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 169.0,
-      "change_text": "▲ 9.5 (5.95%)",
+      "price": 173.0,
+      "change_text": "▲ 13.5 (8.46%)",
       "trend": "up",
-      "volume": 16251
+      "volume": 20421
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 528.0,
-      "change_text": "▲ 25.0 (4.97%)",
+      "price": 533.0,
+      "change_text": "▲ 30.0 (5.96%)",
       "trend": "up",
-      "volume": 1443
+      "volume": 1723
     }
   ],
   "news": [
     {
-      "id": "n_4189473919649066072",
+      "id": "n_2459511608660529121",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "09:30 更新",
-      "title": "斗六路邊停車收費12/24再增12路段 大同路、民生路都入列",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675249",
-      "oneliner": "斗六停車收費又擴大啦！12/24起多加12條路段。",
+      "source": "Google焦點",
+      "time": "09:45 更新",
+      "title": "今、周六水氣增 吳德榮：首波大陸冷氣團下周日報到低溫8度以下 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05U2tXOFZfajRsdEJpeDVWQTR1Q0NvWmFVMDJvQ0ZFM2wxUU1BSlpGMWl1RmlUcHpENXlvdWFKT1Y3eGZDV0NDQVV6ckZkMlZs0gFWQVVfeXFMTWRlU2pvQmplLTNjZE5SRXBueW5sV2NTVUtzM1lSTlNvUC1kREhlSTZaeHUwb0ZpWXZjWGdrcVFJekdSd1p6QnMwaGg1SU9JQ0ZCenhVM1E?oc=5",
+      "oneliner": "今年第一波冷氣團要來啦！下週日全台急凍，低溫恐跌破8度。",
       "bullets": [
-        "大同路、民生路等12條熱鬧路段開始收費。",
-        "這次一共新增了312個汽車收費車位。",
-        "每小時收費20元，人工開單記得30天內繳費。"
+        "週末水氣增加，全台各地轉為濕冷的天氣。",
+        "下週日首波大陸冷氣團報到，氣溫溜滑梯。",
+        "苗栗以北低溫下探8度以下，要做好保暖。"
       ]
     },
     {
-      "id": "n_7388729524914325223",
+      "id": "n_1868171176716252371",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "09:30 更新",
-      "title": "解決武嶺違停亂象  南投警方祭出假日最高海拔拖吊",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675256",
-      "oneliner": "武嶺違停注意！全台最高海拔拖吊車來真的了。",
+      "source": "Google焦點",
+      "time": "09:45 更新",
+      "title": "陶晶瑩主持雙城論壇挨轟！沈玉琳力挺「主持是她的工作」：錢到位婚喪喜慶都接 | 蕭宥宸 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xNUtRQkFqbE4zUzdGbmhsbzFnNVBfZExYYmItdnQybmxHaXIzaktlQzFtX0JWMXJkRG1ndTY0QjNpUEJwVTZjT05vQXdBdw?oc=5",
+      "oneliner": "陶晶瑩去主持雙城論壇被罵翻，沈玉琳跳出來力挺說是為了工作。",
       "bullets": [
-        "南投警方出手整頓武嶺亂象，假日直接拖吊。",
-        "這週末開始連續兩週，假日跟連假都會抓。",
-        "特別找來專業的全吊式拖吊車來處理違規車。"
+        "陶晶瑩接下雙城論壇主持棒，引發外界熱議批評。",
+        "沈玉琳發聲力挺，直言錢到位的話什麼場子都接。",
+        "網紅陳沂則點名其他藝人，掀起一陣論戰。"
       ]
     },
     {
-      "id": "n_7570281334291207414",
+      "id": "n_1176344685907784817",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "09:30 更新",
-      "title": "黃金好慘又跌了！背後原因很現實",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5675276",
-      "oneliner": "黃金價格又摔下去啦！跌到兩個禮拜以來最低點。",
+      "source": "Google焦點",
+      "time": "09:45 更新",
+      "title": "沒告知鄭！藍黨團發共同聲明　要求3月中前完成總統提名、須藍白合 - ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SWHB1OERIeGN5Ym5wT1I4MjlwZERkY0dabTVPdV9VQ19lZ2NjcTUwdmJ6X3NvX3M3T05WcWlDaGVObUREWXBtck1PY2h4TE56dzF1WnpQNy1qa0xKdHfSAUtBVV95cUxPYlZPbVhGMjIxMGdDcDNtb1RVZFdzdnRPNkVwaHc4QkxBdnFEcDM2N2NFamtnemxsZFlMVTJDZHlWUy1qUkdmNU9idDA?oc=5",
+      "oneliner": "藍營黨團無預警發聲明，要求明年3月中前完成總統提名並搞藍白合。",
       "bullets": [
-        "美元最近變得很強勢，對黃金造成不小壓力。",
-        "美國通膨壓不下來，大家猜又要升息了。",
-        "金價直接跌破短期支撐，創下兩週新低紀錄。"
+        "藍營黨團突發共同聲明，要求提早選出總統人選。",
+        "表態必須要進行藍白合，引發黨內不同聲音。",
+        "黨中央回應制度不能因人而設或隨便廢除。"
       ]
     },
     {
-      "id": "n_3594400243543127861",
+      "id": "n_8069187631432051789",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "09:30 更新",
-      "title": "休旅車闖紅燈撞轎車  駕駛這理由警勸說",
-      "url": "https://news.ltn.com.tw/news/society/breakingnews/5675267",
-      "oneliner": "休旅車紅燈闖大禍！駕駛竟然掰說看錯燈號。",
+      "source": "Google焦點",
+      "time": "09:45 更新",
+      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
+      "oneliner": "川習晚宴達成合作共識，陸方宣稱川普願意賣更多晶片給中國。",
       "bullets": [
-        "高雄鳳山發生休旅車撞上轎車的車禍意外。",
-        "肇事駕駛硬拗說以為下個路口變綠燈才闖的。",
-        "警方無奈提醒大路口號誌有秒差，開車看眼前。"
+        "川習兩人會面達成合作共識，引起國際關注。",
+        "中方透露川普願意賣晶片，美方則重申現狀。",
+        "學者分析相關言論是為了鞏固習近平的連任。"
       ]
     },
     {
-      "id": "n_6774891687724537049",
+      "id": "n_1293179614275506038",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "09:30 更新",
-      "title": "財富自由》長線潛力股",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5675275",
-      "oneliner": "想達成財富自由嗎？來看看精選的長線潛力股吧！",
+      "source": "Google焦點",
+      "time": "09:45 更新",
+      "title": "2027起教召改每年1召、每次14天 各項實施細節一次看 - 公視新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TNUE0VnU0dDFnbWtLZFRKSTlFbTYweEhvZmotcXV2RUdBTVBZaWxmRjM4VEZOM0x1cnlKWFlCY1BHUzJkQzVLb2xNVEhERHc?oc=5",
+      "oneliner": "國防部拍板！2027年開始教召改為一年一召，每次都要當14天。",
       "bullets": [
-        "自由時報推出全新的財富自由理財頻道。",
-        "提供最完整又好懂的各種證券財經資訊。",
-        "幫大家精選好上手又能抱很久的潛力股。"
+        "國防部精進後備戰力，宣布教召制度大改版。",
+        "2027年起改成一年抽一次，每次長達14天。",
+        "詳細實施細節與中籤機率引發民眾熱烈討論。"
       ]
     },
     {
-      "id": "n_1299240454438410323",
+      "id": "n_6254312052464026602",
       "cat": "tw",
-      "source": "自由時報",
-      "time": "09:30 更新",
-      "title": "川習晚宴竟談到黃仁勳！川普親揭習近平對他的「真實態度」",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5675210",
-      "oneliner": "川習會居然聊到黃仁勳？川普爆料兩人談話內容。",
+      "source": "Google焦點",
+      "time": "09:45 更新",
+      "title": "農曆年前恐難普發1萬？賴清德說話了 - 東森新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85eU5kdHlpbloxUXQxNnRjRDl3NTh3TG9KbEZRbWJGeU9mWFp3Zl9vMjFuYnctVmdrRjA4dVBMYWNQQU0wby1RejBKS3JaWVVCemJ5T0Rkdw?oc=5",
+      "oneliner": "過年前想拿到普發1萬塊可能很趕，賴清德喊話立院快審預算。",
       "bullets": [
-        "川普接受專訪透露跟習近平吃了三小時晚宴。",
-        "雙方談到AI晶片還有黃仁勳跟伊朗的問題。",
-        "美國考慮賣非頂規晶片給中國來交換條件。"
+        "農曆年前能不能拿到普發1萬塊錢變得很難說。",
+        "賴清德出面呼籲朝野立委加快審查總預算進度。",
+        "藍委提議先動支預算，財政部與主計總處回應了。"
       ]
     }
   ]
