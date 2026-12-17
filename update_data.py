@@ -171,125 +171,44 @@ def parse_dm_images(client):
     return items
 
 def fetch_deals(client):
-    queries = [
-        ("px", "全聯", "全聯 買一送一 買1送1 5折"),
-        ("px", "量販賣場", "家樂福 大潤發 愛買 買一送一 5折"),
-        ("cvs", "7-11", "7-11 買一送一 咖啡 優惠"),
-        ("cvs", "全家", "全家 買一送一 霜淇淋 咖啡"),
-        ("free", "免費好康", "LINE POINTS 免費領 兌換碼 0元"),
-        ("delivery", "Uber Eats", "Uber Eats 優惠碼 5折 6折"),
-        ("local", "地區限定", "台北 新北 桃園 新竹 買一送一 平日優惠"),
-        ("local", "地區限定", "台中 彰化 南投 苗栗 買一送一 平日優惠"),
-        ("local", "地區限定", "台南 高雄 屏東 嘉義 買一送一 平日優惠"),
-        ("local", "地區限定", "宜蘭 花蓮 台東 買一送一 平日優惠"),
-        ("freebie", "限免情報", "Steam Epic iOS 限時免費 領取")
-    ]
-    raw_lines = []
-    for cat, store, q in queries:
-        feed = feedparser.parse(gnews_rss(q))
-        for e in feed.entries[:6]:
-            title = e.title.split(" - ")[0].strip()
-            if any(b in title for b in BAN_DEAL):
-                continue
-            if cat not in ["free", "freebie"] and not any(k in title for k in ["買一送一", "買1送1", "5折", "半價", "6折", "優惠碼"]):
-                continue
-            rid = hashlib.md5(title.encode()).hexdigest()[:12]
-            raw_lines.append({"id": rid, "cat": cat, "store": store, "title": title, "url": find_direct_claim_url(store, title) if cat == "freebie" else ""})
-    need_ai = [r for r in raw_lines if r["id"] not in DEAL_CACHE and r["cat"] != "freebie"][:18]
-    if need_ai and client:
-        try:
-            prompt = (
-                "請將以下台灣優惠新聞標題拆解成「具體單項商品卡」，只挑具體單項商品，嚴禁百項/多款/全館籠統標題！且必須數學實算折扣<=55折(如買1送1/買2送2/半價)，買5送2或第2件8折或10元多一杯這類超過55折的一律丟棄！"
-                "若優惠限特定台灣縣市（如台北/台中/南投/高雄等），請填入 city 欄位（2字縣市名，全國通用則填空字串）。"
-                "嚴格回傳 JSON 陣列，每項格式為："
-                "{\"id\":\"原id\",\"city\":\"縣市名或空字串\",\"store\":\"真實商家如7-11/全家/全聯/星巴克/Uber Eats/具體店名\",\"title\":\"乾淨單項商品名稱與規格(18字內)\",\"orig\":原價數字(無則0),\"unit\":純活動折後單件均價數字(無則0),\"unit_name\":\"杯或件或串或餐\",\"pay_tip\":\"可疊加支付與%數如全支付再折4%\"}"
-                + "\n" + json.dumps([{"id": x["id"], "store": x["store"], "title": x["title"]} for x in need_ai], ensure_ascii=False)
-            )
-            resp = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt)
-            txt = re.sub(r"^```json|```$", "", resp.text.strip()).strip()
-            for item in json.loads(txt):
-                DEAL_CACHE[item["id"]] = item
-        except Exception as ex:
-            print("優惠單品拆解備援:", ex)
-
-    candidates = []
-    for dm in parse_dm_images(client):
-        st = dm.get("store", "全聯")
-        city = dm.get("city", "") or detect_city(st + dm.get("title", ""))
-        candidates.append({
-            "cat": "local" if city else "px",
-            "city": city, "store": st, "title": dm.get("title", ""),
-            "orig": float(dm.get("orig") or 0), "unit": float(dm.get("unit") or 0),
-            "unit_name": dm.get("unit_name", "件"), "pay_tip": dm.get("pay_tip", "全支付再折4%"), "url": ""
-        })
-
-    for r in raw_lines:
-        if r["cat"] == "freebie":
-            candidates.append({"cat": "freebie", "city": "", "store": r["store"], "title": r["title"], "orig": 0, "unit": 0, "unit_name": "", "pay_tip": "", "url": r["url"]})
-            continue
-        ai = DEAL_CACHE.get(r["id"])
-        if isinstance(ai, dict) and ai.get("title"):
-            st = ai.get("store") or r["store"]
-            city = (ai.get("city") or "").strip() or detect_city(r["title"] + st)
-            cat = "local" if city else ("cvs" if any(x in st for x in ["7-11","全家","萊爾富","OK","美廉社","超商"]) else ("px" if any(x in st for x in ["全聯","家樂福","大潤發","愛買","好市多","賣場","超市"]) else r["cat"]))
-            candidates.append({
-                "cat": cat, "city": city, "store": st, "title": ai["title"],
-                "orig": float(ai.get("orig") or 0), "unit": float(ai.get("unit") or 0),
-                "unit_name": ai.get("unit_name", "件"), "pay_tip": ai.get("pay_tip", ""), "url": ""
-            })
-
+    cache = load_json("deal_cache.json", [])
+    hist = load_json("history_prices.json", {})
+    qs = [("px","全聯 買一送一 OR 家樂福 買一送一"),("cvs","7-11 買一送一 OR 全家 買一送一 OR 星巴克 買一送一"),("free","LINE POINTS 免費領 OR 0元免費兌換"),("delivery","Uber Eats 買一送一 OR foodpanda 買一送一"),("local","台中 OR 苗栗 OR 台北 OR 高雄 平日 買一送一")]
+    raw = []
+    for c, q in qs:
+        for it in gnews_rss(q)[:8]:
+            t = it if isinstance(it, str) else it.get("title", "")
+            if not any(x in t for x in ["Uber One","pandapro","訂閱","菸","煙"]):
+                raw.append(f"[{c}] {t}")
     deals = []
-    seen_titles = set()
-    for c in candidates:
-        t = c["title"].strip()
-        if not t or t in seen_titles or any(x in t for x in ["百項","百款","多款","全館","買5送","第2件8折","8折","9折","10元多一杯"]): continue
-        if c["cat"] not in ["free","freebie"] and c["orig"]>0 and c["unit"]>0 and (c["unit"]/c["orig"])>0.55: continue
-        seen_titles.add(t)
-        unit, orig, st, cat, city = c["unit"], c["orig"], c["store"], c["cat"], c["city"]
-        disp_store = f"{city}｜{st}" if (city and city not in st) else st
-        key = hashlib.md5((st + "_" + t[:12]).encode()).hexdigest()[:10]
-        is_atl = False
-        hist_note = ""
+    if client and raw:
+        p = "提煉台灣真實優惠返回純JSON陣列。規則：1.cat僅限px/cvs/free/delivery/local；2.store實名，local標縣市簡稱(不加縣市二字，如台中｜北屯、苗栗)，禁用指定商家；3.title純品名刪買一送一冗字；4.price必須是具體單價(如$88/串、$22.5/杯、$0 免費領)，嚴禁5折起等模糊字，無法算出單價直接剔除；5.detail寫折扣明細，tags寫1~2短標籤。欄位:cat,store,title,price,unit_price(數字),detail,tags\n"+"\n".join(raw[:35])
+        try:
+            r = client.models.generate_content(model="gemini-3.5-flash-lite", contents=p).text.strip()
+            arr = json.loads(r[r.find("["):r.rfind("]")+1])
+            for idx, it in enumerate(arr):
+                pr = str(it.get("price",""))
+                if not pr.startswith("$") or "折起" in pr: continue
+                k = f"{it.get('store')}_{it.get('title')}"
+                up = float(it.get("unit_price",0) or 0)
+                atl = False
+                if up > 0:
+                    old = hist.get(k)
+                    if old is None or up < old:
+                        hist[k] = up
+                        if old is not None:
+                            atl = True
+                            send_tg(f"🏆 破史低\n{it.get('store')} {it.get('title')} {pr} (原${old})")
+                deals.append({"id":f"d_{idx}","cat":it.get("cat","px"),"store":it.get("store",""),"title":it.get("title",""),"price":pr,"detail":it.get("detail",""),"tags":it.get("tags",[])[:2],"is_atl":atl})
+        except Exception as e:
+            print("DEAL_ERR:", e)
+    if deals:
+        save_json("deal_cache.json", deals)
+        save_json("history_prices.json", hist)
+    return deals or cache
 
-        if unit > 0 and cat != "freebie":
-            if key not in HIST:
-                mkt_low = fetch_market_low(t, unit)
-                HIST[key] = mkt_low if mkt_low else unit
-            old_low = HIST[key]
-            if unit < old_low:
-                is_atl = True
-                hist_note = f"破全市場史低 ${old_low}"
-                HIST[key] = unit
-                send_tg(f"🏆 史低優惠警報：【{disp_store}】{t}\n純活動均價：${unit}（原全市場史低 ${old_low}）")
-            else:
-                hist_note = f"史低 ${old_low}"
-
-        tags = []
-        if is_atl:
-            tags.append("🏆 史低")
-        tip=c["pay_tip"] or ("全支付再折4%" if "全聯" in st else ("全盈+PAY/LINE Pay再折5%" if cat=="cvs" else ("外送卡再折5%" if cat=="delivery" else "")))
-        if tip:
-            tags.append(tip)
-        elif cat == "free":
-            tags.append("$0免任務")
-
-        price_str = f"${unit:g} / {c['unit_name'] or '件'}" if unit > 0 else ("$0 免費領" if cat == "free" else ("限時免費" if cat == "freebie" else "5折起"))
-        tip_txt = c["pay_tip"] or ("全支付再折4%" if cat=="px" else ("全盈+PAY/LINE Pay再折5%" if cat=="cvs" else ("外送卡再折5%" if cat=="delivery" else "免訂閱制")))
-        base_txt = f"原價 ${int(orig)}｜" if orig > 0 else ""
-        detail_str = ("🏆 史低｜" if is_atl else "") + (f"原價 ${int(orig)}" if orig>0 else "限時領取")
-
-        deals.append({
-            "id": key, "cat": cat, "store": disp_store, "title": t,
-            "price": price_str, "detail": detail_str,
-            "tags": tags, "is_atl": is_atl, "url": c["url"]
-        })
-
-    save_json("history_prices.json", HIST)
-    save_json("deal_cache.json", DEAL_CACHE)
-    deals.sort(key=lambda x: (0 if "全聯" in x["store"] else 1, 0 if x["is_atl"] else 1))
-    return deals
-BLACK_NEWS = ["互嗆", "砲轟", "酸爆", "怒批", "網軍", "側翼", "穿搭", "私生活花邊", "緋聞"]
-WHITE_NEWS = ["通過", "三讀", "新制", "辭職", "逝世", "辭世", "調查", "股價", "董事會", "國安", "併購", "財報"]
+BLACK_NEWS = ["互嗆","砲轟","酸爆","怒批","網軍","側翼","穿搭","緋聞","写真","出軌"]
+WHITE_NEWS = ["通過","三讀","新制","辭職","逝世","辭世","調查","股價","董事會","國安","併購","財報"]
 
 def pass_news_filter(title):
     if any(w in title for w in WHITE_NEWS):
