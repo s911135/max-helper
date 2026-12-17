@@ -184,10 +184,9 @@ def fetch_deals(client):
     print('RAW_COUNT:', len(raw))
     deals = []
     if client and raw:
-        p = '從以下新聞標題提煉優惠商品返回純JSON陣列。每筆必須是標題裡出現的真實商品或遊戲，禁填假字。規則：1.cat用標題前的分類代碼；2.store實名，local僅寫縣市簡稱(如台中、苗栗)，gamefree寫Steam/Epic/iOS/Android；3.title寫具體商品或遊戲名；4.price寫單價或折扣(如$22.5/杯、買一送一、6折、$0限免)；5.detail寫如何搭配支付或優惠碼更優惠(delivery註明台中可用)，tags寫1~2標籤。欄位:cat,store,title,price,unit_price(數字無則0),detail,tags\n'+'\n'.join(raw[:45])
+        prompt = '你是台灣優惠整理助手。請從以下60則新聞標題中，抽出15~25筆真實買一送一、半價、免費領或遊戲限免情報，返回純JSON陣列(不得為空)。規則：1.cat沿用標題前的分類代碼(px/cvs/free/delivery/local/gamefree)；2.store寫實際店名或平台(local僅寫縣市簡稱如台中、苗栗；gamefree寫Steam/Epic/iOS/Android)；3.title寫標題裡的真實商品、餐點或遊戲名(若標題寫全館或咖啡就寫精選商品/美式咖啡)；4.price寫單價或折扣(如$22.5/杯、買一送一、6折、$0限免，delivery需含運費達6折內且台中可用)；5.detail寫搭配何種支付或優惠碼更省錢(delivery註明台中台用)，tags寫1~2標籤。欄位:cat,store,title,price,unit_price(數字無則0),detail,tags\n'+'\n'.join(raw[:60])
         try:
-            r = client.models.generate_content(model='gemini-3.5-flash-lite', contents=p).text.strip()
-            print('GEMINI_RAW:', r[:180])
+            r = client.models.generate_content(model='gemini-3.5-flash-lite', contents=prompt).text.strip()
             arr = json.loads(r[r.find('['):r.rfind(']')+1])
             for idx, it in enumerate(arr):
                 tt = str(it.get('title','')).strip()
@@ -211,8 +210,8 @@ def fetch_deals(client):
         save_json('history_prices.json', hist)
     return deals or cache
 
-BLACK_NEWS = ["互嗆","砲轟","酸爆","怒批","網軍","側翼","穿搭","緋聞","写真","出軌"]
-WHITE_NEWS = ["通過","三讀","新制","辭職","逝世","辭世","調查","股價","董事會","國安","併購","財報"]
+BLACK_NEWS = ['星座','運勢','八卦','緋聞','葉配','廣編']
+WHITE_NEWS = ['股','台積電','ETF','AI','半導體','聯準會','央行','台灣','台中','美股','優惠']
 
 def pass_news_filter(title):
     if any(w in title for w in WHITE_NEWS):
