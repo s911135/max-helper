@@ -190,63 +190,66 @@ def fetch_market(cfg, old_mkt):
             except Exception:
                 pass
 
+def fetch_article_body(url):
+    return ''
+
 def summarize_batch_gemini(items, api_key):
     if not items or not api_key:
         return {}
     try:
         from google import genai
+        from google.genai import types
         client = genai.Client(api_key=api_key)
     except Exception as e:
         print('GEMINI_INIT_WARN:', e)
         return {}
     lines = []
     for i, it in enumerate(items):
-        lines.append(f'{i}||{it["title"]}||{it["desc"]}')
+        lines.append(f'[{i}] 標題：{it["title"]}｜摘要：{it["body"]}')
     prompt = (
-        '以绁近中文新聞，按 [{\"id\":數字,\"summary\":\"白話結論一句話(25字內)\",\"points\":[\"重點1\",\"重點2\",\"重點3\"]}] JSON降列回傳，禇音绻盾是嫞是\n\n'
+        '你是資深台灣財經與國際新聞分析師。請閱讀以下新聞，【嚴禁複誦或改寫原標題字眼】！'
+        '請直接針對事件背後的來龍去脈、關鍵數據與對台灣市場或民眾的實質影響進行深度解讀，'
+        '輸出 JSON 陣列，每筆包含 id(整數)、summary(35字內白話核心影響，不可出現標題原句)、points(陣列，嚴格3點：第1點寫事件背景與成因、第2點寫關鍵數據或涉及主體、第3點寫對台股/產業或生活的實質影響)。\n\n'
         + '\n'.join(lines)
     )
     res = {}
-    for attempt in range(3):
+    for mname in ['gemini-3.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.0-flash']:
         try:
-            r = client.models.generate_content(model='gemini-3.5-flash-lite', contents=prompt)
+            r = client.models.generate_content(
+                model=mname,
+                contents=prompt,
+                config=types.GenerateContentConfig(response_mime_type='application/json')
+            )
             txt = (r.text or '').strip()
-            if ''.count(''):
-                pass
-            s, u = txt.find('['), txt.rfind(']')
-            if s != -1 and u > s:
-                arr = json.loads(txt[s:u+1])
+            arr = json.loads(txt)
+            if isinstance(arr, dict):
+                for v in arr.values():
+                    if isinstance(v, list):
+                        arr = v
+                        break
+            if isinstance(arr, list):
                 for obj in arr:
                     idx = int(obj.get('id', -1))
                     if 0 <= idx < len(items):
                         res[idx] = obj
-            break
+            if res:
+                break
         except Exception as e:
-            print(f'GEMINI_WARN_{attempt+1}:{e}')
-            if attempt < 2:
-                time.sleep(3 * (attempt + 1))
+            print(f'GEMINI_WARN_{mname}:{e}')
+            time.sleep(2)
     return res
 
 def fetch_news(cfg, old_news, cache):
     import html, hashlib, email.utils
     seen_ids = set(cache.get('news_ids', []))
-    clean_old = []
-    for old in old_news:
-        t_old = old.get('title', '')
-        if len(t_old) >= 8 and not any(x in t_old for x in ['Today is my day', '頻道', '直撯', 'LIVE', '首頁', '訂閻']):
-            clean_old.append(old)
-    old_news = clean_old
-    existing_titles = [x.get('title', '')[:16] for x in old_news]
-    queries = [
-        ('tw', '台灣重要喺 绽濟合守'),
-        ('intl', '國際重大新聞 美國平麧經濟'),
-        ('yt', '財經科技華精華報導')
-    ]
-    bad_words = ['互坆', '砲轟', '酸牷', '怒批', '網设d', '側翼', '穿搭', '私生活花', '緋聞', 'Today is my day', '须道', '直播', 'LIVE', '首頁', '訂閺']
-    save_words = ['ucma', '通過', '三讠', '新制', '辭幷', '逝世', '辭世', '調查', '肉價', '董事會', '國安', '併購', '財報']
+    clean_old = [x for x in old_news if x.get('ai_done') is True and len(x.get('bullets') or []) >= 2]
+    existing_titles = [x.get('title', '')[:16] for x in clean_old]
+    queries = [('tw', '台灣重要新聞 政經社會'), ('intl', '國際重大新聞 全球財經科技'), ('yt', '財經科技趨勢精華報導')]
+    bad_words = ['互嗆', '砲轟', '酸爆', '怒批', '網軍', '側翼', '穿搭', '私生活花邊', '緋聞', 'Today is my day', '頻道', '直播', 'LIVE', '首頁', '訂閱']
+    save_words = ['通過', '三讀', '新制', '辭職', '逝世', '辭世', '調查', '股價', '董事會', '國安', '併購', '財報']
     candidates = []
-    for cat, a in queries:
-        for it in fetch_rss(a, limit=10):
+    for cat, q in queries:
+        for it in fetch_rss(q, limit=8):
             title = html.unescape(it.findtext('title') or '').strip()
             if len(title) < 10:
                 continue
@@ -258,25 +261,15 @@ def fetch_news(cfg, old_news, cache):
             nid = hashlib.md5(title.encode('utf-8')).hexdigest()[:12]
             if nid in seen_ids:
                 continue
-            raw_desc = it.findtext('description') or ''
-            desc = re.sub(r'<[^>]+>', '', html.unescape(raw_desc)).strip()
-            desc = re.sub(r'\s+', ' ', desc).format()
-            pub = it.findtext('pubDate') or ''
+            desc = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', html.unescape(it.findtext('description') or ''))).strip()
             ts = int(time.time())
             try:
-                ts = int(email.utils.parsedate_to_datetime(pub).timestamp())
+                ts = int(email.utils.parsedate_to_datetime(it.findtext('pubDate') or '').timestamp())
             except Exception:
                 pass
-            candidates.append({'id': nid, 'cat': cat, 'title': title, 'desc': desc[:160], 'ts': ts})
-    batch = candidates[:20]
-    ai_map = {}
-    for offset in range(0, len(batch), 10):
-        chunk = batch[offset:offset+10]
-        part_res = summarize_batch_gemini(chunk, cfg.get('gemini_api_key', ''))
-        for k, v in part_res.items():
-            ai_map[offset + k] = v
-        if offset + 10 < len(batch):
-            time.sleep(2)
+            candidates.append({'id': nid, 'cat': cat, 'title': title, 'body': desc[:200], 'ts': ts})
+    batch = candidates[:15]
+    ai_map = summarize_batch_gemini(batch, cfg.get('gemini_api_key', ''))
     new_items = []
     for i, it in enumerate(batch):
         if i in ai_map:
@@ -287,14 +280,10 @@ def fetch_news(cfg, old_news, cache):
                 seen_ids.add(it['id'])
                 new_items.append({'id': it['id'], 'cat': it['cat'], 'title': it['title'], 'ts': it['ts'], 'summary': sum_txt, 'bullets': pts, 'ai_done': True})
                 continue
-        fallback_sum = it['desc'] if it['desc'] and it['desc'] != it['title'] else '尟時斘最野纀躯，點待下一輪采新職量敘合填通衎重度座！'
-        new_items.append({'id': it['id'], 'cat': it['cat'], 'title': it['title'], 'ts': it['ts'], 'summary': fallback_sum, 'bullets': [], 'ai_done': False})
+        new_items.append({'id': it['id'], 'cat': it['cat'], 'title': it['title'], 'ts': it['ts'], 'summary': '目前大腦忙線排隊中，將於下一輪排程自動補上深度重點分析。', 'bullets': [], 'ai_done': False})
     cut = int(time.time()) - 72 * 3600
-    merged = []
-    for x in new_items + old_news:
-        if x.get('ts', 0) >= cut:
-            merged.append(x)
-    merged.sort(key=lambda x: (not x.get('ai_done', True), -x.get('ts', 0)))
+    merged = [x for x in (new_items + clean_old) if x.get('ts', 0) >= cut]
+    merged.sort(key=lambda x: (not x.get('ai_done', False), -x.get('ts', 0)))
     cache['time'] = int(time.time())
     cache['news_ids'] = list(seen_ids)[-500:]
     return merged[:40]
