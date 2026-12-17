@@ -235,7 +235,7 @@ window.renderTab2 = window.renderTab2 || function(data) {};
     for (var j = 0; j < list.length; j++) {
       var n = list[j];
       var rFlag = !!readMap[n.id];
-      var pts = n.points || [];
+      var pts = n.bullets || n.points || [];
       var liHtml = '';
       for (var p = 0; p < pts.length; p++) { liHtml += '<li>' + escHtml(pts[p]) + '</li>'; }
       var cText = catLabel[n.cat] || n.cat || '要聞';
