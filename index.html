@@ -200,6 +200,37 @@ html.font-large .deal-grid, html.font-xlarge .deal-grid { grid-template-columns:
 .deal-low-badge { display: inline-block; background: #FFF3CD; color: #856404; font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-right: 4px; }
 .deal-empty { text-align: center; padding: 36px 16px; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; grid-column: 1 / -1; }
 
+/* === 分頁一：卡片視覺微調覆蓋 === */
+.deal-grid { gap: 12px; padding-top: 4px; }
+.deal-card {
+  padding: 12px 12px 10px 12px;
+  border-radius: 12px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+a.deal-card:hover { transform: translateY(-1px); }
+.deal-store {
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 5px;
+}
+.deal-title {
+  font-size: 0.92rem;
+  line-height: 1.4;
+  height: 2.8em;
+  margin-bottom: 8px;
+}
+.deal-price {
+  font-size: 1.12rem;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.deal-tip {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  padding-top: 7px;
+  color: var(--text-sub);
+}
 </style>
 </head>
 <body>
