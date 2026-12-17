@@ -181,16 +181,18 @@ def fetch_deals(client):
             t = it if isinstance(it, str) else it.get('title', '')
             if t and not any(x in t for x in ['Uber One','pandapro','訂閱']):
                 raw.append(f'[{c}] {t}')
+    print('RAW_COUNT:', len(raw))
     deals = []
     if client and raw:
-        p = '從以下新聞標題提煉真實優惠商品返回JSON陣列。嚴禁填寫品名或折扣明細等假字，無具體商品則略過。規則：1.cat僅限px/cvs/free/delivery/local/gamefree；2.store實名，local僅寫縣市簡稱(如台中、苗栗，不加區域與縣市)，gamefree寫Steam/Epic/iOS/Android；3.title必須是標題裡的真實商品或遊戲名稱；4.price寫實算單價或折扣幅度(delivery需含外送服務費達6折內且台中可用)；5.detail寫如何搭配支付或優惠碼可更優惠，tags寫1~2短標籤。欄位:cat,store,title,price,unit_price(數字無則0),detail,tags\n'+'\n'.join(raw[:45])
+        p = '從以下新聞標題提煉優惠商品返回純JSON陣列。每筆必須是標題裡出現的真實商品或遊戲，禁填假字。規則：1.cat用標題前的分類代碼；2.store實名，local僅寫縣市簡稱(如台中、苗栗)，gamefree寫Steam/Epic/iOS/Android；3.title寫具體商品或遊戲名；4.price寫單價或折扣(如$22.5/杯、買一送一、6折、$0限免)；5.detail寫如何搭配支付或優惠碼更優惠(delivery註明台中可用)，tags寫1~2標籤。欄位:cat,store,title,price,unit_price(數字無則0),detail,tags\n'+'\n'.join(raw[:45])
         try:
             r = client.models.generate_content(model='gemini-3.5-flash-lite', contents=p).text.strip()
+            print('GEMINI_RAW:', r[:180])
             arr = json.loads(r[r.find('['):r.rfind(']')+1])
             for idx, it in enumerate(arr):
                 tt = str(it.get('title','')).strip()
                 pr = str(it.get('price','')).strip()
-                if not tt or tt in ('品名','商品名') or not pr or '折起' in pr: continue
+                if not tt or tt in ('品名','商品名') or not pr: continue
                 k = f'{it.get("store")}_{tt}'
                 up = float(it.get('unit_price',0) or 0)
                 atl = False
