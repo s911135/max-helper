@@ -1,5 +1,5 @@
 {
-  "updated_at": "12/17 23:54",
+  "updated_at": "12/17 23:56",
   "deals": [
     {
       "category": "px",
@@ -26,8 +26,8 @@
     {
       "category": "px",
       "store": "全聯",
-      "title": "Uber Eats首攜全聯、王品推外送火鍋季　指定餐點買一送一、跨品牌折100元",
-      "unit_price": "$50 / 份",
+      "title": "火鍋食材優惠接力！全聯湯底第2件5折大全聯生鮮滿588元贈50元券- 生活新聞",
+      "unit_price": "$294 / 份",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
@@ -48,8 +48,8 @@
     {
       "category": "px",
       "store": "全聯",
-      "title": "全聯140項商品買一送一！咖啡14元、氣泡水12元，萬聖節糖果、衛生紙必買",
-      "unit_price": "$105 / 串",
+      "title": "Uber Eats首攜全聯、王品推外送火鍋季　指定餐點買一送一、跨品牌折100元",
+      "unit_price": "$50 / 份",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
@@ -59,8 +59,8 @@
     {
       "category": "px",
       "store": "全聯",
-      "title": "火鍋食材優惠接力！全聯湯底第2件5折大全聯生鮮滿588元贈50元券- 生活新聞",
-      "unit_price": "$294 / 份",
+      "title": "全聯140項商品買一送一！咖啡14元、氣泡水12元，萬聖節糖果、衛生紙必買",
+      "unit_price": "$105 / 串",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
@@ -81,7 +81,7 @@
     {
       "category": "px",
       "store": "全聯",
-      "title": "Uber Eats跨品牌火鍋季登場！全聯、王品推優惠人氣鍋物買一送一- 生活",
+      "title": "Uber Eats十週年！王品鍋物買一送一、全聯火鍋食材6折",
       "unit_price": "依活動實付均價",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
@@ -92,7 +92,7 @@
     {
       "category": "px",
       "store": "全聯",
-      "title": "Uber Eats十週年！王品鍋物買一送一、全聯火鍋食材6折",
+      "title": "Uber Eats跨品牌火鍋季登場！全聯、王品推優惠人氣鍋物買一送一- 生活",
       "unit_price": "依活動實付均價",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
@@ -135,23 +135,23 @@
     },
     {
       "category": "cvs",
-      "store": "7-11",
-      "title": "限5天！7-11超多半價商品 全家買1送1飲料15元、美廉社炊粉19元 | 生活消費 | 生活",
-      "unit_price": "$7.5 / 份",
-      "tip": "OPEN錢包綁指定卡享加碼",
-      "tags": [
-        "7-11"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
       "store": "精選優惠",
       "title": "85度C平安夜大杯咖啡「第二杯30元」 麵包第2件半價",
       "unit_price": "$15 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
         "精選優惠"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "7-11",
+      "title": "限5天！7-11超多半價商品 全家買1送1飲料15元、美廉社炊粉19元 | 生活消費 | 生活",
+      "unit_price": "$7.5 / 份",
+      "tip": "OPEN錢包綁指定卡享加碼",
+      "tags": [
+        "7-11"
       ],
       "is_low": false
     },
@@ -213,8 +213,8 @@
     {
       "category": "cvs",
       "store": "星巴克",
-      "title": "星巴克買一送一「1天」！太妃核果那堤、焦糖瑪奇朵、玫瑰蜜香茶那堤都有？加碼第2杯半價連3天",
-      "unit_price": "$67.5 / 杯",
+      "title": "星巴克12／16起金星「大杯以上買一送一」 非會員推「第二杯半價」",
+      "unit_price": "依活動實付均價",
       "tip": "星禮程或LINE Pay結帳適用",
       "tags": [
         "星巴克"
@@ -267,12 +267,12 @@
     },
     {
       "category": "free",
-      "store": "LINE",
-      "title": "基隆82家有愛店家推聖誕優惠！加LINE輸入4個字免費領 買一送一、滿千折百都有",
+      "store": "免費好康",
+      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
-        "LINE"
+        "免費好康"
       ],
       "is_low": false
     },
@@ -289,12 +289,12 @@
     },
     {
       "category": "free",
-      "store": "免費好康",
-      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
+      "store": "LINE",
+      "title": "基隆82家有愛店家推聖誕優惠！加LINE輸入4個字免費領 買一送一、滿千折百都有",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
-        "免費好康"
+        "LINE"
       ],
       "is_low": false
     },
@@ -378,6 +378,17 @@
     {
       "category": "gamefree",
       "store": "Steam",
+      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "tags": [
+        "Steam"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "Steam",
       "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
@@ -394,17 +405,6 @@
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
         "Epic"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
-      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
       ],
       "is_low": false
     },
@@ -433,7 +433,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam《歐陸風雲 V》免費玩 完整遊戲開放體驗",
+      "title": "Steam限免：極度好評西部射擊《Call of Juarez: Gunslinger》免費化身賞金獵人挑戰傳奇亡命之徒",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
@@ -444,7 +444,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam限免：極度好評西部射擊《Call of Juarez: Gunslinger》免費化身賞金獵人挑戰傳奇亡命之徒",
+      "title": "Steam 兩款末日生存遊戲免費 轉收費前領取可永久保留",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
@@ -566,15 +566,15 @@
   "market": {},
   "news": [
     {
-      "id": "3e9f19ab585d",
+      "id": "6e5fa08f41ed",
       "cat": "tw",
-      "title": "台日簽經濟架構協議藏戰略布局 揭兩國戰略聯手鞏固印太布局 - 鏡週刊Mirror Media",
-      "ts": 1797415860,
-      "summary": "台灣跟日本簽了新的經濟合作，兩國聯手在亞洲卡位搶先機。",
+      "title": "投信：AI題材點燃買盤 這6檔半導體ETF股價翻紅 - 自由時報",
+      "ts": 1797496015,
+      "summary": "AI話題點火帶動半導體ETF翻紅，對股民荷包是好事。",
       "bullets": [
-        "台日悄悄簽了新的合作協議，主要是想在亞洲地區互相照應、聯手布局。",
-        "這代表雙方關係更緊密，要在國際上一起對抗外來的壓力。",
-        "對我們來說，這能幫台灣在國際貿易上找更多靠山，做生意更有底氣。"
+        "在人工智慧相關題材的資金追捧下，國內多檔半導體ETF股價止跌回升。",
+        "這直接激勵台股科技類股與相關ETF投資人的帳面資產轉虧為盈。",
+        "整體偏向利多，好處是投資人賺到資本利得，風險是AI題材若漲多過熱容易引發短線震盪。"
       ],
       "ai_done": true
     }
