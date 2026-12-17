@@ -1,14 +1,25 @@
 {
-  "updated_at": "12/18 00:30",
+  "updated_at": "12/18 01:28",
   "deals": [
     {
       "category": "px",
       "store": "全聯",
       "title": "雙12全聯買一送一！不倒翁拉麵14元、五香瓜子31元 橙子每顆13元 | 生活消費 | 生活",
-      "unit_price": "$7 / 份",
+      "unit_price": "$6.5 / 顆",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "px",
+      "store": "美廉社",
+      "title": "限5天！7-11買一送一 全家半價餅乾15元、美廉社大罐洗碗精34元 | 生活消費 | 生活",
+      "unit_price": "$7.5 / 罐",
+      "tip": "搭配高回饋行動支付結帳更划算",
+      "tags": [
+        "美廉社"
       ],
       "is_low": false
     },
@@ -26,14 +37,35 @@
     {
       "category": "px",
       "store": "全聯",
+      "title": "全聯不要等周日才去買！內行主婦都挑「這2天」優惠最多：買一送一、 更便宜折價超省",
+      "unit_price": "$6 / 包",
+      "tip": "搭配全支付／PX Pay結帳回饋",
+      "tags": [
+        "全聯"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "px",
+      "store": "全聯",
+      "title": "五省級／全聯逾300款商品買一送一 好市多黑五同步開跑",
+      "unit_price": "$5 / 包",
+      "tip": "搭配全支付／PX Pay結帳回饋",
+      "tags": [
+        "全聯"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "px",
+      "store": "全聯",
       "title": "全聯140項商品買一送一！咖啡14元、氣泡水12元，萬聖節糖果、衛生紙必買",
       "unit_price": "$7 / 份",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
-        "🏆 史低",
         "全聯"
       ],
-      "is_low": true
+      "is_low": false
     },
     {
       "category": "px",
@@ -49,8 +81,8 @@
     {
       "category": "px",
       "store": "全聯",
-      "title": "全聯買一送一！洗髮精、保健品都有　萬家福零食泡麵5折",
-      "unit_price": "$27.5 / 碗",
+      "title": "Uber Eats十週年！王品鍋物買一送一、全聯火鍋食材6折",
+      "unit_price": "$300 / 份",
       "tip": "搭配全支付／PX Pay結帳回饋",
       "tags": [
         "全聯"
@@ -58,13 +90,134 @@
       "is_low": false
     },
     {
-      "category": "px",
-      "store": "全聯",
-      "title": "週末全聯買一送一！汽水一瓶14元 日本洋蔥「整袋29元」限購3份 | 生活消費 | 生活",
-      "unit_price": "$7 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
+      "category": "cvs",
+      "store": "全家",
+      "title": "全家「咖啡買1送1」12/14開賣，3天美式買1送1、拿鐵、 金桔揪喝檸49元，4款飲品優惠一次看！",
+      "unit_price": "$24.5 / 份",
+      "tip": "全盈+PAY／台新Pay結帳優惠",
       "tags": [
-        "全聯"
+        "全家"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "星巴克",
+      "title": "星巴克今天買一送一！12/14週一限定「好友分享日」，大杯飲料免費多一杯",
+      "unit_price": "$24.5 / 杯",
+      "tip": "星禮程或LINE Pay結帳適用",
+      "tags": [
+        "星巴克"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "7-11",
+      "title": "限5天！7-11超多半價商品 全家買1送1飲料15元、美廉社炊粉19元 | 生活消費 | 生活",
+      "unit_price": "$7.5 / 份",
+      "tip": "OPEN錢包綁指定卡享加碼",
+      "tags": [
+        "7-11"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "精選優惠",
+      "title": "85度C平安夜大杯咖啡「第二杯30元」 麵包第2件半價",
+      "unit_price": "$15 / 杯",
+      "tip": "搭配高回饋行動支付結帳更划算",
+      "tags": [
+        "精選優惠"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "星巴克",
+      "title": "星巴克買一送一！ 星冰樂半價、大杯55元起 明起「第2杯半價」歡慶聖誕連喝3天",
+      "unit_price": "$27.5 / 杯",
+      "tip": "星禮程或LINE Pay結帳適用",
+      "tags": [
+        "星巴克"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "星巴克",
+      "title": "1天！85℃大杯咖啡30元　星巴克買1送1活動倒數",
+      "unit_price": "$15 / 杯",
+      "tip": "星禮程或LINE Pay結帳適用",
+      "tags": [
+        "星巴克"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "星巴克",
+      "title": "星巴克買一送一！太妃核果第２杯半價、矮袋鼠聯名萌翻，CAMA買100送17",
+      "unit_price": "$49.5 / 杯",
+      "tip": "星禮程或LINE Pay結帳適用",
+      "tags": [
+        "星巴克"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "星巴克",
+      "title": "「星巴克第2杯半價」優惠12/15開賣，9大飲品快閃3天，﻿太妃核果那堤、星冰樂全都有！",
+      "unit_price": "$24.5 / 杯",
+      "tip": "星禮程或LINE Pay結帳適用",
+      "tags": [
+        "星巴克"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "星巴克",
+      "title": "星巴克買一送一！太妃核果那堤半價、星沁爽99元、星冰樂送餅乾 | 美食旅遊 | 生活",
+      "unit_price": "$49.5 / 份",
+      "tip": "星禮程或LINE Pay結帳適用",
+      "tags": [
+        "星巴克"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "delivery",
+      "store": "精選優惠",
+      "title": "免費送必勝客披薩！11月「美食＋手搖」優惠，可不可、吉野家買一送一",
+      "unit_price": "$99.5 / 份",
+      "tip": "結帳套用APP限時折扣碼｜含運與服務費實付6折以下",
+      "tags": [
+        "精選優惠"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "delivery",
+      "store": "Uber Eats",
+      "title": "Uber Eats 買一送一！週週抽東京機票、iPhone 台灣用戶 10 年來「最愛美食」大公開",
+      "unit_price": "$300 / 份",
+      "tip": "結帳套用APP限時折扣碼｜含運與服務費實付6折以下",
+      "tags": [
+        "Uber Eats"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "delivery",
+      "store": "Uber Eats",
+      "title": "2026外送優惠碼》10月Foodpanda、Ubereats免運/折扣整理！",
+      "unit_price": "$108.6 / 包",
+      "tip": "結帳套用APP限時折扣碼｜含運與服務費實付6折以下",
+      "tags": [
+        "Uber Eats"
       ],
       "is_low": false
     },
@@ -169,15 +322,15 @@
     },
     {
       "category": "gamefree",
-      "store": "Epic",
-      "title": "Epic Games聖誕倒數限免活動回來了！本周《奇物齋》排除台灣 安卓可免費領手遊",
+      "store": "精選優惠",
+      "title": "EGS一日限免《沙石鎮時光》極好評農場經營24小時免費 打造荒漠工坊拯救殘破小鎮",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
-        "Epic"
+        "精選優惠"
       ],
       "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXgyNlVJdkl2OFhHSnBidHpVNktTdDhBUG10VzVlSjdwWERPRGRHeERRdUxDbUVSOFUyT19wSDU4WTlHUWVkRlU4X3ZLLU5kS19Dd3EySl9jeURNQUwtYUd1aTZTR0tQc0YycDVEVjNQWUl6R3FFcUNPU01SdVd4emt4eEtfZWdPR201OTF4cVZNdHhtZ1Z6MFM3WHZla0dqRXdubTZCQVdVdzVwbm82ZGx1eUJ4c2t5dVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMmswNTlXakgtWXlYMVlqb1h1YXpOSEI1RWtMTzd3WVIwaGJkc0gwdEs4RHk2bEJsb1BYQmo2M0wwRkVxVDNzdXAzd1RzUlZRZVBhU1l0ekFKb3JUU2R2TC1aYlhaS3E4QWFkTllBSC12N1lNZTBQZ0Zsd3NpNGdwS2NuOFJkcjBNdjJKTVZjODAzajB0dG1GMUxwUnRaWXp1S0tiOG50aG9jRnpaU2JyQkxWNmprZVFwNXEtUmlLd01QR25GQ3pvaA?oc=5"
     },
     {
       "category": "gamefree",
@@ -217,18 +370,6 @@
     },
     {
       "category": "gamefree",
-      "store": "Steam",
-      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81akNWRXlXNThfWF9BZnhiU0Vwak0wd0MwVzlDSGNJQXUyaGQxMVdaZGRWY3RVZmZmNldaQ2QwZXpMTzU4TThwaG1aYUdMeFpDTzVKRlZsSFVHWlg3X2ZzaEtFcUFzTDNIMXpWVElST0xWRGx3SFE?oc=5"
-    },
-    {
-      "category": "gamefree",
       "store": "Epic",
       "title": "Epic 限免遊戲《怒海戰記 豪華版》開放世界海戰動作 RPG 免費領取",
       "unit_price": "$0 / 限時免費",
@@ -238,6 +379,18 @@
       ],
       "is_low": false,
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tX19iY3h5RGEwVGlaRUpLRklabDJNT3JNOGs2QjRyR3NYbGJKTGlEQ201Wmc2UW1OVmRscThZblhzNVZVU0psNGlfZFHSAVJBVV95cUxPaVhwVjhpQlRzUUszMkUySHpHQ1pwMTVSSVVkMGNTN1kxdGZEVVJPVldaam1QNVRuU3JNOV8tMThYRkJUTEdBblo5UXg5VnFsUnZ3?oc=5"
+    },
+    {
+      "category": "gamefree",
+      "store": "Steam",
+      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "tags": [
+        "Steam"
+      ],
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1CdW1rOXlHdjNqVjJwLVM3Yl80dElnTnc1MDktNmNZR3I1N2VFem1xUXhsNGhLNHh4U2c?oc=5"
     },
     {
       "category": "gamefree",
@@ -253,15 +406,27 @@
     },
     {
       "category": "gamefree",
-      "store": "Epic",
-      "title": "Epic 台灣商店限免《怒海戰記》豪華版 12 月 18 日凌晨 0 時截止",
+      "store": "Steam",
+      "title": "Steam《歐陸風雲 V》免費玩 完整遊戲開放體驗",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
-        "Epic"
+        "Steam"
       ],
       "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40bnFHWnNjWG40eVh6MnJ2aVhia25USHBBN0NEZGlMc3B4WXpIZzdCQmh1dkxuV2JVMmIza1VMdWZ1NXd6SHlPWmxUTTZNZDFTb3NfUTlESnlWMWN2S2c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUFUyejh0ZlhITzJvaGVTLV9KTXhNREZpUDRDbVVwZXNWaU9Xa1lBdGRJMGZlcUZDYmgwcVcwd3I5Qmtza1NDY0FITmg0cG9QUzU1cEhLQWcwd2R4dXhWbUI1dkxjendBeTlGbGxteVpzdWotYTVTTGJZTzZ6MGZLdg?oc=5"
+    },
+    {
+      "category": "gamefree",
+      "store": "Steam",
+      "title": "跨平台年末免費遊戲開跑 Epic神秘喜加一與Steam限免接力登場",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "tags": [
+        "Steam"
+      ],
+      "is_low": false,
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQUDBzcURJRm1jMVNuM0R5TjBITDN1TkE5TVgwdm95N0R0UjhlRFQzbU9VUnFzOXFTNTRwLTVPVjMwODQ3LVNabHVmNXNDeU1aUmZaamdQNDEtNEswMFJueC0xaWFoTm5LUVRfTjVxbVV2U045LU5HTUpZTzRXSWlxcmRHSlFQTm0xbnZ3Y1FOc2FwR3JWZ3ZWdkVXTkJYOGNVWldNVGRpTDAxVXU1WjdRb0JRX01iRGZnV2VPRExESXBESnFDMmdpdlVnbEh4WERfbFdqamJwZURtZExMdXZEYTlOOWIzUXZMeHJrYUN4NmhpRzctQUpzZVZFRTVRVG5JNlBUcmhzQWhpUUFaLUdsZF9ISjlob2dKTlB4UjF1UFlWa1puaThJTGw1MHpqNW5rNUN0WjlydTl2cTlUNGNfSkhUemc5MkJ5RFBBb1Z4RWtrWDJlRHpsVm9HRGNOdmhxZ28zQWRmNF9GNi1IZzZGNmc5RElmdFIxdDIwcU9BTE5yZDJhc1ZR?oc=5"
     }
   ],
   "market": {},
@@ -341,6 +506,19 @@
         "大盤大漲超過千點，帶動整體高價族群同步走高。",
         "直接讓台股高價電子股與相關概念股如川湖等股價上揚。",
         "整體偏向利多，好處是強勢股帶動市場氣氛，風險在於高價股回檔力道通常也很大。"
+      ],
+      "ai_done": true
+    },
+    {
+      "id": "b495f83a5b62",
+      "cat": "tw",
+      "title": "0050不是最猛！台股ETF反攻10強全漲逾3％ 「這檔」12大成分股亮燈、單日狂飆8.75％ - FTNN 新聞網",
+      "ts": 1797468300,
+      "summary": "台股反彈帶動部分台股ETF單日大漲，市場買氣回溫，對投資人錢包偏向變好。",
+      "bullets": [
+        "台股 ETF 出現強彈，前十名單日漲幅都超過百分之三，特定熱門檔數甚至因為成分股大漲而飆高。",
+        "這波上漲主要集中在特定產業的成分股，相關類股和持有一籃子股票的投資人資產跟著增加。",
+        "整體短期偏向利多，但集中追高單一產業 ETF 的波動風險較大，投資人應注意追高風險。"
       ],
       "ai_done": true
     },
