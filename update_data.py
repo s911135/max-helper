@@ -274,8 +274,8 @@ def fetch_deals(client):
 
         price_str = f"${unit:g} / {c['unit_name'] or '件'}" if unit > 0 else ("$0 免費領" if cat == "free" else ("限時免費" if cat == "freebie" else "5折起"))
         tip_txt = c["pay_tip"] or ("全支付再折4%" if cat=="px" else ("全盈+PAY/LINE Pay再折5%" if cat=="cvs" else ("外送卡再折5%" if cat=="delivery" else "免訂閱制")))
-        base_txt = f"原價 ${int(orig)} 折後均價" if orig > 0 else "活動折後均價"
-        detail_str = ("🏆 史低｜" if is_atl else "") + f"{base_txt}｜{tip_txt}"
+        base_txt = f"原價 ${int(orig)}｜" if orig > 0 else ""
+        detail_str = ("🏆 史低｜" if is_atl else "") + f"{base_txt}{tip_txt}"
 
         deals.append({
             "id": key, "cat": cat, "store": disp_store, "title": t,

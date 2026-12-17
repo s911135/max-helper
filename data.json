@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 16:42",
+  "updated_at": "2026/12/17 16:44",
   "indices": {
     "tse": {
       "val": "38,267.23",
@@ -17,12 +17,233 @@
   "stocks": [],
   "deals": [
     {
+      "id": "f57acff9e8",
+      "cat": "px",
+      "store": "全聯",
+      "title": "百項商品買一送一",
+      "price": "5折起",
+      "detail": "全支付再折4%",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "e4b0465cbf",
+      "cat": "px",
+      "store": "全聯",
+      "title": "逾300款商品買一送一",
+      "price": "5折起",
+      "detail": "全支付再折4%",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "8daa89b001",
+      "cat": "px",
+      "store": "全聯",
+      "title": "生活節百項商品買一送一",
+      "price": "5折起",
+      "detail": "全支付再折4%",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "6565f56a71",
+      "cat": "px",
+      "store": "全聯",
+      "title": "洗髮精、保健品買一送一",
+      "price": "5折起",
+      "detail": "全支付再折4%",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "bae2ddee1f",
+      "cat": "px",
+      "store": "全聯",
+      "title": "300款商品買一送一",
+      "price": "5折起",
+      "detail": "全支付再折4%",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "380985db8d",
+      "cat": "px",
+      "store": "全聯",
+      "title": "咖啡買11送11",
+      "price": "5折起",
+      "detail": "全支付再折4%",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "d3d0f68bc4",
+      "cat": "px",
+      "store": "全聯",
+      "title": "超過200款買一送一",
+      "price": "5折起",
+      "detail": "全支付再折4%",
+      "tags": [
+        "全支付再折4%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "279b516a88",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "美式、拿鐵10元多一杯",
+      "price": "5折起",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "de869f3f5f",
+      "cat": "cvs",
+      "store": "美廉社",
+      "title": "大罐洗碗精",
+      "price": "$34 / 罐",
+      "detail": "原價 $68｜全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "9912b4367b",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "咖啡買一送一",
+      "price": "5折起",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "ddae53e67e",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "金桔檸檬",
+      "price": "$49 / 杯",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "89cbf75e07",
+      "cat": "cvs",
+      "store": "萊爾富",
+      "title": "第2杯咖啡",
+      "price": "$5 / 杯",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "6ea5778906",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "美式拿鐵買一送一",
+      "price": "5折起",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "09885d0409",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "美式、拿鐵咖啡買20送20",
+      "price": "5折起",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "70f8a91a47",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "霜淇淋買一送一",
+      "price": "$29 / 支",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "72ba764193",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "冰品買一送一",
+      "price": "5折起",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "e28ed76d24",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "穀粒醇奶茶第2件8折",
+      "price": "5折起",
+      "detail": "全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
       "id": "7b88ac8195",
       "cat": "freebie",
       "store": "限免情報",
       "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
       "price": "限時免費",
-      "detail": "活動折後均價｜免訂閱制",
+      "detail": "免訂閱制",
       "tags": [],
       "is_atl": false,
       "url": "https://steampowered.com"
@@ -33,7 +254,7 @@
       "store": "限免情報",
       "title": "Epic Games聖誕倒數限免活動回來了！本周《奇物齋》排除台灣 安卓可免費領手遊",
       "price": "限時免費",
-      "detail": "活動折後均價｜免訂閱制",
+      "detail": "免訂閱制",
       "tags": [],
       "is_atl": false,
       "url": "https://epicgames.com"
@@ -44,29 +265,7 @@
       "store": "限免情報",
       "title": "Steam/Epic 限免《又一個僵屍塔防 HD》《暗夜同行》等 8 款遊戲限時免費領取遊玩",
       "price": "限時免費",
-      "detail": "活動折後均價｜免訂閱制",
-      "tags": [],
-      "is_atl": false,
-      "url": "https://steampowered.com"
-    },
-    {
-      "id": "eda4afbe69",
-      "cat": "freebie",
-      "store": "限免情報",
-      "title": "5月Steam限時免費永久遊戲總整理！隨時更新當月必拿神作遊戲",
-      "price": "限時免費",
-      "detail": "活動折後均價｜免訂閱制",
-      "tags": [],
-      "is_atl": false,
-      "url": "https://steampowered.com"
-    },
-    {
-      "id": "faff212af7",
-      "cat": "freebie",
-      "store": "限免情報",
-      "title": "Steam/Epic 限免《Radiant Exodus》《斯凱爾儀式》等 2 款好評射擊遊戲免費領",
-      "price": "限時免費",
-      "detail": "活動折後均價｜免訂閱制",
+      "detail": "免訂閱制",
       "tags": [],
       "is_atl": false,
       "url": "https://steampowered.com"
@@ -77,10 +276,32 @@
       "store": "限免情報",
       "title": "《Sorry We’re Closed》Epic限免下載！霓虹復古生存恐怖遊戲免費領",
       "price": "限時免費",
-      "detail": "活動折後均價｜免訂閱制",
+      "detail": "免訂閱制",
       "tags": [],
       "is_atl": false,
       "url": "https://epicgames.com"
+    },
+    {
+      "id": "faff212af7",
+      "cat": "freebie",
+      "store": "限免情報",
+      "title": "Steam/Epic 限免《Radiant Exodus》《斯凱爾儀式》等 2 款好評射擊遊戲免費領",
+      "price": "限時免費",
+      "detail": "免訂閱制",
+      "tags": [],
+      "is_atl": false,
+      "url": "https://steampowered.com"
+    },
+    {
+      "id": "eda4afbe69",
+      "cat": "freebie",
+      "store": "限免情報",
+      "title": "5月Steam限時免費永久遊戲總整理！隨時更新當月必拿神作遊戲",
+      "price": "限時免費",
+      "detail": "免訂閱制",
+      "tags": [],
+      "is_atl": false,
+      "url": "https://steampowered.com"
     }
   ],
   "news": [
