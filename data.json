@@ -1,215 +1,6 @@
 {
-  "updated_at": "12/18 01:37",
+  "updated_at": "12/18 01:40",
   "deals": [
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "雙12全聯買一送一！不倒翁拉麵14元、五香瓜子31元 橙子每顆13元 | 生活消費 | 生活",
-      "unit_price": "$6.5 / 顆",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "美廉社",
-      "title": "限5天！7-11買一送一 全家半價餅乾15元、美廉社大罐洗碗精34元 | 生活消費 | 生活",
-      "unit_price": "$7.5 / 罐",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "美廉社"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "Uber Eats首攜全聯、王品推外送火鍋季　指定餐點買一送一、跨品牌折100元",
-      "unit_price": "$50 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "全聯不要等周日才去買！內行主婦都挑「這2天」優惠最多：買一送一、 更便宜折價超省",
-      "unit_price": "$6 / 包",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "五省級／全聯逾300款商品買一送一 好市多黑五同步開跑",
-      "unit_price": "$5 / 包",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "全聯140項商品買一送一！咖啡14元、氣泡水12元，萬聖節糖果、衛生紙必買",
-      "unit_price": "$7 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "火鍋食材優惠接力！全聯湯底第2件5折大全聯生鮮滿588元贈50元券- 生活新聞",
-      "unit_price": "$294 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "Uber Eats十週年！王品鍋物買一送一、全聯火鍋食材6折",
-      "unit_price": "$300 / 份",
-      "tip": "搭配全支付／PX Pay結帳回饋",
-      "tags": [
-        "全聯"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "全家",
-      "title": "全家「咖啡買1送1」12/14開賣，3天美式買1送1、拿鐵、 金桔揪喝檸49元，4款飲品優惠一次看！",
-      "unit_price": "$24.5 / 份",
-      "tip": "全盈+PAY／台新Pay結帳優惠",
-      "tags": [
-        "全家"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克今天買一送一！12/14週一限定「好友分享日」，大杯飲料免費多一杯",
-      "unit_price": "$24.5 / 杯",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "7-11",
-      "title": "限5天！7-11超多半價商品 全家買1送1飲料15元、美廉社炊粉19元 | 生活消費 | 生活",
-      "unit_price": "$7.5 / 份",
-      "tip": "OPEN錢包綁指定卡享加碼",
-      "tags": [
-        "7-11"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "精選優惠",
-      "title": "85度C平安夜大杯咖啡「第二杯30元」 麵包第2件半價",
-      "unit_price": "$15 / 杯",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "精選優惠"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克買一送一！ 星冰樂半價、大杯55元起 明起「第2杯半價」歡慶聖誕連喝3天",
-      "unit_price": "$27.5 / 杯",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "1天！85℃大杯咖啡30元　星巴克買1送1活動倒數",
-      "unit_price": "$15 / 杯",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克買一送一！太妃核果第２杯半價、矮袋鼠聯名萌翻，CAMA買100送17",
-      "unit_price": "$49.5 / 杯",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "「星巴克第2杯半價」優惠12/15開賣，9大飲品快閃3天，﻿太妃核果那堤、星冰樂全都有！",
-      "unit_price": "$24.5 / 杯",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "星巴克買一送一！太妃核果那堤半價、星沁爽99元、星冰樂送餅乾 | 美食旅遊 | 生活",
-      "unit_price": "$49.5 / 份",
-      "tip": "星禮程或LINE Pay結帳適用",
-      "tags": [
-        "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "delivery",
-      "store": "精選優惠",
-      "title": "免費送必勝客披薩！11月「美食＋手搖」優惠，可不可、吉野家買一送一",
-      "unit_price": "$99.5 / 份",
-      "tip": "結帳套用APP限時折扣碼｜含運與服務費實付6折以下",
-      "tags": [
-        "精選優惠"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "delivery",
-      "store": "Uber Eats",
-      "title": "Uber Eats 買一送一！週週抽東京機票、iPhone 台灣用戶 10 年來「最愛美食」大公開",
-      "unit_price": "$300 / 份",
-      "tip": "結帳套用APP限時折扣碼｜含運與服務費實付6折以下",
-      "tags": [
-        "Uber Eats"
-      ],
-      "is_low": false
-    },
     {
       "category": "free",
       "store": "免費好康",
@@ -234,12 +25,12 @@
     },
     {
       "category": "free",
-      "store": "LINE",
-      "title": "基隆82家有愛店家推聖誕優惠！加LINE輸入4個字免費領 買一送一、滿千折百都有",
+      "store": "免費好康",
+      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
-        "LINE"
+        "免費好康"
       ],
       "is_low": false
     },
@@ -256,12 +47,12 @@
     },
     {
       "category": "free",
-      "store": "免費好康",
-      "title": "南投「台灣好好集」推3重優惠 免費換集集線一日券、抽AirPods Max 2",
+      "store": "LINE",
+      "title": "基隆82家有愛店家推聖誕優惠！加LINE輸入4個字免費領 買一送一、滿千折百都有",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
-        "免費好康"
+        "LINE"
       ],
       "is_low": false
     },
@@ -269,28 +60,6 @@
       "category": "free",
       "store": "免費好康",
       "title": "歲末換機好時機　中華電信5G購機最高享5500元優惠、熱門家電與手機0元",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "免費好康"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "free",
-      "store": "免費好康",
-      "title": "中華電信年終優惠一次看！5G手機最高折5500元、指定平板與家電0元入手",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "免費好康"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "free",
-      "store": "免費好康",
-      "title": "熊貓Pro會員免費領義大利麵！NU PASTA優惠碼曝光 兌換期限一次看",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
@@ -324,7 +93,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam免費！《幻獸帕魯》、《方舟》不用錢　還有DLC永久領",
+      "title": "免費！《幻獸帕魯》、《方舟》不用錢　還有DLC永久領",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
@@ -336,7 +105,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam免費遊戲再加2款！末日生存和像素塔防現在入庫永久玩",
+      "title": "免費遊戲再加2款！末日生存和像素塔防現在入庫永久玩",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
@@ -360,7 +129,7 @@
     {
       "category": "gamefree",
       "store": "Epic",
-      "title": "Epic 限免遊戲《怒海戰記 豪華版》開放世界海戰動作 RPG 免費領取",
+      "title": "限免遊戲《怒海戰記 豪華版》開放世界海戰動作 RPG 免費領取",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
@@ -372,7 +141,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
+      "title": "免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
@@ -396,7 +165,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam《歐陸風雲 V》免費玩 完整遊戲開放體驗",
+      "title": "《歐陸風雲 V》免費玩 完整遊戲開放體驗",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [

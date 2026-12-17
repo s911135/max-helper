@@ -2,7 +2,6 @@
 import os, re, json, time, hashlib, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
-from deals_engine import fetch_deals
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(BASE_DIR, 'data.json')
@@ -346,6 +345,8 @@ def fetch_news(cfg, old_news, cache):
     cache['time'] = int(time.time())
     cache['news_ids'] = list(seen_ids)[-500:]
     return merged[:40]
+
+from deals_engine import fetch_deals
 
 def main():
     cfg = load_json(CONFIG_FILE, {})
