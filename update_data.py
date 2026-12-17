@@ -1,4 +1,5 @@
-﻿# -*- coding: utf-8 -*-
+from page1_helper import extract_claim_url
+# -*- coding: utf-8 -*-
 import os, re, glob, json, hashlib, subprocess
 from datetime import datetime, timedelta
 import requests, feedparser
@@ -193,12 +194,12 @@ def fetch_deals(client):
             if cat not in ["free", "freebie"] and not any(k in title for k in ["買一送一", "買1送1", "5折", "半價", "6折", "優惠碼"]):
                 continue
             rid = hashlib.md5(title.encode()).hexdigest()[:12]
-            raw_lines.append({"id": rid, "cat": cat, "store": store, "title": title, "url": ("https://steampowered.com" if "steam" in title.lower() else ("https://epicgames.com" if "epic" in title.lower() else ("https://apple.com" if "ios" in title.lower() or "app" in title.lower() else e.link))) if cat == "freebie" else ""})
+            raw_lines.append({"id": rid, "cat": cat, "store": store, "title": title, "url": (extract_claim_url(e.link) or e.link) if cat == "freebie" else ""})
     need_ai = [r for r in raw_lines if r["id"] not in DEAL_CACHE and r["cat"] != "freebie"][:18]
     if need_ai and client:
         try:
             prompt = (
-                "請將以下台灣優惠新聞標題拆解成「具體單項商品卡」，若為全聯/家樂福/大潤發全館百項買一送一活動也請保留並精煉成16字內品項重點，勿整批丟棄。"
+                "請將以下台灣優惠新聞標題拆解成「具體單項商品卡」，只挑具體單項商品，嚴禁百項/多款/全館籠統標題！且必須數學實算折扣<=55折(如買1送1/買2送2/半價)，買5送2或第2件8折或10元多一杯這類超過55折的一律丟棄！"
                 "若優惠限特定台灣縣市（如台北/台中/南投/高雄等），請填入 city 欄位（2字縣市名，全國通用則填空字串）。"
                 "嚴格回傳 JSON 陣列，每項格式為："
                 "{\"id\":\"原id\",\"city\":\"縣市名或空字串\",\"store\":\"真實商家如7-11/全家/全聯/星巴克/Uber Eats/具體店名\",\"title\":\"乾淨單項商品名稱與規格(18字內)\",\"orig\":原價數字(無則0),\"unit\":純活動折後單件均價數字(無則0),\"unit_name\":\"杯或件或串或餐\",\"pay_tip\":\"可疊加支付與%數如全支付再折4%\"}"
@@ -241,8 +242,8 @@ def fetch_deals(client):
     seen_titles = set()
     for c in candidates:
         t = c["title"].strip()
-        if not t or t in seen_titles:
-            continue
+        if not t or t in seen_titles or any(x in t for x in ["百項","百款","多款","全館","買5送","第2件8折","8折","9折","10元多一杯"]): continue
+        if c["cat"] not in ["free","freebie"] and (c["orig"]<=0 or c["unit"]<=0 or (c["unit"]/c["orig"])>0.55): continue
         seen_titles.add(t)
         unit, orig, st, cat, city = c["unit"], c["orig"], c["store"], c["cat"], c["city"]
         disp_store = f"{city}｜{st}" if (city and city not in st) else st
@@ -275,7 +276,7 @@ def fetch_deals(client):
         price_str = f"${unit:g} / {c['unit_name'] or '件'}" if unit > 0 else ("$0 免費領" if cat == "free" else ("限時免費" if cat == "freebie" else "5折起"))
         tip_txt = c["pay_tip"] or ("全支付再折4%" if cat=="px" else ("全盈+PAY/LINE Pay再折5%" if cat=="cvs" else ("外送卡再折5%" if cat=="delivery" else "免訂閱制")))
         base_txt = f"原價 ${int(orig)}｜" if orig > 0 else ""
-        detail_str = ("🏆 史低｜" if is_atl else "") + f"{base_txt}{tip_txt}"
+        detail_str = ("🏆 史低｜" if is_atl else "") + (f"原價 ${int(orig)}" if orig>0 else "限時領取")
 
         deals.append({
             "id": key, "cat": cat, "store": disp_store, "title": t,
