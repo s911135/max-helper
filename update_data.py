@@ -173,27 +173,25 @@ def parse_dm_images(client):
 def fetch_deals(client):
     cache = load_json('deal_cache.json', [])
     hist = load_json('history_prices.json', {})
-    qs = [('px','全聯買一送一'),('cvs','7-11買一送一'),('cvs','全家買一送一'),('free','免費領'),('delivery','UberEats買一送一'),('local','台中買一送一'),('gamefree','Steam限免'),('gamefree','Epic限免')]
+    qs = [('px','全聯買一送一'),('px','家樂福買一送一'),('cvs','7-11買一送一'),('cvs','全家買一送一'),('free','LINE POINTS免費領'),('delivery','UberEats優惠碼'),('delivery','foodpanda優惠碼'),('local','台灣平日買一送一'),('gamefree','Steam限免'),('gamefree','Epic限免')]
     raw = []
     for c, q in qs:
-        items = gnews_rss(q)
-        if not items:
-            items = gnews_rss(urllib.parse.quote(q))
+        items = gnews_rss(q) or gnews_rss(urllib.parse.quote(q))
         for it in items[:6]:
             t = it if isinstance(it, str) else it.get('title', '')
-            if t and not any(x in t for x in ['Uber One','pandapro','訂閱','菸','煙']):
+            if t and not any(x in t for x in ['Uber One','pandapro','訂閱']):
                 raw.append(f'[{c}] {t}')
-    print('RAW_COUNT:', len(raw))
     deals = []
     if client and raw:
-        p = '提煉台灣真實優惠與限免返回純JSON陣列。規則：1.cat僅限px/cvs/free/delivery/local/gamefree；2.store實名，local標縣市簡稱(如台中｜北屯、苗栗)，gamefree標Steam/Epic/iOS/Android；3.title純品名刪買一送一冗字；4.price寫具體單價(如$88/串、$22.5/杯、$0 限免)，標題未列金額則寫買一送一或5折；5.detail寫折扣明細或限免期限，tags寫1~2短標籤。欄位:cat,store,title,price,unit_price(數字無則0),detail,tags\n'+'\n'.join(raw[:42])
+        p = '從以下新聞標題提煉真實優惠商品返回JSON陣列。嚴禁填寫品名或折扣明細等假字，無具體商品則略過。規則：1.cat僅限px/cvs/free/delivery/local/gamefree；2.store實名，local僅寫縣市簡稱(如台中、苗栗，不加區域與縣市)，gamefree寫Steam/Epic/iOS/Android；3.title必須是標題裡的真實商品或遊戲名稱；4.price寫實算單價或折扣幅度(delivery需含外送服務費達6折內且台中可用)；5.detail寫如何搭配支付或優惠碼可更優惠，tags寫1~2短標籤。欄位:cat,store,title,price,unit_price(數字無則0),detail,tags\n'+'\n'.join(raw[:45])
         try:
             r = client.models.generate_content(model='gemini-3.5-flash-lite', contents=p).text.strip()
             arr = json.loads(r[r.find('['):r.rfind(']')+1])
             for idx, it in enumerate(arr):
-                pr = str(it.get('price',''))
-                if not pr or '折起' in pr: continue
-                k = f"{it.get('store')}_{it.get('title')}"
+                tt = str(it.get('title','')).strip()
+                pr = str(it.get('price','')).strip()
+                if not tt or tt in ('品名','商品名') or not pr or '折起' in pr: continue
+                k = f'{it.get("store")}_{tt}'
                 up = float(it.get('unit_price',0) or 0)
                 atl = False
                 if up > 0:
@@ -202,8 +200,7 @@ def fetch_deals(client):
                         hist[k] = up
                         if old is not None:
                             atl = True
-                            send_tg(f"🏆 破史低\n{it.get('store')} {it.get('title')} {pr} (原${old})")
-                deals.append({'id':f'd_{idx}','cat':it.get('cat','px'),'store':it.get('store',''),'title':it.get('title',''),'price':pr,'detail':it.get('detail',''),'tags':it.get('tags',[])[:2],'is_atl':atl})
+                deals.append({'id':f'd_{idx}','cat':it.get('cat','px'),'store':it.get('store',''),'title':tt,'price':pr,'detail':it.get('detail',''),'tags':it.get('tags',[])[:2],'is_atl':atl})
         except Exception as e:
             print('DEAL_ERR:', e)
     print('DEALS_COUNT:', len(deals))
