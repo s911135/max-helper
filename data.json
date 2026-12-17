@@ -1,5 +1,5 @@
 {
-  "updated_at": "12/17 23:45",
+  "updated_at": "12/17 23:52",
   "deals": [
     {
       "category": "px",
@@ -135,23 +135,23 @@
     },
     {
       "category": "cvs",
-      "store": "精選優惠",
-      "title": "85度C平安夜大杯咖啡「第二杯30元」 麵包第2件半價",
-      "unit_price": "$15 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "精選優惠"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
       "store": "7-11",
       "title": "限5天！7-11超多半價商品 全家買1送1飲料15元、美廉社炊粉19元 | 生活消費 | 生活",
       "unit_price": "$7.5 / 份",
       "tip": "OPEN錢包綁指定卡享加碼",
       "tags": [
         "7-11"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "精選優惠",
+      "title": "85度C平安夜大杯咖啡「第二杯30元」 麵包第2件半價",
+      "unit_price": "$15 / 份",
+      "tip": "搭配高回饋行動支付結帳更划算",
+      "tags": [
+        "精選優惠"
       ],
       "is_low": false
     },
@@ -213,33 +213,11 @@
     {
       "category": "cvs",
       "store": "星巴克",
-      "title": "星巴克12／16起金星「大杯以上買一送一」 非會員推「第二杯半價」",
-      "unit_price": "依活動實付均價",
+      "title": "星巴克買一送一「1天」！太妃核果那堤、焦糖瑪奇朵、玫瑰蜜香茶那堤都有？加碼第2杯半價連3天",
+      "unit_price": "$67.5 / 杯",
       "tip": "星禮程或LINE Pay結帳適用",
       "tags": [
         "星巴克"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "delivery",
-      "store": "精選優惠",
-      "title": "免費送必勝客披薩！11月「美食＋手搖」優惠，可不可、吉野家買一送一",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "精選優惠"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "delivery",
-      "store": "Uber Eats",
-      "title": "Uber Eats 買一送一！週週抽東京機票、iPhone 台灣用戶 10 年來「最愛美食」大公開",
-      "unit_price": "依活動實付均價",
-      "tip": "台中地區可使用｜結帳輸入優惠碼實付6折以下",
-      "tags": [
-        "Uber Eats"
       ],
       "is_low": false
     },
@@ -267,23 +245,23 @@
     },
     {
       "category": "free",
-      "store": "免費好康",
-      "title": "換機好時機！中華電信5G購機最高5500元優惠、手機0元",
-      "unit_price": "$0 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "免費好康"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "free",
       "store": "LINE",
       "title": "基隆82家有愛店家推聖誕優惠！加LINE輸入4個字免費領 買一送一、滿千折百都有",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
         "LINE"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "free",
+      "store": "免費好康",
+      "title": "換機好時機！中華電信5G購機最高5500元優惠、手機0元",
+      "unit_price": "$0 / 份",
+      "tip": "搭配高回饋行動支付結帳更划算",
+      "tags": [
+        "免費好康"
       ],
       "is_low": false
     },
@@ -312,7 +290,7 @@
     {
       "category": "free",
       "store": "免費好康",
-      "title": "熊貓Pro會員免費領義大利麵！NU PASTA優惠碼曝光 兌換期限一次看",
+      "title": "中華電信年終優惠一次看！5G手機最高折5500元、指定平板與家電0元入手",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
@@ -323,7 +301,7 @@
     {
       "category": "free",
       "store": "免費好康",
-      "title": "中華電信年終優惠一次看！5G手機最高折5500元、指定平板與家電0元入手",
+      "title": "熊貓Pro會員免費領義大利麵！NU PASTA優惠碼曝光 兌換期限一次看",
       "unit_price": "$0 / 份",
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
@@ -378,17 +356,6 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "Steam",
       "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
@@ -411,6 +378,17 @@
     {
       "category": "gamefree",
       "store": "Steam",
+      "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "tags": [
+        "Steam"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "Steam",
       "title": "Free Game Claimer 自動領五大平台限免遊戲｜Steam、Epic、GOG、IndieGala、Prime Gaming",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
@@ -421,122 +399,34 @@
     },
     {
       "category": "gamefree",
-      "store": "Epic",
-      "title": "Epic 台灣商店限免《怒海戰記》豪華版 12 月 18 日凌晨 0 時截止",
+      "store": "Steam",
+      "title": "跨平台年末免費遊戲開跑 Epic神秘喜加一與Steam限免接力登場",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
-        "Epic"
+        "Steam"
       ],
       "is_low": false
     },
     {
-      "category": "local",
-      "store": "全台",
-      "title": "獨／珍奶放9小時半價賣 鮮奶酸、珍珠硬",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
+      "category": "gamefree",
+      "store": "Steam",
+      "title": "Steam《歐陸風雲 V》免費玩 完整遊戲開放體驗",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
-        "全台"
+        "Steam"
       ],
       "is_low": false
     },
     {
-      "category": "local",
-      "store": "台北",
-      "title": "台北第１間「涮之華」來了！連３天吃到飽５折，250元起現切肉品、甜點暢吃",
-      "unit_price": "$250 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
+      "category": "gamefree",
+      "store": "Steam",
+      "title": "Steam限免：極度好評西部射擊《Call of Juarez: Gunslinger》免費化身賞金獵人挑戰傳奇亡命之徒",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
-        "台北"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "全台",
-      "title": "獨家爆料｜退貨珍奶放常溫9hr. 分店半價賣「酸奶硬珍珠」！迷客夏道歉",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "全台"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "台北",
-      "title": "松菸插畫市集！2026台北插畫藝術節超過100攤，入場就送優惠券、打卡抽好禮|生活",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "台北"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "台中",
-      "title": "國旅補助 台中加碼 週週住台中 度假一整年",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "台中"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "台北",
-      "title": "台北、高雄麻辣鍋「開幕半價」！12/8起限3天說密語 整桌全部5折 | 美食旅遊 | 生活",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "台北"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "全台",
-      "title": "台灣知名麻辣火鍋宣布全面5折！雙店「連3天整桌半價」，訂位、 優惠規則曝光",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "全台"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "高雄",
-      "title": "「涮之華」南部首店插旗高雄夢時代！12月30日開幕，前2天指定時段吃到飽半價",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "高雄"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "全台",
-      "title": "高階健檢、自費疫苗可用！部立醫院健康幣折抵「最高200元」",
-      "unit_price": "$200 / 份",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "全台"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "local",
-      "store": "高雄",
-      "title": "高雄百貨美食開戰！壽司郎巨幕迴轉壽司登場麻辣鍋背詩享半價- 生活",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配高回饋行動支付結帳更划算",
-      "tags": [
-        "高雄"
+        "Steam"
       ],
       "is_low": false
     }
@@ -568,6 +458,15 @@
         "衝擊台股金融與資安概念股表現，外資可能短期內調節台股高科技資產。"
       ],
       "ai_done": true
+    },
+    {
+      "id": "3e9f19ab585d",
+      "cat": "tw",
+      "title": "台日簽經濟架構協議藏戰略布局 揭兩國戰略聯手鞏固印太布局 - 鏡週刊Mirror Media",
+      "ts": 1797415860,
+      "summary": "目前大腦忙線排隊中，將於下一輪排程自動補上深度重點分析。",
+      "bullets": [],
+      "ai_done": false
     }
   ]
 }
