@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 17:15",
+  "updated_at": "2026/12/17 17:28",
   "indices": {
     "tse": {
       "val": "38,267.23",
@@ -82,6 +82,71 @@
       "url": ""
     },
     {
+      "id": "31a71d447e",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "霜淇淋買一送一",
+      "price": "$29 / 支",
+      "detail": "原價 $58",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "72ba764193",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "冰品買一送一",
+      "price": "5折起",
+      "detail": "限時領取",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "16b9c24c02",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "咖啡牛乳霜淇淋",
+      "price": "$29 / 支",
+      "detail": "原價 $58",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "c998ba9744",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "拿鐵半價",
+      "price": "$28 / 杯",
+      "detail": "原價 $55",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "c34c6b1493",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "奶蓋雪糕買一送一",
+      "price": "$20 / 支",
+      "detail": "原價 $40",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
       "id": "7b88ac8195",
       "cat": "freebie",
       "store": "限免情報",
@@ -115,15 +180,15 @@
       "url": "https://google.com%E9%99%90%E5%85%8D%E6%83%85%E5%A0%B1%20Steam/Epic%20%E9%99%90%E5%85%8D%E3%80%8A%E5%8F%88%E4%B8%80%E5%80%8B%E5%83%B5%E5%B1%8D%E5%A1%94%E9%98%B2%20HD%E3%80%8B%E3%80%8A%E6%9A%97%E5%A4%9C%E5%90%8C%E8%A1%8C%E3%80%8B%E7%AD%89%208%20%E6%AC%BE%E9%81%8A%E6%88%B2%E9%99%90%E6%99%82%E5%85%8D%E8%B2%BB%E9%A0%98%E5%8F%96%E9%81%8A%E7%8E%A9%20%E5%85%8D%E8%B2%BB%E4%B8%8B%E8%BC%89"
     },
     {
-      "id": "eda4afbe69",
+      "id": "2d458bd0f5",
       "cat": "freebie",
       "store": "限免情報",
-      "title": "5月Steam限時免費永久遊戲總整理！隨時更新當月必拿神作遊戲",
+      "title": "《Sorry We’re Closed》Epic限免下載！霓虹復古生存恐怖遊戲免費領",
       "price": "限時免費",
       "detail": "限時領取",
       "tags": [],
       "is_atl": false,
-      "url": "https://google.com%E9%99%90%E5%85%8D%E6%83%85%E5%A0%B1%205%E6%9C%88Steam%E9%99%90%E6%99%82%E5%85%8D%E8%B2%BB%E6%B0%B8%E4%B9%85%E9%81%8A%E6%88%B2%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E9%9A%A8%E6%99%82%E6%9B%B4%E6%96%B0%E7%95%B6%E6%9C%88%E5%BF%85%E6%8B%BF%E7%A5%9E%E4%BD%9C%E9%81%8A%E6%88%B2%20%E5%85%8D%E8%B2%BB%E4%B8%8B%E8%BC%89"
+      "url": "https://google.com%E9%99%90%E5%85%8D%E6%83%85%E5%A0%B1%20%E3%80%8ASorry%20We%E2%80%99re%20Closed%E3%80%8BEpic%E9%99%90%E5%85%8D%E4%B8%8B%E8%BC%89%EF%BC%81%E9%9C%93%E8%99%B9%E5%BE%A9%E5%8F%A4%E7%94%9F%E5%AD%98%E6%81%90%E6%80%96%E9%81%8A%E6%88%B2%E5%85%8D%E8%B2%BB%E9%A0%98%20%E5%85%8D%E8%B2%BB%E4%B8%8B%E8%BC%89"
     },
     {
       "id": "faff212af7",
@@ -137,18 +202,44 @@
       "url": "https://google.com%E9%99%90%E5%85%8D%E6%83%85%E5%A0%B1%20Steam/Epic%20%E9%99%90%E5%85%8D%E3%80%8ARadiant%20Exodus%E3%80%8B%E3%80%8A%E6%96%AF%E5%87%B1%E7%88%BE%E5%84%80%E5%BC%8F%E3%80%8B%E7%AD%89%202%20%E6%AC%BE%E5%A5%BD%E8%A9%95%E5%B0%84%E6%93%8A%E9%81%8A%E6%88%B2%E5%85%8D%E8%B2%BB%E9%A0%98%20%E5%85%8D%E8%B2%BB%E4%B8%8B%E8%BC%89"
     },
     {
-      "id": "2d458bd0f5",
+      "id": "eda4afbe69",
       "cat": "freebie",
       "store": "限免情報",
-      "title": "《Sorry We’re Closed》Epic限免下載！霓虹復古生存恐怖遊戲免費領",
+      "title": "5月Steam限時免費永久遊戲總整理！隨時更新當月必拿神作遊戲",
       "price": "限時免費",
       "detail": "限時領取",
       "tags": [],
       "is_atl": false,
-      "url": "https://google.com%E9%99%90%E5%85%8D%E6%83%85%E5%A0%B1%20%E3%80%8ASorry%20We%E2%80%99re%20Closed%E3%80%8BEpic%E9%99%90%E5%85%8D%E4%B8%8B%E8%BC%89%EF%BC%81%E9%9C%93%E8%99%B9%E5%BE%A9%E5%8F%A4%E7%94%9F%E5%AD%98%E6%81%90%E6%80%96%E9%81%8A%E6%88%B2%E5%85%8D%E8%B2%BB%E9%A0%98%20%E5%85%8D%E8%B2%BB%E4%B8%8B%E8%BC%89"
+      "url": "https://google.com%E9%99%90%E5%85%8D%E6%83%85%E5%A0%B1%205%E6%9C%88Steam%E9%99%90%E6%99%82%E5%85%8D%E8%B2%BB%E6%B0%B8%E4%B9%85%E9%81%8A%E6%88%B2%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E9%9A%A8%E6%99%82%E6%9B%B4%E6%96%B0%E7%95%B6%E6%9C%88%E5%BF%85%E6%8B%BF%E7%A5%9E%E4%BD%9C%E9%81%8A%E6%88%B2%20%E5%85%8D%E8%B2%BB%E4%B8%8B%E8%BC%89"
     }
   ],
   "news": [
+    {
+      "id": "d4fa195aff88",
+      "cat": "tw",
+      "title": "澳洲推天然氣新制強制保留20%國內使用經濟部：不影響台灣採購合約| 財經",
+      "summary": "澳洲規定天然氣留國內用，經濟部說台灣買氣合約不受影響。",
+      "points": [
+        "澳洲新規要求天然氣留兩成給國內",
+        "經濟部確認台灣採購合約沒問題",
+        "供氣穩定不受當地政策影響"
+      ],
+      "ts": 1797499691.618914,
+      "time": "12/17 17:28"
+    },
+    {
+      "id": "28f32688f185",
+      "cat": "tw",
+      "title": "經濟部推深度節能新制，用電大戶須提五年節能計畫",
+      "summary": "政府推動節能新規定，用電量大的企業得交五年省電計畫。",
+      "points": [
+        "經濟部實施深度節能新規",
+        "用電大戶必須提出五年省電計畫",
+        "希望大企業能落實節約用電"
+      ],
+      "ts": 1797499691.618914,
+      "time": "12/17 17:28"
+    },
     {
       "id": "4046e226ff94",
       "cat": "tw",
