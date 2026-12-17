@@ -1,47 +1,160 @@
-<!DOCTYPE html>
-<html lang="zh-Hant-TW">
+﻿<!DOCTYPE html>
+<html lang="zh-Hant">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-<title>MaX 隨身情報站 v0.0.13</title>
-<link rel="stylesheet" href="./style.css?v=15" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>MaX 隨身助手</title>
+<style>
+:root{--bg:#F5F7FA;--card:#FFF;--txt:#111827;--sub:#6B7280;--bd:#E5E7EB;--pb:#E5E7EB;--pt:#374151;--pri:#2563EB;--red:#DC2626;--grn:#16A34A;--rd:#F3F4F6;--fs:16px}
+body.dark{--bg:#111827;--card:#1F2937;--txt:#F9FAFB;--sub:#9CA3AF;--bd:#374151;--pb:#374151;--pt:#E5E7EB;--rd:#161E2E}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;font-size:var(--fs);line-height:1.45}
+.wrap{max-width:760px;margin:0 auto;padding:10px 12px 24px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 0 8px}
+.tbox{display:flex;align-items:baseline;gap:6px;min-width:0}
+.tit{font-size:1.15em;font-weight:800;white-space:nowrap}
+.upd{font-size:.72em;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctrls{display:flex;gap:4px;flex-shrink:0}
+.bm{border:1px solid var(--bd);background:var(--card);color:var(--txt);border-radius:6px;padding:4px 6px;font-size:.75em;font-weight:600;cursor:pointer}
+.bm.on{background:var(--pri);color:#FFF;border-color:var(--pri)}
+.tabs{display:flex;gap:6px;margin-bottom:10px;border-bottom:1px solid var(--bd);padding-bottom:8px}
+.tab{flex:1;text-align:center;padding:7px 4px;border-radius:8px;background:var(--card);border:1px solid var(--bd);font-size:.88em;font-weight:700;cursor:pointer;white-space:nowrap}
+.tab.on{background:var(--pri);color:#FFF;border-color:var(--pri)}
+.pills{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:6px}
+.pills::-webkit-scrollbar{display:none}
+.pill{padding:5px 11px;border-radius:99px;background:var(--pb);color:var(--pt);font-size:.82em;font-weight:600;white-space:nowrap;cursor:pointer;border:none}
+.pill.on{background:var(--pri);color:#FFF}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.g1{display:grid;grid-template-columns:1fr;gap:8px}
+body.lg .g2{grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 11px}
+.ds{font-size:.78em;font-weight:700;color:var(--pri);margin-bottom:3px}
+.dn{font-size:.92em;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em;margin-bottom:4px}
+.g1 .dn{display:block;min-height:auto;overflow:visible}
+.dp{font-size:1.05em;font-weight:800;color:var(--red);margin-bottom:3px}
+.dm{font-size:.74em;color:var(--sub);line-height:1.35}
+.tag{display:inline-block;background:#FEF2F2;color:#DC2626;border:1px solid #FECACA;border-radius:4px;padding:1px 5px;font-size:.72em;font-weight:700;margin-right:4px}
+body.dark .tag{background:#450A0A;color:#FCA5A5;border-color:#7F1D1D}
+.hero{background:linear-gradient(135deg,#0F172A,#1E293B);color:#F8FAFC;border-radius:14px;padding:14px;margin-bottom:10px}
+.htop{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.hsub{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;border-top:1px solid #334155;padding-top:10px}
+.ct{font-size:.72em;color:#94A3B8;white-space:nowrap}.cv{font-size:.86em;font-weight:700;margin-top:2px;white-space:nowrap}
+.up{color:#F87171}.dn2{color:#4ADE80}.sup{color:var(--red)}.sdn{color:var(--grn)}
+.bar{display:flex;gap:6px;margin-bottom:10px}
+.inp{flex:1;padding:8px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--txt);font-size:.92em}
+.bp{background:var(--pri);color:#FFF;border:none;border-radius:8px;padding:8px 14px;font-weight:700;font-size:.9em;cursor:pointer;white-space:nowrap}
+.srow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;background:var(--card);border:1px solid var(--bd);border-radius:10px;margin-bottom:6px}
+body.lg .srow{flex-direction:column;align-items:flex-start}
+.sr{display:flex;align-items:center;gap:8px}
+body.lg .sr{width:100%;justify-content:space-between}
+.bdel{background:#E5E7EB;color:#374151;border:none;border-radius:6px;padding:4px 8px;font-size:.78em;font-weight:700;cursor:pointer}
+.nbar{display:flex;justify-content:space-between;font-size:.76em;color:var(--sub);margin-bottom:8px}
+.nc{background:var(--card);border:1px solid var(--bd);border-radius:11px;padding:11px 12px;margin-bottom:8px;cursor:pointer}
+.nc.read{background:var(--rd);opacity:.72}
+.ndet{margin-top:8px;padding-top:8px;border-top:1px dashed var(--bd);font-size:.88em;display:none}
+.nc.open .ndet{display:block}
+.aiw{display:flex;flex-direction:column;height:calc(100vh - 118px);min-height:440px}
+.aib{flex:1;overflow-y:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px;margin-bottom:8px}
+.msg{margin-bottom:10px;max-width:88%;padding:8px 11px;border-radius:10px;word-break:break-word}
+.msg.u{background:var(--pri);color:#FFF;margin-left:auto}
+.msg.a{background:var(--pb);color:var(--txt);margin-right:auto;white-space:pre-wrap}
+.aicfg{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px;margin-bottom:8px;display:none}
+.aicfg.show{display:block}
+.aicfg input,.aicfg textarea{width:100%;margin:4px 0 8px;padding:7px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--txt)}
+.lock{position:fixed;inset:0;background:var(--bg);z-index:99;display:flex;align-items:center;justify-content:center;padding:20px}
+.lbox{width:100%;max-width:340px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px;text-align:center}
+.hide{display:none!important}
+</style>
 </head>
 <body>
-<div id="login-screen"><div class="login-box">
-<h1>MaX 隨身情報站</h1>
-<p>請輸入通行碼（本機將永久記憶登入狀態）</p>
-<input type="password" id="pass-input" class="login-input" placeholder="••••" onkeydown="if(event.key==='Enter') handleLogin()" />
-<button class="btn-primary" onclick="handleLogin()">進入系統</button>
-<div class="login-err" id="login-err"></div></div></div>
-<header><div class="header-top">
-<div class="brand">MaX 情報站</div>
-<div class="meta-bar"><span id="updated-at">載入中...</span><button class="logout-btn" onclick="handleLogout()">登出</button></div>
-</div></header>
-<main>
-<section class="page active" id="page-0"><div class="pill-bar" id="deal-pills"><button class="pill active" onclick="filterDeals('all',this)">全部</button><button class="pill" onclick="filterDeals('atl',this)">🏆 史低</button><button class="pill" onclick="filterDeals('px',this)">全聯</button><button class="pill" onclick="filterDeals('cvs',this)">超商</button><button class="pill" onclick="filterDeals('delivery',this)">外送</button><button class="pill" onclick="filterDeals('local',this)">台中/苗栗</button></div><div id="deals-list">載入每日精選優惠中...</div></section>
-<section class="page" id="page-1">
-<div class="section-title"><span>大盤關鍵指標</span></div>
-<div class="market-grid"><div class="m-box"><div class="m-name">加權指數</div><div class="m-val" id="idx-twii">--</div><div class="m-chg" id="idx-twii-chg">等待更新</div></div><div class="m-box"><div class="m-name">櫃買指數</div><div class="m-val" id="idx-otc">--</div><div class="m-chg" id="idx-otc-chg">等待更新</div></div><div class="m-box"><div class="m-name">台指期</div><div class="m-val" id="idx-txf">--</div><div class="m-chg" id="idx-txf-chg">等待更新</div></div></div>
-<div class="section-title"><span>自選觀察清單（上限 10 檔）</span><span id="stock-count" style="font-size:12px;color:var(--muted);">0 / 10</span></div>
-<div class="add-stock-bar"><input type="text" id="new-stock-code" class="ai-input" placeholder="輸入代號（如 2330）" maxlength="6" onkeydown="if(event.key==='Enter') addCustomStock()" /><input type="text" id="new-stock-name" class="ai-input" placeholder="名稱（選填）" maxlength="10" onkeydown="if(event.key==='Enter') addCustomStock()" /><button class="btn-sm" onclick="addCustomStock()">＋新增</button></div>
-<div class="card" id="stock-list">載入報價中...</div></section>
-<section class="page" id="page-2"><div class="section-title"><span>台灣最新要聞（AI 白話摘要）</span></div><div id="news-list"></div></section>
-<section class="page" id="page-3">
-<div class="section-title"><span>MaX 私人 AI 隨身助手</span><span class="status-dot">● 連線就緒</span></div>
-<details class="ai-setup" open><summary style="cursor:pointer;font-weight:700;color:var(--accent);">⚙️ 金鑰與核心記憶設定（點此收合）</summary>
-<div style="margin-top:10px;"><div style="font-size:12px;color:var(--muted);margin-bottom:4px;">1. Google API 金鑰（僅存於本機）：</div>
-<div class="ai-input-row"><input type="password" id="gemini-key-input" class="ai-input" placeholder="貼上 AIza... 金鑰並按儲存" /><button class="btn-sm" onclick="saveApiKey()">儲存</button></div>
-<div style="font-size:12px;color:var(--muted);margin:10px 0 4px;">2. 私人助手核心記憶（自動帶入每次對話）：</div>
-<textarea id="core-memory-input" class="core-textarea" rows="3"></textarea>
-<div style="display:flex;gap:8px;margin-top:6px;"><button class="btn-sm" onclick="saveCoreMemory()">儲存核心記憶</button><button class="btn-outline" onclick="copyCoreMemory()">一鍵複製核心</button></div></div></details>
-<div class="chat-box" id="chat-box"><div class="msg ai">嗨！我已載入你的核心記憶與最新盤面資料，有什麼隨時問我！</div></div>
-<div class="ai-input-row"><input type="text" id="chat-input" class="ai-input" placeholder="輸入問題..." onkeydown="if(event.key==='Enter') sendChat()" /><button class="btn-sm" onclick="sendChat()">送出</button></div>
-</section></main>
-<nav class="tabs" id="nav-tabs">
-<button class="tab-btn active" onclick="switchTab(0)"><span class="tab-ico">🎁</span><span>每日優惠</span></button>
-<button class="tab-btn" onclick="switchTab(1)"><span class="tab-ico">📈</span><span>市場觀察</span></button>
-<button class="tab-btn" onclick="switchTab(2)"><span class="tab-ico">📰</span><span>要聞速讀</span></button>
-<button class="tab-btn owner-only" style="display:none;" onclick="switchTab(3)"><span class="tab-ico">🤖</span><span>私人助手</span></button>
-</nav>
-<script src="./app.js?v=15"></script>
-</body></html>
+<div id="lk" class="lock hide"><div class="lbox">
+  <div style="font-size:1.2em;font-weight:800;margin-bottom:6px">MaX 隨身助手</div>
+  <div style="font-size:.84em;color:var(--sub);margin-bottom:14px">請輸入通行碼（記憶一次免重登）</div>
+  <input id="pinp" type="password" class="inp" style="width:100%;text-align:center;margin-bottom:10px" placeholder="輸入通行碼">
+  <button class="bp" style="width:100%" onclick="login()">進入系統</button>
+  <div id="lerr" style="color:var(--red);font-size:.8em;margin-top:8px"></div>
+</div></div>
+<div class="wrap">
+  <div class="top">
+    <div class="tbox"><span class="tit">MaX 隨身助手</span><span id="upd" class="upd">載入中...</span></div>
+    <div class="ctrls">
+      <button id="f0" class="bm" onclick="setFs(0)">標準</button>
+      <button id="f1" class="bm" onclick="setFs(1)">大字</button>
+      <button id="f2" class="bm" onclick="setFs(2)">特大</button>
+      <button class="bm" onclick="togThm()">🌓</button>
+      <button class="bm" onclick="logout()">🔑</button>
+    </div>
+  </div>
+  <div class="tabs">
+    <div id="t1" class="tab on" onclick="swTab(1)">每日優惠</div>
+    <div id="t2" class="tab" onclick="swTab(2)">市場觀察</div>
+    <div id="t3" class="tab" onclick="swTab(3)">要聞速讀</div>
+    <div id="t4" class="tab hide" onclick="swTab(4)">私人助手</div>
+  </div>
+  <div id="p1"><div id="dpills" class="pills"></div><div id="dlist" class="g2"></div></div>
+  <div id="p2" class="hide">
+    <div class="hero">
+      <div class="htop"><div><div style="font-size:.85em;color:#94A3B8;font-weight:700">加權指數 (TSE001)</div><div id="tv" style="font-size:1.45em;font-weight:800">--</div></div><div id="tc" style="font-weight:800;font-size:1.05em">--</div></div>
+      <div class="hsub">
+        <div><div class="ct">預估量能</div><div id="tvol" class="cv">--</div></div>
+        <div><div class="ct">漲跌家數比</div><div id="tud" class="cv">--</div></div>
+        <div><div class="ct">櫃買 OTC</div><div id="ov" class="cv">--</div></div>
+      </div>
+    </div>
+    <div class="bar"><input id="sinp" class="inp" placeholder="輸入代號 (例: 2330)"><button class="bp" onclick="addStk()">新增</button></div>
+    <div id="slist"></div>
+  </div>
+  <div id="p3" class="hide">
+    <div id="npills" class="pills"></div>
+    <div class="nbar"><span>72H 未讀保留池・已讀跨日自動清除</span><span id="ucnt">未讀 0 則</span></div>
+    <div id="nlist"></div>
+  </div>
+  <div id="p4" class="hide">
+    <div class="aiw">
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px">
+        <button class="bm" onclick="togCfg()">⚙️ API 與核心記憶設定</button>
+        <button class="bm" onclick="cpCore()">1. 整理完整核心並複製</button>
+        <button class="bm" onclick="rstChat()">2. 清空舊對話並自動貼上</button>
+      </div>
+      <div id="acfg" class="aicfg">
+        <div style="font-size:.8em;font-weight:700">Google AI Studio API Key（僅存本機）</div><input id="akey" type="password">
+        <div style="font-size:.8em;font-weight:700">管理員主通行碼（預設 9999）</div><input id="acode">
+        <div style="font-size:.8em;font-weight:700">永久核心記憶（每次對話自動隨附）</div><textarea id="cmem" rows="4"></textarea>
+        <button class="bp" onclick="svCfg()">儲存本機設定</button>
+      </div>
+      <div id="cbox" class="aib"></div>
+      <div style="display:flex;gap:6px"><input id="cinp" class="inp" placeholder="輸入訊息..." onkeydown="if(event.keyCode===13)sndChat()"><button class="bp" onclick="sndChat()">發送</button></div>
+    </div>
+  </div>
+</div>
+<script>
+var D={updated_at:"",indices:{},stocks:[],deals:[],news:[]},TAB=1,DC="all",NC="all",ON={};
+function gLS(k,d){try{var v=localStorage.getItem(k);return v!==null?JSON.parse(v):d}catch(e){return d}}
+function sLS(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function apThm(){var m=gLS("max_thm","auto"),dk=m==="dark"?true:m==="light"?false:((new Date().getHours()>=18||new Date().getHours()<6)||(window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches));document.body.className=document.body.className.replace(/\bdark\b/g,"").trim()+(dk?" dark":"")}
+function togThm(){sLS("max_thm",document.body.className.indexOf("dark")!==-1?"light":"dark");apThm()}
+function setFs(l){sLS("max_fs",l);document.documentElement.style.setProperty("--fs",["16px","19.2px","21.6px"][l]||"16px");document.body.className=document.body.className.replace(/\blg\b/g,"").trim()+(l>0?" lg":"");for(var i=0;i<3;i++)document.getElementById("f"+i).className="bm"+(i===l?" on":"");rDeals()}
+function chkAuth(){var r=gLS("max_role","");document.getElementById("lk").className=r?"lock hide":"lock";document.getElementById("t4").className=r==="admin"?"tab":"tab hide"}
+function login(){var v=(document.getElementById("pinp").value||"").trim(),ac=gLS("max_acode","9999");if(v===ac){sLS("max_role","admin");chkAuth()}else if(v==="8888"){sLS("max_role","guest");chkAuth()}else document.getElementById("lerr").innerText="通行碼錯誤"}
+function logout(){sLS("max_role","");if(TAB===4)swTab(1);chkAuth()}
+function swTab(n){TAB=n;for(var i=1;i<=4;i++){document.getElementById("t"+i).className="tab"+(i===n?" on":"")+(i===4&&gLS("max_role","")!=="admin"?" hide":"");document.getElementById("p"+i).className=i===n?"":"hide"}}
+function rDeals(){var cs=[["all","全部"],["px","全聯"],["cvs","超商"],["free","免費"],["delivery","外送"],["local","地區"],["freebie","限免"]],ph="";for(var i=0;i<cs.length;i++)ph+='<button class="pill'+(DC===cs[i][0]?" on":"")+'" onclick="DC=\''+cs[i][0]+'\';rDeals()">'+cs[i][1]+'</button>';document.getElementById("dpills").innerHTML=ph;var ls=D.deals||[],fl=[];for(var j=0;j<ls.length;j++){if(DC==="all"){if(ls[j].cat!=="freebie")fl.push(ls[j])}else if(ls[j].cat===DC)fl.push(ls[j])}fl.sort(function(a,b){var ap=(a.store||"").indexOf("全聯")!==-1?0:1,bp=(b.store||"").indexOf("全聯")!==-1?0:1;return ap!==bp?ap-bp:(b.is_atl?1:0)-(a.is_atl?1:0)});var bx=document.getElementById("dlist");bx.className=(DC==="freebie"||gLS("max_fs",0)>0)?"g1":"g2";var h="";for(var k=0;k<fl.length;k++){var d=fl[k],tg="";if(d.tags)for(var t=0;t<d.tags.length;t++)tg+='<span class="tag">'+esc(d.tags[t])+'</span>';var lk=(d.cat==="freebie"&&d.url)?'<br><a style="font-size:.8em;font-weight:700;color:var(--pri);text-decoration:none" href="'+esc(d.url)+'" target="_blank">前往官方領取 ↗</a>':"";h+='<div class="card"><div class="ds">'+esc(d.store)+'</div><div class="dn">'+esc(d.title)+'</div><div class="dp">'+esc(d.price)+'</div><div class="dm">'+tg+esc(d.detail)+lk+'</div></div>'}bx.innerHTML=h||'<div class="card">暫無符合條件之優惠</div>'}
+function rMkt(){var ix=D.indices||{},t=ix.tse||{val:"0.00",chg:"0.00",pct:"0.00%"},o=ix.otc||{val:"0.00",chg:"0.00",pct:"0.00%"},u=String(t.chg).indexOf("-")!==0;document.getElementById("tv").innerText=t.val;document.getElementById("tc").innerHTML='<span class="'+(u?"up":"dn2")+'">'+(u?"▲":"▼")+t.chg.replace(/^[+-]/,"")+" ("+t.pct+")</span>";document.getElementById("tvol").innerText=ix.vol||"--";document.getElementById("tud").innerText=ix.up_down||"--";var ou=String(o.chg).indexOf("-")!==0;document.getElementById("ov").innerHTML='<span class="'+(ou?"up":"dn2")+'">'+o.val+" ("+o.pct+")</span>";var mw=gLS("max_wl",null),rs=D.stocks||[],mp={};for(var i=0;i<rs.length;i++)mp[rs[i].code]=rs[i];if(!mw){mw=[];for(var j=0;j<rs.length;j++)mw.push(rs[j].code);if(!mw.length)mw=["2330","0050"];sLS("max_wl",mw)}var h="";for(var k=0;k<mw.length;k++){var c=mw[k],s=mp[c];if(s){var su=Number(s.diff)>=0;h+='<div class="srow"><div><b>'+esc(s.name)+'</b> <span style="font-size:.8em;color:var(--sub)">'+esc(s.code)+' ('+esc(s.mkt||"TSE")+')</span></div><div class="sr"><span class="'+(su?"sup":"sdn")+'" style="font-weight:800">'+esc(s.price)+' '+(su?"▲":"▼")+Math.abs(Number(s.diff)).toFixed(1)+' ('+esc(s.pct)+')</span><button class="bdel" onclick="delStk(\''+esc(c)+'\')">刪</button></div></div>'}else h+='<div class="srow"><div><b>'+esc(c)+'</b> <span style="font-size:.8em;color:var(--sub)">等待排程同步</span></div><button class="bdel" onclick="delStk(\''+esc(c)+'\')">刪</button></div>'}document.getElementById("slist").innerHTML=h}
+function addStk(){var ip=document.getElementById("sinp"),c=(ip.value||"").trim().toUpperCase();if(!c)return;var l=gLS("max_wl",[]);if(l.length>=10){alert("上限 10 檔");return}if(l.indexOf(c)===-1){l.push(c);sLS("max_wl",l)}ip.value="";rMkt()}
+function delStk(c){var l=gLS("max_wl",[]),n=[];for(var i=0;i<l.length;i++)if(l[i]!==c)n.push(l[i]);sLS("max_wl",n);rMkt()}
+function gRead(){var r=gLS("max_rd",{}),td=new Date().toDateString(),cl={},ch=false;for(var k in r){if(r[k]===td)cl[k]=td;else ch=true}if(ch)sLS("max_rd",cl);return cl}
+function gExp(){var r=gLS("max_rd",{}),td=new Date().toDateString(),ex={};for(var k in r)if(r[k]!==td)ex[k]=true;return ex}
+function rNews(){var cs=[["all","全部"],["tw","台灣要聞"],["intl","國際快譯"],["yt","影音精華報"]],ph="";for(var i=0;i<cs.length;i++)ph+='<button class="pill'+(NC===cs[i][0]?" on":"")+'" onclick="NC=\''+cs[i][0]+'\';rNews()">'+cs[i][1]+'</button>';document.getElementById("npills").innerHTML=ph;var ex=gExp(),rd=gRead(),ls=D.news||[],ur=[],rl=[];for(var j=0;j<ls.length;j++){var n=ls[j];if(ex[n.id])continue;if(NC!=="all"&&n.cat!==NC)continue;if(rd[n.id])rl.push(n);else ur.push(n)}document.getElementById("ucnt").innerText="未讀 "+ur.length+" 則";var mg=ur.concat(rl),h="";for(var k=0;k<mg.length;k++){var it=mg[k],ir=!!rd[it.id],io=!!ON[it.id],pt="";if(it.points)for(var p=0;p<it.points.length;p++)pt+='<li>'+esc(it.points[p])+'</li>';h+='<div class="nc'+(ir?" read":"")+(io?" open":"")+'" onclick="clkN(\''+esc(it.id)+'\')"><div style="font-weight:700;font-size:.96em;margin-bottom:4px">'+esc(it.title)+'</div><div style="font-size:.74em;color:var(--sub);display:flex;justify-content:space-between"><span>'+esc(it.time||"")+'</span><span>'+(ir?"[已讀]":"點擊展開結論 ▾")+'</span></div><div class="ndet"><div style="font-weight:700;color:var(--pri);margin-bottom:6px">'+esc(it.summary||"")+'</div><ul style="margin:0;padding-left:18px">'+pt+'</ul></div></div>'}document.getElementById("nlist").innerHTML=h||'<div class="card">目前無未讀要聞</div>'}
+function clkN(id){ON[id]=!ON[id];var r=gRead();r[id]=new Date().toDateString();sLS("max_rd",r);rNews()}
+function togCfg(){var b=document.getElementById("acfg"),s=b.className.indexOf("show")===-1;b.className="aicfg"+(s?" show":"");if(s){document.getElementById("akey").value=gLS("max_akey","");document.getElementById("acode").value=gLS("max_acode","9999");document.getElementById("cmem").value=gLS("max_cmem","")}}
+function svCfg(){sLS("max_akey",(document.getElementById("akey").value||"").trim());var c=(document.getElementById("acode").value||"").trim();if(c)sLS("max_acode",c);sLS("max_cmem",document.getElementById("cmem").value||"");togCfg();alert("已儲存")}
+function rChat(){var hs=gLS("max_ch",[]),h="";for(var i=0;i<hs.length;i++)h+='<div class="msg '+(hs[i].r==="u"?"u":"a")+'">'+esc(hs[i].t)+'</div>';var b=document.getElementById("cbox");b.innerHTML=h||'<div style="color:var(--sub);font-size:.85em">私人 AI 隨身助手就緒（gemini-3.5-flash-lite）。請先設定 API Key。</div>';b.scrollTop=b.scrollHeight}
+function sndChat(){var ip=document.getElementById("cinp"),tx=(ip.value||"").trim();if(!tx)return;var ky=gLS("max_akey","");if(!ky){alert("請先填入 API Key");return}var hs=gLS("max_ch",[]);hs.push({r:"u",t:tx});sLS("max_ch",hs);ip.value="";rChat();var cr=gLS("max_cmem",""),rc=hs.slice(-30),ct=[];if(cr){ct.push({role:"user",parts:[{text:"【系統永久核心記憶】\n"+cr}]});ct.push({role:"model",parts:[{text:"已載入核心記憶。"}]})}for(var i=0;i<rc.length;i++)ct.push({role:rc[i].r==="u"?"user":"model",parts:[{text:rc[i].t}]});var x=new XMLHttpRequest(),u="https://googleapis.com"+encodeURIComponent(ky);x.open("POST",u,true);x.setRequestHeader("Content-Type","application/json");x.onreadystatechange=function(){if(x.readyState===4){var rp="";try{rp=JSON.parse(x.responseText).candidates[0].content.parts[0].text}catch(e){rp="回應異常："+x.responseText}var h2=gLS("max_ch",[]);h2.push({r:"a",t:rp});sLS("max_ch",h2);rChat()}};x.send(JSON.stringify({contents:ct}))}
+function cpCore(){var hs=gLS("max_ch",[]),cr=gLS("max_cmem",""),dm="【現有核心記憶】\n"+cr+"\n\n【近期對話】\n",tl=hs.slice(-30);for(var i=0;i<tl.length;i++)dm+=(tl[i].r==="u"?"我：":"助手：")+tl[i].t+"\n";dm+="\n請濃縮成最新「完整系統核心記憶」供新視窗接續：";if(navigator.clipboard)navigator.clipboard.writeText(dm);sLS("max_pp",dm);alert("已複製完整核心！接著可按「2. 清空舊對話並自動貼上」。")}
+function rstChat(){if(!confirm("確定清空舊對話並貼上核心接續？"))return;sLS("max_ch",[]);rChat();document.getElementById("cinp").value=gLS("max_pp",gLS("max_cmem",""))}
+function ldData(){var x=new XMLHttpRequest();x.open("GET","data.json?t="+new Date().getTime(),true);x.onreadystatechange=function(){if(x.readyState===4&&x.status===200){try{D=JSON.parse(x.responseText);document.getElementById("upd").innerText="更新 "+(D.updated_at||"");rDeals();rMkt();rNews()}catch(e){}}};x.send()}
+apThm();setFs(getLS("max_fs",0));chkAuth();rChat();ldData();
+</script>
+</body>
+</html>
