@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:30:21",
+  "updated_at": "2026-12-17 10:45:12",
   "deals": [
     {
       "store": "全聯",
@@ -81,13 +81,13 @@
     {
       "store": "7-11",
       "cat": "cvs",
-      "name": "快來喝咖啡！超商拿鐵+10元多一杯 還有超省優惠組合快囤",
-      "unit_price": 4.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "name": "本週咖啡優惠＆新品懶人包！星巴克買一送一、麻古茶坊首度賣",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
       "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNTlMwTnVSVFhZVTZiMTlSb0hwcldETUY3Y1QxLU1VV0pISnBsYy1lNHBDVEstMm9TeEZRV1prZk1tb050clFtTTBlZENndHI2ZFUzYXVaLTBrWndzY0lmZUlXanN6RWpNcWFIU2VHaGp4U3JLYldtYU9OY09tVHVtZlBCelFoZW5SUXY1VEUxOThhQnBrTjFBWVI4TklQMVBFcy1OQnZUZk4tZHVYc1dpcUZyc2F3SHh1b2pLWi11Wmg1T3ZmUkxWQUhYUjZwbWM5Tkt2bGhtU3RjWEE4QWM3bERZbjY1U1lKMDBKbDZfMTZ1T3lFWlV2bUFpQWZjeW5SWmREaXhZVzI1SkRqaTNFWGRuNkZrcHI4VzI0azVJaEEyRjEyN2FKQ1luSTdNeEppbUY2LUpwVVQ3d0VZWlpqMC0tbF8wVzkyRklCWjdjcWU4S0E1bDBacGNXLWNxbTdDeEln?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1Y5bzh4dHV3akFWUlBYa0NrSXFFcUEtcnpzOUNWWW94eG1jM2pkdzhFNXVvRTRXZlBDZHFHcGZaZ1Y1aGw3WUZOaUtZM3d4V191cUFpcHhkNl9zbWlPNUxJM05hQzVfRUJrcURYZU9LdDFfSjBreER6ZXRUZmt2S0R1OC0tckFhYXhiZEcyeC1RbENJdFNBQ1BJeFcxUDVtMjBGbzVLWmtTYjBsUUNMU2hGVHR4VnEtZVBsejkwTDBVb3c?oc=5",
       "is_atl": true,
-      "price_text": "均價 $4.8 / 件"
+      "price_text": "門市/活動半價起"
     },
     {
       "store": "全家",
@@ -114,17 +114,6 @@
     {
       "store": "全家",
       "cat": "cvs",
-      "name": "雙12超商優惠開搶！咖啡買12送12、冰品買一送一，全家",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
       "name": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時",
       "unit_price": 13.8,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
@@ -132,6 +121,17 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWjRndFYxWWNrZ2FMNjVqck5hZXNZSUhQclBjSEloTnA1aE5rWEFkOTA0RlJaZjJHODFIX0tmdFZPNTE2ZnhIWTlTdjdBemxPR1VhQTJsRTFWVkE?oc=5",
       "is_atl": true,
       "price_text": "均價 $13.8 / 件"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "雙12超商優惠開搶！咖啡買12送12、冰品買一送一，全家",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
+      "is_atl": true,
+      "price_text": "門市/活動半價起"
     },
     {
       "store": "foodpanda",
@@ -266,39 +266,50 @@
       "price_text": "門市/活動半價起"
     }
   ],
-  "indices": {},
+  "indices": {
+    "twii": {
+      "price": 38162.88,
+      "change_text": "▲ 1296.36 (3.52%)",
+      "trend": "up"
+    },
+    "otc": {
+      "price": 302.5,
+      "change_text": "▲ 11.58 (3.98%)",
+      "trend": "up"
+    }
+  },
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 26.45,
-      "change_text": "▼ 0.45 (1.67%)",
+      "price": 26.6,
+      "change_text": "▼ 0.3 (1.11%)",
       "trend": "down",
-      "volume": 20548
+      "volume": 22655
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 89.05,
-      "change_text": "▲ 2.55 (2.94%)",
+      "price": 89.35,
+      "change_text": "▲ 2.85 (3.29%)",
       "trend": "up",
-      "volume": 74377
+      "volume": 79227
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 32.51,
-      "change_text": "▲ 1.01 (3.2%)",
+      "price": 32.64,
+      "change_text": "▲ 1.14 (3.61%)",
       "trend": "up",
-      "volume": 3253
+      "volume": 3402
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 13.11,
-      "change_text": "▲ 0.36 (2.82%)",
+      "price": 13.16,
+      "change_text": "▲ 0.41 (3.21%)",
       "trend": "up",
-      "volume": 53923
+      "volume": 60377
     },
     {
       "code": "1802",
@@ -306,102 +317,108 @@
       "price": 58.6,
       "change_text": "▲ 5.3 (9.94%)",
       "trend": "up",
-      "volume": 54285
+      "volume": 54554
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 170.0,
-      "change_text": "▲ 10.5 (6.58%)",
+      "price": 172.0,
+      "change_text": "▲ 12.5 (7.83%)",
       "trend": "up",
-      "volume": 26293
+      "volume": 27574
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 534.0,
-      "change_text": "▲ 31.0 (6.16%)",
+      "price": 542.0,
+      "change_text": "▲ 39.0 (7.75%)",
       "trend": "up",
-      "volume": 2504
+      "volume": 2670
     }
   ],
   "news": [
     {
-      "id": "n_7434709543601635993",
+      "id": "n_6210446732653700947",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
-      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "重點：川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
+      "time": "10:45 更新",
+      "title": "川習四會內幕！美官員：迄今未考慮讓賴清德訪美 川普只是重申現狀 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FeGNuSVh4ZFBMeVZ4eERqTTRDSnVqZnJENWdKSktiRjJLTlFqWV9ORXg1VmlRcExzMFdhRTN2bUROUVRTNnlJXzl4TUFxbC1E0gFWQVVfeXFMTkxiQ3hPTy1seXdQcDRHQ1lEZ0JxdFZwaDBrM2tZS2hXM09QS1UwNHZQeXJHUktrUFlHZUo2c0NOdVB4TW14NEVRY00tXzcteV9DeWU3cFE?oc=5",
+      "oneliner": "川習會談到台灣？美方官員說川普只是講老話，根本沒討論賴清德訪美。",
       "bullets": [
-        "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國&nbsp;&nbsp;鉅亨網中國官媒涉台敘事升級矛頭指向賴清德 ...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "美國官員透露，目前完全沒考慮讓總統賴清德去美國訪問。",
+        "中國自己公開說川習會有聊到台灣跟晶片，但白宮根本沒發聲明。",
+        "外交部對於中國亂扯「不支持台灣」的說法，氣得直接公開反擊。"
       ]
     },
     {
-      "id": "n_6053039260475990016",
+      "id": "n_8025834301157952601",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
-      "title": "民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wR0dFTjk1ZG9WRkZjUkNwRUZyYTdhSEZlTTd2bXpwQ3RYZTAwSWl0X0FhY0FWWGlGTFNNM2hSRVdsaVZuZ092MGxsX1pROXQ3bTg0SGZLMUd1Z1BodTNJ?oc=5",
-      "oneliner": "重點：民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治 - 中央社 CNA",
-      "bullets": [
-        "民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治&nbsp;&nbsp;中央社 CNA批民眾黨向北大索資是白色恐怖 ...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
-      ]
-    },
-    {
-      "id": "n_4583050218483768881",
-      "cat": "tw",
-      "source": "Google焦點",
-      "time": "10:30 更新",
+      "time": "10:45 更新",
       "title": "週四全台有雨「2地防橘黃雨彈」 週六晚變天驟降10度 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DbmJVOU8tREJHVnYycU9aRHp2TVhkbWltbUZObktrRklKQllxZ2ZxWWQ0NVhzSzJrUjZvMXA5UEYtQ0ZNTWZLY2tRMzhpbjJLV21EeF85MU9wREgwUW5BWjR1NGjSAWpBVV95cUxOb2trcWJfWHdXT29YUWtQTDRBeHFZODJSNzRFbjlWcTJGUktoRFM1SHpjdGtCUlNWWnA1cGxjQzR3eUt5ZTJDQnBhZFlsSTlyU2VjOGxmQ0IyOTFJWUZHTjNPYmpjS09pQ0x3?oc=5",
-      "oneliner": "重點：週四全台有雨「2地防橘黃雨彈」 週六晚變天驟降10度 - 自由時報",
+      "oneliner": "這幾天全台都要濕答答，週六晚上冷氣團南下氣溫直直落，準備急凍！",
       "bullets": [
-        "週四全台有雨「2地防橘黃雨彈」 週六晚變天驟降10度&nbsp;&nbsp;自由時報這天起全台有雨！恐迎大陸冷氣團「急凍...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "週四全台灣都有雨，北海岸跟宜蘭一帶要特別注意會下大雨。",
+        "好天氣只有一下子，週六晚上開始變天，氣溫一口氣掉10度左右。",
+        "這波可能是入冬首波大陸冷氣團，最冷甚至可能跌破8度。"
       ]
     },
     {
-      "id": "n_2239583242055373070",
+      "id": "n_1310707130663214210",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
+      "time": "10:45 更新",
+      "title": "民眾黨索資北大查沈伯洋！林智群神比喻狠酸「法盲」：難怪一堆人被抓 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TSFQtcW1lVnhtdEpFZTBnOHhWTWgyd3F0NFRIakxiaVNGYlo2UjJwUm44dm1CU1c2VUhaR1dtNHNVVXVrMnhwStIBTEFVX3lxTE0zUHNMRklpR09SRFd2ZnZuMWh5RkNpTy1qeVZIZ1dKa09EdGJwSGxTYjZucGFxTWM4VVpuSnZ6QjdOa2xEQXV5cVZTUW4?oc=5",
+      "oneliner": "民眾黨跑去查沈伯洋在北大的兼職資料，被律師酸爆是法盲跟白色恐怖。",
+      "bullets": [
+        "民眾黨發文向台北大學索取沈伯洋的任教資料，想查個徹底。",
+        "沈伯洋火大反擊，說辦公室就在隔壁而已，幹嘛不直接過來問？",
+        "律師林智群直接用比喻狠酸民眾黨根本不懂法律，難怪一堆人被抓。"
+      ]
+    },
+    {
+      "id": "n_8227762827716215096",
+      "cat": "tw",
+      "source": "Google焦點",
+      "time": "10:45 更新",
       "title": "快訊／張峻不服驗票結果！花蓮縣長選舉仍差238票吞敗 將提當選無效之訴 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQMXVuX21xVlFzZFlzR2xLcVZhNkp6S0xGLV9hRngyZHBLRUo5RTRqc0FTNjlYS2Q5dUdVLUpIcDZlYUUwOVN5emtLSkJjZDFnOThncTBZUThxUlgxVU5xMnhKU1Q3Y2FtR0RfdEQxd1dqVzFCaGpaMWt2RXZITXY1YnhRWTE2V2VsblN4VHRUOTliLTM5OTlSNWhGVnFNMFZGeWUyZXpDZWJReUVic19tMHU1MDNRQXhqYUl1QlJPSzBMaHd6TmNNUk9Cc0ZJcUR0djVHY3dGMklhdWIxel81TzU3UmZtSVZ5SXF3dEgwT0lzSTlmTjNxSzh1dVhyLWNCRTFUY3lFU0I1UmZ4OFNWZVhEUExvNEwtcG9DREJvUXViLVpFcWpXZk1vZE1PTEprQ1hZd3UzRkR1SENMazJaU2dlX0dseTFIU3lwYlVTSVlUVHFnQ2NZWjZBOE8xdXh3TnB5SEt2SzFzRlhfNFhHcG95Z0RQTS16ODktdHVuUVNMQTR6UjdwTUFRZFFJNDhscUFVbHNmN3FDMnR6QXhRbDF5ZWJPVEp2SERiS1RpT256a3paNjY4?oc=5",
-      "oneliner": "重點：快訊／張峻不服驗票結果！花蓮縣長選舉仍差238票吞敗 將提當選無效之訴 - Yahoo新聞",
+      "oneliner": "花蓮縣長驗票結果出爐還是輸238票，張峻不服氣決定提當選無效。",
       "bullets": [
-        "快訊／張峻不服驗票結果！花蓮縣長選舉仍差238票吞敗 將提當選無效之訴&nbsp;&nbsp;Yahoo新聞吉安鄉長游淑...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "花蓮縣長選舉驗票結束，張峻還是差了238票落敗，決定繼續提訴訟。",
+        "這次驗票過程傳出選票袋被拆封的小插曲，檢方已經傳喚嫌疑人調查。",
+        "這次選舉藍營票源分裂，票數拉得超緊繃，已經大大撼動地方政壇版圖。"
       ]
     },
     {
-      "id": "n_455545760305572464",
+      "id": "n_196628548722135513",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
-      "title": "2027起教召改每年1召、每次14天 各項實施細節一次看 - 公視新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TNUE0VnU0dDFnbWtLZFRKSTlFbTYweEhvZmotcXV2RUdBTVBZaWxmRjM4VEZOM0x1cnlKWFlCY1BHUzJkQzVLb2xNVEhERHc?oc=5",
-      "oneliner": "重點：2027起教召改每年1召、每次14天 各項實施細節一次看 - 公視新聞",
+      "time": "10:45 更新",
+      "title": "中天前主播「馬德」涉共諜案 交保金提高至70萬、新增配戴電子腳鐐 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oMHhwVlQ5LW4wSWR2UmpCY3c5NEZuaFhKVHA2WUJ6a242UVNRdzVPNERsVllpbnBRcHR1a0NmZU9TaHVlbmxSM21XUkYyelZw0gFWQVVfeXFMTUowNnp1RDYwQzdMaHIxbDBhVExKMVdRbUZfcm96emRTRHJpQTRKNE1rSWxtMnB6QVhiOGxBckkzUHVOcVJQU254NmN6X1NuRm9MVl82RGc?oc=5",
+      "oneliner": "前主播馬德捲入共諜案，交保金拉高到70萬還要戴電子腳鐐監控。",
       "bullets": [
-        "2027起教召改每年1召、每次14天 各項實施細節一次看&nbsp;&nbsp;公視新聞教召損失誰扛？苦苓喊話國防部做2...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "前主播馬德涉嫌共諜案本來交保，被檢方火速抗告成功發回重裁。",
+        "法官最後裁定保釋金提高到70萬元，而且還要加上電子腳鐐監控。",
+        "這起案件藍綠各有解讀，政壇跟司法圈都議論紛紛。"
       ]
     },
     {
-      "id": "n_9074108375533240954",
+      "id": "n_7375453508195127548",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "10:30 更新",
-      "title": "北市議長風雲變／獨家！汪志冰遭羈押！藍搶北市議長過半缺關鍵1票 國民黨排除藍白搭檔 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GNlBPREF2eE15UXo3R0N1M0RJalV6WHF1S1h1cFRJenpJWThVbE5KZV9rNThLMjJ0TDZzLW9fOURyclZsaXlFZmlkenVCNGFpbHhrVVN0SGl6bVU?oc=5",
-      "oneliner": "重點：北市議長風雲變／獨家！汪志冰遭羈押！藍搶北市議長過半缺關鍵1票 國民黨排除藍白搭檔 - 鏡週刊Mirror Media",
+      "time": "10:45 更新",
+      "title": "陶晶瑩主持雙城論壇挨轟！沈玉琳力挺「主持是她的工作」：錢到位婚喪喜慶都接 | 蕭宥宸 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xNUtRQkFqbE4zUzdGbmhsbzFnNVBfZExYYmItdnQybmxHaXIzaktlQzFtX0JWMXJkRG1ndTY0QjNpUEJwVTZjT05vQXdBdw?oc=5",
+      "oneliner": "陶晶瑩接雙城論壇主持被罵翻，沈玉琳跳出來力挺說賺錢工作而已很正常。",
       "bullets": [
-        "北市議長風雲變／獨家！汪志冰遭羈押！藍搶北市議長過半缺關鍵1票 國民黨排除藍白搭檔&nbsp;&nbsp;鏡週刊Mirr...",
-        "點擊下方按鈕可直接閱讀原始完整新聞。"
+        "陶晶瑩接下雙城論壇的主持棒引來網友一陣罵聲，網紅反應兩極。",
+        "沈玉琳直接力挺老友，笑說只要錢到位，婚喪喜慶的主持通通都會接。",
+        "雙城論壇這次順利簽了MOU合作，但也免不了又引起一番政治口水戰。"
       ]
     }
   ]
