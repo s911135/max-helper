@@ -1,5 +1,5 @@
 {
-  "updated_at": "12/17 23:19",
+  "updated_at": "12/17 23:25",
   "deals": [
     {
       "category": "px",
@@ -102,12 +102,23 @@
     },
     {
       "category": "px",
-      "store": "全聯",
-      "title": "「全聯買一送一」大促銷！生活節祭優惠 萬家福百項商品半價",
-      "unit_price": "依活動實付均價",
-      "tip": "搭配全支付／PX Pay結帳回饋",
+      "store": "家樂福",
+      "title": "家樂福全面退場！全台門市今天改名「買一送一、天天10元」， 優惠促銷時間地點一次看",
+      "unit_price": "$5 / 份",
+      "tip": "刷家樂福聯名卡／OPEN錢包更省",
       "tags": [
-        "全聯"
+        "家樂福"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "全家",
+      "title": "全家「咖啡買1送1」12/14開賣，3天美式買1送1、拿鐵、 金桔揪喝檸49元，4款飲品優惠一次看！",
+      "unit_price": "$24.5 / 份",
+      "tip": "全盈+PAY／台新Pay結帳優惠",
+      "tags": [
+        "全家"
       ],
       "is_low": false
     },
@@ -130,17 +141,6 @@
       "tip": "搭配高回饋行動支付結帳更划算",
       "tags": [
         "精選優惠"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "全家",
-      "title": "全家「咖啡買20送20」12/21開賣，冬至優惠2天，美式、拿鐵半價開喝！",
-      "unit_price": "依活動實付均價",
-      "tip": "全盈+PAY／台新Pay結帳優惠",
-      "tags": [
-        "全家"
       ],
       "is_low": false
     },
@@ -201,12 +201,12 @@
     },
     {
       "category": "cvs",
-      "store": "7-11",
-      "title": "本週咖啡優惠＆新品懶人包！星巴克買一送一、麻古茶坊首度賣咖啡送Cu Cu杯！7-11買12送6、萊爾富第2杯5元一次看",
-      "unit_price": "$2.5 / 份",
-      "tip": "OPEN錢包綁指定卡享加碼",
+      "store": "星巴克",
+      "title": "「星巴克第2杯半價」優惠12/15開賣，9大飲品快閃3天，﻿太妃核果那堤、星冰樂全都有！",
+      "unit_price": "$67.5 / 杯",
+      "tip": "星禮程或LINE Pay結帳適用",
       "tags": [
-        "7-11"
+        "星巴克"
       ],
       "is_low": false
     },
@@ -344,17 +344,6 @@
     },
     {
       "category": "gamefree",
-      "store": "Steam",
-      "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Steam"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
       "store": "Epic",
       "title": "Epic Games聖誕倒數限免活動回來了！本周《奇物齋》排除台灣 安卓可免費領手遊",
       "unit_price": "$0 / 限時免費",
@@ -388,23 +377,34 @@
     },
     {
       "category": "gamefree",
-      "store": "Epic",
-      "title": "Epic 限免遊戲《怒海戰記 豪華版》開放世界海戰動作 RPG 免費領取",
-      "unit_price": "$0 / 限時免費",
-      "tip": "限時免費截止前登入官方帳號領取永久保留",
-      "tags": [
-        "Epic"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
       "store": "Steam",
       "title": "Steam免費玩！《幻獸帕魯》明凌晨截止 《方舟：生存飛升》還能玩到18日",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
         "Steam"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "Steam",
+      "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "tags": [
+        "Steam"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "Epic",
+      "title": "Epic 限免遊戲《怒海戰記 豪華版》開放世界海戰動作 RPG 免費領取",
+      "unit_price": "$0 / 限時免費",
+      "tip": "限時免費截止前登入官方帳號領取永久保留",
+      "tags": [
+        "Epic"
       ],
       "is_low": false
     },
@@ -433,7 +433,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam《歐陸風雲 V》免費玩 完整遊戲開放體驗",
+      "title": "Steam限免：極度好評西部射擊《Call of Juarez: Gunslinger》免費化身賞金獵人挑戰傳奇亡命之徒",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [
@@ -444,7 +444,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
-      "title": "Steam限免：極度好評西部射擊《Call of Juarez: Gunslinger》免費化身賞金獵人挑戰傳奇亡命之徒",
+      "title": "Steam 兩款末日生存遊戲免費 轉收費前領取可永久保留",
       "unit_price": "$0 / 限時免費",
       "tip": "限時免費截止前登入官方帳號領取永久保留",
       "tags": [

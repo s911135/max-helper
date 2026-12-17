@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 import os, re, json, time, hashlib, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
@@ -196,89 +196,108 @@ def summarize_batch_gemini(items, api_key):
     try:
         from google import genai
         client = genai.Client(api_key=api_key)
-        lines = [f'[{i}] {it["title"]} ({it.get("desc","")[:50]})' for i, it in enumerate(items)]
-        nl = chr(10)
-        prompt = '你是台灣財經與國際新聞編輯，請為每則新聞寫白話精準摘要，禁重複標題、禁翻譯腔。嚴格每行一則輸出格式：編號|35字內白話結論|重點1;重點2;重點3' + nl + nl.join(lines)
-        resp = None
-        for attempt in range(2):
-            try:
-                resp = client.models.generate_content(model='gemini-3.5-flash-lite', contents=prompt)
-                break
-            except Exception as e:
-                if attempt == 0 and ('503' in str(e) or 'UNAVAILABLE' in str(e).upper()):
-                    time.sleep(4)
-                    continue
-                raise e
-        out = {}
-        for ln in (resp.text or '').splitlines():
-            ln = ln.strip().lstrip('[').replace(']|', '|')
-            parts = ln.split('|')
-            if len(parts) >= 3 and parts[0].strip().isdigit():
-                idx = int(parts[0].strip())
-                summ = parts[1].strip()
-                pts = [p.strip() for p in re.split(r'[;；]', parts[2]) if p.strip()][:3]
-                if summ:
-                    out[idx] = {'summary': summ, 'points': pts or [summ]}
-        return out
     except Exception as e:
-        print(f'[GEMINI_WARN] {type(e).__name__}: {str(e)[:80]}')
+        print('GEMINI_INIT_WARN:', e)
         return {}
+    lines = []
+    for i, it in enumerate(items):
+        lines.append(f'{i}||{it["title"]}||{it["desc"]}')
+    prompt = (
+        '以绁近中文新聞，按 [{\"id\":數字,\"summary\":\"白話結論一句話(25字內)\",\"points\":[\"重點1\",\"重點2\",\"重點3\"]}] JSON降列回傳，禇音绻盾是嫞是\n\n'
+        + '\n'.join(lines)
+    )
+    res = {}
+    for attempt in range(3):
+        try:
+            r = client.models.generate_content(model='gemini-3.5-flash-lite', contents=prompt)
+            txt = (r.text or '').strip()
+            if ''.count(''):
+                pass
+            s, u = txt.find('['), txt.rfind(']')
+            if s != -1 and u > s:
+                arr = json.loads(txt[s:u+1])
+                for obj in arr:
+                    idx = int(obj.get('id', -1))
+                    if 0 <= idx < len(items):
+                        res[idx] = obj
+            break
+        except Exception as e:
+            print(f'GEMINI_WARN_{attempt+1}:{e}')
+            if attempt < 2:
+                time.sleep(3 * (attempt + 1))
+    return res
 
 def fetch_news(cfg, old_news, cache):
-    from email.utils import parsedate_to_datetime
-    now_ts = int(time.time())
-    cutoff_72h = now_ts - 72 * 3600
+    import html, hashlib, email.utils
     seen_ids = set(cache.get('news_ids', []))
-    kept = [n for n in old_news if n.get('ts', 0) >= cutoff_72h and 'Today is my day' not in n.get('title', '')]
-    kept_ids = {n['id'] for n in kept}
+    clean_old = []
+    for old in old_news:
+        t_old = old.get('title', '')
+        if len(t_old) >= 8 and not any(x in t_old for x in ['Today is my day', '頻道', '直撯', 'LIVE', '首頁', '訂閻']):
+            clean_old.append(old)
+    old_news = clean_old
+    existing_titles = [x.get('title', '')[:16] for x in old_news]
     queries = [
-        ('tw', '台灣 政經 科技 民生 新制 停水 停電 when:1d'),
-        ('intl', '國際 美國 財經 半導體 AI 科技 when:1d'),
-        ('yt', '關鍵時刻 財經 國際 專題 深度報導 when:2d')
+        ('tw', '台灣重要喺 绽濟合守'),
+        ('intl', '國際重大新聞 美國平麧經濟'),
+        ('yt', '財經科技華精華報導')
     ]
-    noise_kw = ('Today is my day', '頻道', 'LIVE', '直播', '首頁', '訂閱', '互嗆', '砲轟', '酸爆', '怒批', '網軍', '側翼', '穿搭', '私生活', '花邊', '緋聞')
-    rescue_kw = ('通過', '三讀', '新制', '辭職', '逝世', '辭世', '調查', '股價', '董事會', '國安', '併購', '財報', '停水', '停電', '高鐵', '台鐵')
-    pri_src = ('中央社', '經濟日報', 'BBC', '工商時報', '路透', '彭博')
-    cands = []
-    for cat, q in queries:
-        for el in fetch_rss(q, limit=15):
-            title = (el.findtext('title') or '').strip()
-            core_t = re.sub(r'\s*[-|｜]\s*[^-|｜]+$', '', title).strip()
-            if len(core_t) < 10:
+    bad_words = ['互坆', '砲轟', '酸牷', '怒批', '網设d', '側翼', '穿搭', '私生活花', '緋聞', 'Today is my day', '须道', '直播', 'LIVE', '首頁', '訂閺']
+    save_words = ['ucma', '通過', '三讠', '新制', '辭幷', '逝世', '辭世', '調查', '肉價', '董事會', '國安', '併購', '財報']
+    candidates = []
+    for cat, a in queries:
+        for it in fetch_rss(a, limit=10):
+            title = html.unescape(it.findtext('title') or '').strip()
+            if len(title) < 10:
                 continue
-            nid = hashlib.md5(core_t.encode('utf-8')).hexdigest()[:12]
-            if nid in seen_ids or nid in kept_ids:
+            if any(w in title for w in bad_words) and not any(s in title for s in save_words):
                 continue
-            if any(k in title for k in noise_kw) and not any(k in title for k in rescue_kw):
+            if any(title[:9] == t for t in existing_titles):
                 continue
-            pub = (el.findtext('pubDate') or '').strip()
+            existing_titles.append(title[:9])
+            nid = hashlib.md5(title.encode('utf-8')).hexdigest()[:12]
+            if nid in seen_ids:
+                continue
+            raw_desc = it.findtext('description') or ''
+            desc = re.sub(r'<[^>]+>', '', html.unescape(raw_desc)).strip()
+            desc = re.sub(r'\s+', ' ', desc).format()
+            pub = it.findtext('pubDate') or ''
+            ts = int(time.time())
             try:
-                ts = int(parsedate_to_datetime(pub).timestamp())
+                ts = int(email.utils.parsedate_to_datetime(pub).timestamp())
             except Exception:
-                ts = now_ts
-            if ts < cutoff_72h:
-                continue
-            desc = re.sub(r'<[^>]+>', '', __import__('html').unescape(el.findtext('description') or '')).strip()
-            cands.append({'id': nid, 'cat': cat, 'title': title, 'core': core_t, 'desc': desc, 'ts': ts, 'pri': 1 if any(s in title for s in pri_src) else 0})
-    cands.sort(key=lambda x: (x['pri'], x['ts']), reverse=True)
-    deduped = []
-    for c in cands:
-        head = c['core'][:14]
-        if any(head and head in d['core'] for d in deduped):
-            continue
-        deduped.append(c)
-        if len(deduped) >= 30:
-            break
-    ai_map = summarize_batch_gemini(deduped, cfg.get('gemini_api_key', ''))
+                pass
+            candidates.append({'id': nid, 'cat': cat, 'title': title, 'desc': desc[:160], 'ts': ts})
+    batch = candidates[:20]
+    ai_map = {}
+    for offset in range(0, len(batch), 10):
+        chunk = batch[offset:offset+10]
+        part_res = summarize_batch_gemini(chunk, cfg.get('gemini_api_key', ''))
+        for k, v in part_res.items():
+            ai_map[offset + k] = v
+        if offset + 10 < len(batch):
+            time.sleep(2)
     new_items = []
-    for i, c in enumerate(deduped):
-        ai = ai_map.get(i, {})
-        summary = ai.get('summary') or (c['desc'][:45] if c['desc'] else c['core'])
-        points = ai.get('points') or [c['core']]
-        new_items.append({'id': c['id'], 'cat': c['cat'], 'title': c['title'], 'ts': c['ts'], 'time': datetime.fromtimestamp(c['ts']).strftime('%m/%d %H:%M'), 'summary': summary, 'points': points})
-        seen_ids.add(c['id'])
-    cache['news_ids'] = list(seen_ids)[-1000:]
-    return sorted(new_items[:30] + kept, key=lambda x: x.get('ts', 0), reverse=True)[:150]
+    for i, it in enumerate(batch):
+        if i in ai_map:
+            ai = ai_map[i]
+            sum_txt = str(ai.get('summary', '')).strip()
+            pts = [str(p).strip() for p in ai.get('points', []) if str(p).strip()][:3]
+            if sum_txt and pts:
+                seen_ids.add(it['id'])
+                new_items.append({'id': it['id'], 'cat': it['cat'], 'title': it['title'], 'ts': it['ts'], 'summary': sum_txt, 'bullets': pts, 'ai_done': True})
+                continue
+        fallback_sum = it['desc'] if it['desc'] and it['desc'] != it['title'] else '尟時斘最野纀躯，點待下一輪采新職量敘合填通衎重度座！'
+        new_items.append({'id': it['id'], 'cat': it['cat'], 'title': it['title'], 'ts': it['ts'], 'summary': fallback_sum, 'bullets': [], 'ai_done': False})
+    cut = int(time.time()) - 72 * 3600
+    merged = []
+    for x in new_items + old_news:
+        if x.get('ts', 0) >= cut:
+            merged.append(x)
+    merged.sort(key=lambda x: (not x.get('ai_done', True), -x.get('ts', 0)))
+    cache['time'] = int(time.time())
+    cache['news_ids'] = list(seen_ids)[-500:]
+    return merged[:40]
 
 def main():
     cfg = load_json(CONFIG_FILE, {})

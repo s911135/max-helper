@@ -213,22 +213,22 @@ window.renderTab2 = window.renderTab2 || function(data) {};
     var badge = document.getElementById('newsUnreadBadge');
     if (!grid) return;
     var readMap = getReadMap();
-    var nowSec = Math.floor(new Date().getTime() / 1000);
+    var nowSec = Math.floor((new Date()).getTime() / 1000);
     var cutoff = nowSec - 259200;
+    var catLabel = { tw: '台灣重聞', intl: '國際快譯', yt: '影音精華報' };
     var unread = [], readList = [], unreadTotal = 0;
-
     for (var i = 0; i < cachedNews.length; i++) {
       var item = cachedNews[i];
       if (!item || !item.id || (item.ts && item.ts < cutoff)) continue;
       var isRead = !!readMap[item.id];
       if (!isRead) unreadTotal++;
-      if (currentNcat !== 'all' && item.cat !== CAT_MAP[currentNcat]) continue;
+      if (currentNcat !== 'all' && item.cat !== currentNcat && item.cat !== catLabel[currentNcat]) continue;
       if (isRead) { readList.push(item); } else { unread.push(item); }
     }
     if (badge) badge.textContent = '未讀 ' + unreadTotal + ' 則';
     var list = unread.concat(readList);
     if (!list.length) {
-      grid.innerHTML = '<div class="news-card">目前無符合條件的 72 小時內要聞</div>';
+      grid.innerHTML = '<div class="news-card">目前無符合墝件的 72 小時內要聞</div>';
       return;
     }
     var html = [];
@@ -238,9 +238,10 @@ window.renderTab2 = window.renderTab2 || function(data) {};
       var pts = n.points || [];
       var liHtml = '';
       for (var p = 0; p < pts.length; p++) { liHtml += '<li>' + escHtml(pts[p]) + '</li>'; }
+      var cText = catLabel[n.cat] || n.cat || '要聞';
       html.push(
         '<div class="news-card' + (rFlag ? ' is-read' : '') + '" data-nid="' + escHtml(n.id) + '">' +
-          '<div class="news-meta"><span class="news-cat">' + escHtml(n.cat) + '</span><span>' + escHtml(n.time) + ' <b class="news-status">' + (rFlag ? '已讀' : '未讀') + '</b></span></div>' +
+          '<div class="news-meta"><span class="news-cat">' + escHtml(cText) + '</span><span>' + escHtml(n.time) + ' <b class="news-status">' + (rFlag ? '嵲讀' : '木讠') + '</b></span></div>' +
           '<div class="news-title">' + escHtml(n.title) + '</div>' +
           '<div class="news-drawer"><div class="news-summary">' + escHtml(n.summary) + '</div><ul class="news-points">' + liHtml + '</ul></div>' +
         '</div>'
@@ -252,8 +253,11 @@ window.renderTab2 = window.renderTab2 || function(data) {};
       cards[c].onclick = function() {
         var nid = this.getAttribute('data-nid');
         if (!nid) return;
-        if (this.className.indexOf('open') === -1) { this.className += ' open'; }
-        else { this.className = this.className.replace(/\s*\bopen\b/g, ''); }
+        if (this.className.indexOf('open') !== -1) {
+          drawNews();
+          return;
+        }
+        this.className += ' open';
         if (this.className.indexOf('is-read') === -1) {
           this.className += ' is-read';
           var st = this.getElementsByClassName('news-status')[0];
@@ -264,7 +268,7 @@ window.renderTab2 = window.renderTab2 || function(data) {};
           var b = document.getElementById('newsUnreadBadge');
           if (b) {
             var cur = parseInt((b.textContent || '').replace(/\D/g, ''), 10) || 0;
-            if (cur > 0) b.textContent = '未讀 ' + (cur - 1) + ' 則';
+            if (cur > 0) b.textContent = '未讠 ' + (cur - 1) + ' 則';
           }
         }
       };
