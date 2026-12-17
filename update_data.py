@@ -173,13 +173,17 @@ def parse_dm_images(client):
 def fetch_deals(client):
     cache = load_json('deal_cache.json', [])
     hist = load_json('history_prices.json', {})
-    qs = [('px','全聯 買一送一 OR 家樂福 買一送一'),('cvs','7-11 買一送一 OR 全家 買一送一 OR 星巴克 買一送一'),('free','LINE POINTS 免費領 OR 0元免費兌換'),('delivery','Uber Eats 買一送一 OR foodpanda 買一送一'),('local','台中 OR 苗栗 OR 台北 OR 高雄 平日 買一送一'),('gamefree','Steam 限時免費 OR Epic 限免 OR App Store 限時免費')]
+    qs = [('px','全聯買一送一'),('cvs','7-11買一送一'),('cvs','全家買一送一'),('free','免費領'),('delivery','UberEats買一送一'),('local','台中買一送一'),('gamefree','Steam限免'),('gamefree','Epic限免')]
     raw = []
     for c, q in qs:
-        for it in gnews_rss(q)[:8]:
+        items = gnews_rss(q)
+        if not items:
+            items = gnews_rss(urllib.parse.quote(q))
+        for it in items[:6]:
             t = it if isinstance(it, str) else it.get('title', '')
-            if not any(x in t for x in ['Uber One','pandapro','訂閱','菸','煙']):
+            if t and not any(x in t for x in ['Uber One','pandapro','訂閱','菸','煙']):
                 raw.append(f'[{c}] {t}')
+    print('RAW_COUNT:', len(raw))
     deals = []
     if client and raw:
         p = '提煉台灣真實優惠與限免返回純JSON陣列。規則：1.cat僅限px/cvs/free/delivery/local/gamefree；2.store實名，local標縣市簡稱(如台中｜北屯、苗栗)，gamefree標Steam/Epic/iOS/Android；3.title純品名刪買一送一冗字；4.price寫具體單價(如$88/串、$22.5/杯、$0 限免)，標題未列金額則寫買一送一或5折；5.detail寫折扣明細或限免期限，tags寫1~2短標籤。欄位:cat,store,title,price,unit_price(數字無則0),detail,tags\n'+'\n'.join(raw[:42])

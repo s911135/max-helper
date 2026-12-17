@@ -15,109 +15,92 @@
     "up_down": "0 / 0"
   },
   "stocks": [],
-  "deals": {
-    "473114423844": {
-      "id": "473114423844",
-      "city": "",
-      "store": "7-11",
-      "title": "拿鐵買一送一",
-      "orig": 0,
-      "unit": 0,
-      "unit_name": "杯",
-      "pay_tip": ""
+  "deals": [
+    {
+      "id": "d_0",
+      "cat": "px",
+      "store": "全聯福利中心",
+      "title": "品名",
+      "price": "$0",
+      "detail": "優惠明細",
+      "tags": [
+        "特價"
+      ],
+      "is_atl": false
     },
-    "e4f17bab0cae": {
-      "id": "e4f17bab0cae",
-      "store": "美廉社",
-      "title": "大罐洗碗精",
-      "orig": 68,
-      "unit": 34,
-      "unit_name": "件",
-      "pay_tip": ""
+    {
+      "id": "d_1",
+      "cat": "cvs",
+      "store": "7-ELEVEN",
+      "title": "品名",
+      "price": "買一送一",
+      "detail": "優惠明細",
+      "tags": [
+        "超商"
+      ],
+      "is_atl": false
     },
-    "08f9719a9a63": {
-      "id": "08f9719a9a63",
-      "store": "全家",
-      "title": "美式買一送一",
-      "orig": 0,
-      "unit": 0,
-      "unit_name": "杯",
-      "pay_tip": ""
+    {
+      "id": "d_2",
+      "cat": "cvs",
+      "store": "全家便利商店",
+      "title": "品名",
+      "price": "$0",
+      "detail": "優惠明細",
+      "tags": [
+        "超商"
+      ],
+      "is_atl": false
     },
-    "a22516478c60": {
-      "id": "a22516478c60",
-      "store": "7-11",
-      "title": "咖啡買1送1",
-      "orig": 0,
-      "unit": 0,
-      "unit_name": "杯",
-      "pay_tip": ""
+    {
+      "id": "d_3",
+      "cat": "free",
+      "store": "活動平台",
+      "title": "品名",
+      "price": "$0 限免",
+      "detail": "限免期限",
+      "tags": [
+        "免費"
+      ],
+      "is_atl": false
     },
-    "1cacd640f74f": {
-      "id": "1cacd640f74f",
-      "store": "7-11",
-      "title": "美式拿鐵買一送一",
-      "orig": 0,
-      "unit": 0,
-      "unit_name": "杯",
-      "pay_tip": ""
+    {
+      "id": "d_4",
+      "cat": "delivery",
+      "store": "Uber Eats",
+      "title": "品名",
+      "price": "$0",
+      "detail": "折扣明細",
+      "tags": [
+        "外送"
+      ],
+      "is_atl": false
     },
-    "5b96b31a3ea3": {
-      "id": "5b96b31a3ea3",
-      "store": "7-11",
-      "title": "霜淇淋買一送一",
-      "orig": 58,
-      "unit": 29,
-      "unit_name": "支",
-      "pay_tip": ""
+    {
+      "id": "d_5",
+      "cat": "local",
+      "store": "台北｜大安",
+      "title": "品名",
+      "price": "$0",
+      "detail": "折扣明細",
+      "tags": [
+        "在地"
+      ],
+      "is_atl": false
     },
-    "1fa3bc135ca1": {
-      "id": "1fa3bc135ca1",
-      "store": "全家",
-      "title": "咖啡牛乳霜淇淋",
-      "orig": 58,
-      "unit": 29,
-      "unit_name": "支",
-      "pay_tip": ""
-    },
-    "139e38cfdae8": {
-      "id": "139e38cfdae8",
-      "store": "全家",
-      "title": "冰品買一送一",
-      "orig": 0,
-      "unit": 0,
-      "unit_name": "件",
-      "pay_tip": ""
-    },
-    "b89cf6fd231a": {
-      "id": "b89cf6fd231a",
-      "store": "全家",
-      "title": "拿鐵半價",
-      "orig": 55,
-      "unit": 28,
-      "unit_name": "杯",
-      "pay_tip": ""
-    },
-    "d62c849a904d": {
-      "id": "d62c849a904d",
-      "store": "全家",
-      "title": "奶蓋雪糕買一送一",
-      "orig": 40,
-      "unit": 20,
-      "unit_name": "支",
-      "pay_tip": ""
-    },
-    "6604dfd92561": {
-      "id": "6604dfd92561",
-      "city": "",
-      "store": "全聯",
-      "title": "咖啡買11送11",
-      "orig": 0,
-      "unit": 0,
-      "unit_name": "杯",
-      "pay_tip": ""
+    {
+      "id": "d_6",
+      "cat": "gamefree",
+      "store": "Steam",
+      "title": "品名",
+      "price": "$0 限免",
+      "detail": "限免期限",
+      "tags": [
+        "限免"
+      ],
+      "is_atl": false
     }
-  },
+  ],
   "news": [
     {
       "id": "d4fa195aff88",
