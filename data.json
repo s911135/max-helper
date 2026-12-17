@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:15:08",
+  "updated_at": "2026-12-17 09:30:08",
   "deals": [
     {
       "store": "全聯",
@@ -70,13 +70,13 @@
     {
       "store": "7-11",
       "cat": "cvs",
-      "name": "星巴克買1送1！超商特大咖啡「第2杯只要10元」",
-      "unit_price": 4.8,
+      "name": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1",
+      "unit_price": 23.3,
       "pay_tag": "LINE Pay/全盈Pay 疊加5%",
       "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOOFctci1TTExUUnFsc0hxNFpJSXBRRFhwd1ZMSlRsSkdzWHZPcUNYcnAteHZIVFQ3ZzFrNnVLSG1heHN3UlN5LWNEbXBiS1FDQWZHQjJJc2d4Z21pZlZQZTZNOUVEQWJkTFVxaWVVVllneFJUX2lVdmdEbFpOanpvb3p1MXAwdllmTDVnMjJlcXZhNGtWd1dkNGRsMlNISTJRSlJTM2EycVlLNnBmMGFPVjdUdm9OSjFESjFaeV9yTU1PazcxX2hyY1Y1YzVaV1FhSjhlRS1mYld3VVpWbXJYa3JaZUNWWWZKVndDT3VxQlZibV9ualgtMDFYU1hla1d1ZmRndWNrdWVUV2VlNGFGNUdfOHBERHg5LU56OA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDhPRS14RTkyT3MwbGFCaXd6UW4xZC1ScDg5SzdGbnJ6aDY0a3ZMOUo0RnJreUk0anp0bWdJTkdmQkhBNXhDalRhSjhDX2dHUzczWjJPQW9ZSG85ME5DOUZCS1RteTQ4TUV4alZZWjNuUnVyMUg2djhWNXljZ3poTjdUVEJfWGZxVVNYNGxtcw?oc=5",
       "is_atl": true,
-      "price_text": "均價 $4.8 / 件"
+      "price_text": "均價 $23.3 / 件"
     },
     {
       "store": "7-11",
@@ -88,17 +88,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QYk11eFFlb2dNdVJmNEVodUFHU3N5bEVfaUM3NXFzRWFjOWhZQVJXMWJLOVMwMGRmRktwVmkwSll1WkNZdEhmaUhVMlA?oc=5",
       "is_atl": true,
       "price_text": "均價 $18.5 / 件"
-    },
-    {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "快來喝咖啡！超商拿鐵+10元多一杯 還有超省優惠組合快囤",
-      "unit_price": 4.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNTlMwTnVSVFhZVTZiMTlSb0hwcldETUY3Y1QxLU1VV0pISnBsYy1lNHBDVEstMm9TeEZRV1prZk1tb050clFtTTBlZENndHI2ZFUzYXVaLTBrWndzY0lmZUlXanN6RWpNcWFIU2VHaGp4U3JLYldtYU9OY09tVHVtZlBCelFoZW5SUXY1VEUxOThhQnBrTjFBWVI4TklQMVBFcy1OQnZUZk4tZHVYc1dpcUZyc2F3SHh1b2pLWi11Wmg1T3ZmUkxWQUhYUjZwbWM5Tkt2bGhtU3RjWEE4QWM3bERZbjY1U1lKMDBKbDZfMTZ1T3lFWlV2bUFpQWZjeW5SWmREaXhZVzI1SkRqaTNFWGRuNkZrcHI4VzI0azVJaEEyRjEyN2FKQ1luSTdNeEppbUY2LUpwVVQ3d0VZWlpqMC0tbF8wVzkyRklCWjdjcWU4S0E1bDBacGNXLWNxbTdDeEln?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $4.8 / 件"
     },
     {
       "store": "全家",
@@ -200,6 +189,17 @@
       "price_text": "門市/活動半價起"
     },
     {
+      "store": "台中/苗栗",
+      "cat": "local",
+      "name": "星巴克咖啡買一送一！單杯不到70元，「1縣市」新門市贈品",
+      "unit_price": 35.0,
+      "pay_tag": "門市現折價",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hVW8yZW5ZSVBhbk5ZSkV1X2kta0dORWxVcUNXTlVVTTFZQ2FlRDlaWjZweXVTbk1zZXJEVEZyNFZaaFFxdHFELWp4a0tXQ2Qz?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $35.0 / 件"
+    },
+    {
       "store": "7-11",
       "cat": "cvs",
       "name": "超商咖啡優惠！7-11買1送1、寄杯12送6 萊爾富第2",
@@ -207,6 +207,17 @@
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "5折以下免訂閱",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fOGpNNDFhaGFzcTByOEU3dk9MUjY0YlMxeE5HdlcwQVVWN3ZfRlU2UE1YZ2ZTN1J6ajBCN3daQ3pVb29HOVBzUmExYnQxZw?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     },
@@ -253,52 +264,52 @@
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
-    },
-    {
-      "store": "Uber Eats",
-      "cat": "delivery",
-      "name": "10月外送優惠懶人包！foodpanda、Uber Ea",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEhaREVvdVBBNGZublAxcWV6VThFaUIyQjNsamMwdTZzUEtON2J0czNocHFEOXFnZHQyX055SjRzRDMwZzEwT05lRkhqd0NVMXFjRXFlaGNtbGhQVDJHd0tYM2tJLVkyWVhldHNjdGlodUVRUjlObUFNREtMbGdkRkFR?oc=5",
-      "is_atl": false,
-      "price_text": "門市/活動半價起"
     }
   ],
-  "indices": {},
+  "indices": {
+    "twii": {
+      "price": 38067.1,
+      "change_text": "▲ 1200.58 (3.26%)",
+      "trend": "up"
+    },
+    "otc": {
+      "price": 302.05,
+      "change_text": "▲ 11.13 (3.83%)",
+      "trend": "up"
+    }
+  },
   "stocks": [
     {
       "code": "2883",
       "name": "凱基金",
-      "price": 26.9,
-      "change_text": "— 0.0 (0.0%)",
-      "trend": "flat",
-      "volume": 6659
+      "price": 26.95,
+      "change_text": "▲ 0.05 (0.18%)",
+      "trend": "up",
+      "volume": 8453
     },
     {
       "code": "0050",
       "name": "元大台灣50",
-      "price": 88.95,
-      "change_text": "▲ 2.45 (2.83%)",
+      "price": 89.05,
+      "change_text": "▲ 2.55 (2.94%)",
       "trend": "up",
-      "volume": 32387
+      "volume": 48373
     },
     {
       "code": "00922",
       "name": "國泰台灣領袖50",
-      "price": 32.47,
-      "change_text": "▲ 0.97 (3.07%)",
+      "price": 32.51,
+      "change_text": "▲ 1.01 (3.2%)",
       "trend": "up",
-      "volume": 1028
+      "volume": 1759
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50",
-      "price": 13.09,
-      "change_text": "▲ 0.34 (2.66%)",
+      "price": 13.11,
+      "change_text": "▲ 0.36 (2.82%)",
       "trend": "up",
-      "volume": 20398
+      "volume": 31355
     },
     {
       "code": "1802",
@@ -306,108 +317,108 @@
       "price": 58.6,
       "change_text": "▲ 5.3 (9.94%)",
       "trend": "up",
-      "volume": 48998
+      "volume": 52059
     },
     {
       "code": "3715",
       "name": "定穎投控",
-      "price": 167.0,
-      "change_text": "▲ 7.5 (4.7%)",
+      "price": 169.0,
+      "change_text": "▲ 9.5 (5.95%)",
       "trend": "up",
-      "volume": 10335
+      "volume": 16251
     },
     {
       "code": "8046",
       "name": "南電",
-      "price": 537.0,
-      "change_text": "▲ 34.0 (6.75%)",
+      "price": 528.0,
+      "change_text": "▲ 25.0 (4.97%)",
       "trend": "up",
-      "volume": 1026
+      "volume": 1443
     }
   ],
   "news": [
     {
-      "id": "n_44779729491369574",
+      "id": "n_4189473919649066072",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:15 更新",
-      "title": "今、周六水氣增 吳德榮：首波大陸冷氣團下周日報到低溫8度以下 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05U2tXOFZfajRsdEJpeDVWQTR1Q0NvWmFVMDJvQ0ZFM2wxUU1BSlpGMWl1RmlUcHpENXlvdWFKT1Y3eGZDV0NDQVV6ckZkMlZs0gFWQVVfeXFMTWRlU2pvQmplLTNjZE5SRXBueW5sV2NTVUtzM1lSTlNvUC1kREhlSTZaeHUwb0ZpWXZjWGdrcVFJekdSd1p6QnMwaGg1SU9JQ0ZCenhVM1E?oc=5",
-      "oneliner": "這幾天水氣多又濕又冷，下週日首波大陸冷氣團直接殺到，北部低溫恐跌破8度！",
+      "source": "自由時報",
+      "time": "09:30 更新",
+      "title": "斗六路邊停車收費12/24再增12路段 大同路、民生路都入列",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675249",
+      "oneliner": "斗六停車收費又擴大啦！12/24起多加12條路段。",
       "bullets": [
-        "今天跟週六水氣變多，全台各地容易下雨，出門記得帶傘。",
-        "下週日會迎來入冬第一波大陸冷氣團，氣溫會溜滑梯式下降。",
-        "最冷的時候北台灣低溫可能會掉到8度以下，大家趕快把厚外套準備好。"
+        "大同路、民生路等12條熱鬧路段開始收費。",
+        "這次一共新增了312個汽車收費車位。",
+        "每小時收費20元，人工開單記得30天內繳費。"
       ]
     },
     {
-      "id": "n_7180182879636863706",
+      "id": "n_7388729524914325223",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:15 更新",
-      "title": "民眾黨發函北大查沈伯洋！陳智菡急護航喊「合理監督」反遭網灌爆 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzenFYbmVPanV5U1JnaG02UHVVX1Juc2lTWUxvYi1pdVMxbjRFNFZTMzhLaVBSR29FMXJjVFJZZjBRQWx4Z1JMRtIBTEFVX3lxTE5vUkFqV193Yy04MzFyaE03VndOdXdPemVVYlVGVEtxaUZadExBRFBuZTJ4WWk3YnUwWjFJZGhGZEpwSW9BYTZIRkJUcTE?oc=5",
-      "oneliner": "民眾黨發函向北大要沈伯洋的兼職資料被罵翻，陳智菡跳出來護航說是合理監督。",
+      "source": "自由時報",
+      "time": "09:30 更新",
+      "title": "解決武嶺違停亂象  南投警方祭出假日最高海拔拖吊",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675256",
+      "oneliner": "武嶺違停注意！全台最高海拔拖吊車來真的了。",
       "bullets": [
-        "民眾黨發公文給台北大學，想查沈伯洋任教兼職的資料，引發爭議。",
-        "陳智菡趕緊幫忙講話，強調這只是正常的監督，結果被大批網友灌爆。",
-        "不少人批評這根本是秋後算帳，法界跟前黨員也紛紛搖頭吐槽。"
+        "南投警方出手整頓武嶺亂象，假日直接拖吊。",
+        "這週末開始連續兩週，假日跟連假都會抓。",
+        "特別找來專業的全吊式拖吊車來處理違規車。"
       ]
     },
     {
-      "id": "n_1124004775202048",
+      "id": "n_7570281334291207414",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:15 更新",
-      "title": "LTN經濟通》台灣與歐洲命運相連？俄烏戰新啟發 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkItMnVGU0c0QWRRMl9uYU5PNXJYcUpNRkNoYk9KbmQ5U0VUZkUwNHZGUW83VVVCNXR6U1dOb1RDY1NndEYzRzFEeHBzVEhPcWUtc2NFSVJrTjd2OHVj0gFkQVVfeXFMUHAwUG9GUkpqcVNmQnhHQWdyZ2dBZW84NXBiU0x4X2dzQ3FjTXJFaXVNTF9NOXhEckZaeE1IbXBsQlk5TWJzRDB6eHozWTJ1Z2FaZDN6b0hjUkRNVmxUcE82WU1xeg?oc=5",
-      "oneliner": "從俄烏戰爭的局勢來看，台灣跟歐洲的命運其實緊緊相連，有很多地方值得我們思考。",
+      "source": "自由時報",
+      "time": "09:30 更新",
+      "title": "黃金好慘又跌了！背後原因很現實",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5675276",
+      "oneliner": "黃金價格又摔下去啦！跌到兩個禮拜以來最低點。",
       "bullets": [
-        "俄烏開打後，國際局勢大洗牌，也讓台灣人重新看懂地緣政治。",
-        "歐洲面臨的威脅跟台灣很像，大家的防衛觀念跟安全體系都需要升級。",
-        "專家認為台灣不能只看自己，要從歐洲的慘痛經驗學到保命招數。"
+        "美元最近變得很強勢，對黃金造成不小壓力。",
+        "美國通膨壓不下來，大家猜又要升息了。",
+        "金價直接跌破短期支撐，創下兩週新低紀錄。"
       ]
     },
     {
-      "id": "n_9045737411484354459",
+      "id": "n_3594400243543127861",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:15 更新",
-      "title": "盧秀燕：卸任後為中華民國奉獻 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWTNORE56LTAyRjFfYlRoalZfeW9GZ2VGR3V0R0hMUFVXMWRQYy1weDBIS1RycFpsOV9Fc01lSTZhd3JST0FsWGx1YURkbUp1X2J6ZDlTVXB4Q3dKNFBmZFoyTllnNUpsMndqUmIyRUNRbjN5VTlNcDFYZUxnSVlrWWFxR1lzbkhQdGJQbjZBWXhwdTVQcmxRczJwU2UtYmFFaGJ1alpZNk5mT1FhOU9EZFpVUXdqaWV4OTdxQVAtSm5yTWgyWDVtQmVRWTFOdTFCS05NVjlzcUtrX2d5U1FDTHlwdkctMzJBNy1PTlpFalI?oc=5",
-      "oneliner": "盧秀燕表態卸任後要繼續為中華民國奉獻，藍營內部也開始討論2028總統提名時程。",
+      "source": "自由時報",
+      "time": "09:30 更新",
+      "title": "休旅車闖紅燈撞轎車  駕駛這理由警勸說",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5675267",
+      "oneliner": "休旅車紅燈闖大禍！駕駛竟然掰說看錯燈號。",
       "bullets": [
-        "台中市長盧秀燕鬆口談未來動向，強調卸任市長後會繼續貢獻國家。",
-        "國民黨團希望能在明年3月中旬前決定總統人選，動作相當積極。",
-        "黨中央則回應制度不能因人而設，一切還是要照規矩來走。"
+        "高雄鳳山發生休旅車撞上轎車的車禍意外。",
+        "肇事駕駛硬拗說以為下個路口變綠燈才闖的。",
+        "警方無奈提醒大路口號誌有秒差，開車看眼前。"
       ]
     },
     {
-      "id": "n_2615217391735752114",
+      "id": "n_6774891687724537049",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:15 更新",
-      "title": "陶晶瑩主持雙城論壇挨轟！沈玉琳力挺「主持是她的工作」：錢到位婚喪喜慶都接 | 蕭宥宸 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xNUtRQkFqbE4zUzdGbmhsbzFnNVBfZExYYmItdnQybmxHaXIzaktlQzFtX0JWMXJkRG1ndTY0QjNpUEJwVTZjT05vQXdBdw?oc=5",
-      "oneliner": "陶晶瑩去主持雙城論壇被罵翻，沈玉琳力挺說主持賺錢很正常，引發各界熱議。",
+      "source": "自由時報",
+      "time": "09:30 更新",
+      "title": "財富自由》長線潛力股",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5675275",
+      "oneliner": "想達成財富自由嗎？來看看精選的長線潛力股吧！",
       "bullets": [
-        "陶晶瑩接下雙城論壇的主持棒遭到網友砲轟，演藝圈好友沈玉琳則跳出來挺她。",
-        "沈玉琳認為主持本來就是工作，笑稱只要錢到位連婚喪喜慶都會接。",
-        "這場活動也掀起外界對兩岸交流以及藝人政治表態的各種正反討論。"
+        "自由時報推出全新的財富自由理財頻道。",
+        "提供最完整又好懂的各種證券財經資訊。",
+        "幫大家精選好上手又能抱很久的潛力股。"
       ]
     },
     {
-      "id": "n_7199635769561704270",
+      "id": "n_1299240454438410323",
       "cat": "tw",
-      "source": "Google焦點",
-      "time": "09:15 更新",
-      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "川習會談完達成合作共識，中方聲稱川普願意賣更多晶片給中國。",
+      "source": "自由時報",
+      "time": "09:30 更新",
+      "title": "川習晚宴竟談到黃仁勳！川普親揭習近平對他的「真實態度」",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5675210",
+      "oneliner": "川習會居然聊到黃仁勳？川普爆料兩人談話內容。",
       "bullets": [
-        "川普跟習近平在晚宴碰面，雙方達成要合作的共識，引起國際關注。",
-        "中國官方宣稱川普表態願意賣更多晶片給他們，但白宮還沒發布正式聲明。",
-        "專家提醒要小心看待陸媒的宣傳話術，背後可能藏有政治角力跟針對2028的盤算。"
+        "川普接受專訪透露跟習近平吃了三小時晚宴。",
+        "雙方談到AI晶片還有黃仁勳跟伊朗的問題。",
+        "美國考慮賣非頂規晶片給中國來交換條件。"
       ]
     }
   ]
