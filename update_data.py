@@ -40,7 +40,7 @@ def fetch_market():
            "otc": {"val": "0.00", "chg": "0.00", "pct": "0.00%"},
            "vol": "0億", "up_down": "0 / 0"}
     try:
-        twse_url = "https://" + "https://twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw|otc_o00.tw"
+        twse_url = "https://twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw|otc_o00.tw"
         r = requests.get(twse_url, timeout=8).json()
         for m in r.get("msgArray", []):
             z, y = float(m.get("z") or m.get("y") or 0), float(m.get("y") or 0)
@@ -88,7 +88,7 @@ def fetch_market():
 BAN_DEAL = ["Uber One", "pandapro", "蝦皮VIP", "付費會員", "訂閱制", "香菸", "紙菸", "電子煙"]
 
 def gnews_rss(q):
-    base = "https://" + "https://google.com"
+    base = "https://news."+"https://google.com"
     return base + requests.utils.quote(q) + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
 
 def fetch_deals():
@@ -112,7 +112,7 @@ def fetch_deals():
             orig = float(m.group(1)) if m else 0
             ratio = 0.6 if cat == "delivery" else 0.5
             bonus = 0.96 if "全聯" in store else (0.95 if cat == "cvs" else 1.0)
-            unit = round(orig * ratio * bonus, 1) if orig > 0 else 0
+            unit = round(orig * ratio, 1) if orig > 0 else 0; pay_unit = round(unit * bonus, 1) if bonus < 1.0 else 0
             is_atl = False
             key = hashlib.md5(title[:14].encode()).hexdigest()[:10]
             if unit > 0 and unit <= HIST.get(key, 99999):
@@ -120,15 +120,14 @@ def fetch_deals():
                 if unit < HIST.get(key, 99999):
                     send_tg(f"🏆 史低優惠警報：【{store}】{title}\n實算均價：${unit}")
                 HIST[key] = unit
-            elif "買一送一" in title or "半價" in title:
-                is_atl = True
+            
             tags = []
             if is_atl and cat != "freebie":
                 tags.append("🏆 史低")
             if "全聯" in store:
-                tags.append("全支付疊加4%")
+                tags.append("全支付再折4%")
             elif cat == "cvs":
-                tags.append("行動支付疊加5%")
+                tags.append("全盈+PAY/LINE Pay再折5%")
             elif cat == "delivery":
                 tags.append("含運6折內")
             elif cat == "free":
@@ -136,7 +135,7 @@ def fetch_deals():
             deals.append({
                 "id": key, "cat": cat, "store": store, "title": title,
                 "price": f"${unit} / 件" if unit > 0 else ("免費領取" if cat in ["free", "freebie"] else "5折起"),
-                "detail": f"原價 ${int(orig)} 折後疊加回饋" if orig > 0 else "免訂閱制・門市/活動優惠",
+                "detail": f"原價 ${int(orig)} 折後均價" + (f"｜搭支付約 ${pay_unit}" if pay_unit > 0 else "") if orig > 0 else "免訂閱制・門市/活動優惠",
                 "tags": tags, "is_atl": is_atl, "url": e.link if cat == "freebie" else ""
             })
     save_json("history_prices.json", HIST)
@@ -156,7 +155,7 @@ def pass_news_filter(title):
 
 def fetch_news():
     sources = [
-        ("tw", "https://" + "https://feedburner.com"),
+        ("tw", gnews_rss("台灣 財經 政策 新制")),
         ("tw", "https://" + "news.pts.org.tw/xml/newsfeed.xml"),
         ("intl", "https://" + "feeds.bbci.co.uk/zhongwen/trad/rss.xml"),
         ("yt", gnews_rss("財經 趨勢 深度解析 YouTube"))
@@ -191,7 +190,7 @@ def fetch_news():
             prompt = ("請將以下台灣與國際新聞轉為台灣日常白話文，禁止翻譯腔與金融八股。"
                       "嚴格回傳 JSON 陣列，每項格式為 {\"id\":\"...\",\"summary\":\"30字內白話結論\",\"points\":[\"重點1\",\"重點2\",\"重點3\"]}：\n"
                       + json.dumps([{"id": x["id"], "title": x["title"], "text": x["raw"]} for x in to_ai], ensure_ascii=False))
-            resp = client.models.generate_content(model="gemini-2.5-flash", contents=prompt)
+            resp = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt)
             txt = re.sub(r"^```json|```$", "", resp.text.strip()).strip()
             for item in json.loads(txt):
                 CACHE[item["id"]] = {"summary": item.get("summary", ""), "points": item.get("points", [])}
