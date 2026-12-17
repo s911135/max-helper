@@ -6,6 +6,15 @@ from google.genai import types
 MODELS = ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']
 BAN_WORDS = ['指定商品', '暢銷飲品', '特選飲品', '指定飲品', '精選商品', '部分商品']
 
+def _get_api_key(cfg):
+    if not isinstance(cfg, dict):
+        return ''
+    for k in ('gemini_api_key', 'api_key', 'gemini_key', 'GOOGLE_API_KEY'):
+        v = str(cfg.get(k, '')).strip()
+        if v:
+            return v
+    return os.environ.get('GEMINI_API_KEY', '').strip()
+
 def _http_get_json(url, timeout=12):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -92,14 +101,16 @@ def _extract_with_gemini(raw_list, api_key):
             if isinstance(data, list):
                 return data
         except Exception as e:
+            print('[DealAI Warn]', m, e)
             if '503' in str(e) and idx == len(MODELS) - 1:
                 time.sleep(4)
     return []
 
 def fetch_deals(history, cfg):
-    api_key = (cfg or {}).get('gemini_api_key', '').strip()
+    api_key = _get_api_key(cfg)
     gf = fetch_gamefree()
-    ai_deals = _extract_with_gemini(_collect_raw_deals(), api_key)
+    raw = _collect_raw_deals()
+    ai_deals = _extract_with_gemini(raw, api_key)
     valid_cats = {'px', 'cvs', 'free', 'delivery', 'local'}
     cleaned, seen = [], set()
     for d in ai_deals:
@@ -131,4 +142,5 @@ def fetch_deals(history, cfg):
                 is_low = True
                 history[tk] = val
         cleaned.append({'category': cat, 'store': store, 'title': title, 'unit_price': uprice, 'tip': tip or '依門市公告為準', 'tags': [cat], 'is_low': is_low})
+    print(f'[DealEngine] Key={bool(api_key)} Raw={len(raw)} AI={len(ai_deals)} Clean={len(cleaned)} GF={len(gf)}')
     return cleaned + gf
