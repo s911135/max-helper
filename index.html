@@ -53,8 +53,8 @@ body.lg .sr{width:100%;justify-content:space-between}
 .nc.read{background:var(--rd);opacity:.72}
 .ndet{margin-top:8px;padding-top:8px;border-top:1px dashed var(--bd);font-size:.88em;display:none}
 .nc.open .ndet{display:block}
-.aiw{display:flex;flex-direction:column;height:calc(100vh - 118px);min-height:440px}
-.aib{flex:1;overflow-y:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px;margin-bottom:8px}
+.aiw{display:flex;flex-direction:column;height:calc(100dvh - 108px);min-height:260px}.aitools{display:flex;gap:4px;margin-bottom:6px;flex-shrink:0}.aitools .bm{flex:1;padding:5px 2px;font-size:.72em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aib{flex:1;min-height:80px;overflow-y:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px;margin-bottom:6px;-webkit-overflow-scrolling:touch}.aisend{display:flex;gap:6px;flex-shrink:0;padding-bottom:env(safe-area-inset-bottom)}
 .msg{margin-bottom:10px;max-width:88%;padding:8px 11px;border-radius:10px;word-break:break-word}
 .msg.u{background:var(--pri);color:#FFF;margin-left:auto}
 .msg.a{background:var(--pb);color:var(--txt);margin-right:auto;white-space:pre-wrap}
@@ -123,7 +123,7 @@ body.lg .sr{width:100%;justify-content:space-between}
         <button class="bp" onclick="svCfg()">儲存本機設定</button>
       </div>
       <div id="cbox" class="aib"></div>
-      <div style="display:flex;gap:6px"><input id="cinp" class="inp" placeholder="輸入訊息..." onkeydown="if(event.keyCode===13)sndChat()"><button class="bp" onclick="sndChat()">發送</button></div>
+      <div class="aisend"><input id="cinp" class="inp" placeholder="輸入訊息..." onkeydown="if(event.keyCode===13)sndChat()"><button class="bp" onclick="sndChat()">發送</button></div>
     </div>
   </div>
 </div>
@@ -135,7 +135,7 @@ function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").
 function apThm(){var m=gLS("max_thm","auto"),dk=m==="dark"?true:m==="light"?false:((new Date().getHours()>=18||new Date().getHours()<6)||(window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches));document.body.className=document.body.className.replace(/\bdark\b/g,"").trim()+(dk?" dark":"")}
 function togThm(){sLS("max_thm",document.body.className.indexOf("dark")!==-1?"light":"dark");apThm()}
 function setFs(l){sLS("max_fs",l);document.documentElement.style.setProperty("--fs",["16px","19.2px","21.6px"][l]||"16px");document.body.className=document.body.className.replace(/\blg\b/g,"").trim()+(l>0?" lg":"");for(var i=0;i<3;i++)document.getElementById("f"+i).className="bm"+(i===l?" on":"");rDeals()}
-function chkAuth(){var r=gLS("max_role","");document.getElementById("lk").className=r?"lock hide":"lock";document.getElementById("t4").className=r==="admin"?"tab":"tab hide"}
+function chkAuth(){var r=gLS("max_role","");document.getElementById("lk").className=r?"lock hide":"lock";document.getElementById("t4").className=r==="admin"?"tab":"tab hide";if(r)swTab(TAB)}
 function login(){var v=(document.getElementById("pinp").value||"").trim(),ac=gLS("max_acode","9999");if(v===ac){sLS("max_role","admin");chkAuth()}else if(v==="8888"){sLS("max_role","guest");chkAuth()}else document.getElementById("lerr").innerText="通行碼錯誤"}
 function logout(){sLS("max_role","");if(TAB===4)swTab(1);chkAuth()}
 function swTab(n){TAB=n;for(var i=1;i<=4;i++){document.getElementById("t"+i).className="tab"+(i===n?" on":"")+(i===4&&gLS("max_role","")!=="admin"?" hide":"");document.getElementById("p"+i).className=i===n?"":"hide"}}
