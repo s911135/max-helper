@@ -287,36 +287,17 @@ window.renderTab2 = window.renderTab2 || function(data) {};
     drawNews();
   };
 })();
-
-    xhr.open('GET', 'data.json?t=' + Date.now(), true);
-    xhr.onreadystatechange = function() {
-      if (xhr.readyState === 4 && xhr.status === 200) {
-        try {
-          window.APP_DATA = JSON.parse(xhr.responseText);
-          if (window.APP_DATA.updated_at) qs('#updateTime').textContent = '更新 ' + window.APP_DATA.updated_at;
-          window.renderTab1(window.APP_DATA);
-          window.renderTab2(window.APP_DATA);
-          window.renderTab3(window.APP_DATA);
-        } catch (e) { qs('#updateTime').textContent = '資料格式異常'; }
-      }
-    };
-    xhr.send();
-  }
-
-  function unlock(role) {
-    qs('#authOverlay').style.display = 'none';
-    qs('#navAiBtn').style.display = (role === 'admin') ? 'block' : 'none';
-    loadData();
-  }
-  function login() {
-    var v = (qs('#passInput').value || '').replace(/^\s+|\s+$/g, '');
-    if (v === '9999' || v === '8888') { var r = (v === '9999') ? 'admin' : 'guest'; localStorage.setItem(KEY_ROLE, r); unlock(r); }
-    else qs('#authErr').textContent = '通行碼錯誤，請重新輸入';
-  }
-  qs('#passBtn').addEventListener('click', login);
-  qs('#passInput').addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.keyCode === 13) login(); });
-  var sr = localStorage.getItem(KEY_ROLE);
-  if (sr === 'admin' || sr === 'guest') unlock(sr); else qs('#authOverlay').style.display = 'flex';
+  function applyTheme(d){document.body.classList[d?'add':'remove']('dark-mode');qs('#themeBtn').textContent=d?'🌙':'☀️';}
+  var st=localStorage.getItem(KEY_THEME);if(st==='dark'||st==='light')applyTheme(st==='dark');else{var m=new Date().getHours()*60+new Date().getMinutes();applyTheme(m>=1110||m<360);}
+  qs('#themeBtn').addEventListener('click',function(){var n=!document.body.classList.contains('dark-mode');localStorage.setItem(KEY_THEME,n?'dark':'light');applyTheme(n);});
+  function applyFont(sz){var h=document.documentElement;h.classList.remove('font-large','font-xlarge');if(sz==='large')h.classList.add('font-large');if(sz==='xlarge')h.classList.add('font-xlarge');var fb=qsa('.font-btn');for(var i=0;i<fb.length;i++)fb[i].classList[fb[i].getAttribute('data-size')===sz?'add':'remove']('active');localStorage.setItem(KEY_FONT,sz);}
+  applyFont(localStorage.getItem(KEY_FONT)||'normal');var fBtns=qsa('.font-btn');for(var f=0;f<fBtns.length;f++)fBtns[f].addEventListener('click',function(){applyFont(this.getAttribute('data-size'));});
+  var navs=qsa('.nav-item');for(var n=0;n<navs.length;n++)navs[n].addEventListener('click',function(){var tid=this.getAttribute('data-tab');for(var k=0;k<navs.length;k++)navs[k].classList.remove('active');this.classList.add('active');var secs=qsa('.tab-section');for(var j=0;j<secs.length;j++)secs[j].classList.remove('active');qs('#tab-'+tid).classList.add('active');document.body.classList[tid==='4'?'add':'remove']('mode-b');if(tid!=='4')document.body.style.height='';});
+  function loadData(){var xhr=new XMLHttpRequest();xhr.open('GET','data.json?t='+Date.now(),true);xhr.onreadystatechange=function(){if(xhr.readyState===4&&xhr.status===200){try{window.APP_DATA=JSON.parse(xhr.responseText);if(window.APP_DATA.updated_at)qs('#updateTime').textContent='更新 '+window.APP_DATA.updated_at;window.renderTab1(window.APP_DATA);window.renderTab2(window.APP_DATA);window.renderTab3(window.APP_DATA);}catch(e){qs('#updateTime').textContent='資料格式異常';}}};xhr.send();}
+  function unlock(r){qs('#authOverlay').style.display='none';qs('#navAiBtn').style.display=(r==='admin')?'block':'none';loadData();}
+  function login(){var v=(qs('#passInput').value||'').replace(/^\s+|\s+$/g,'');if(v==='9999'||v==='8888'){var r=(v==='9999')?'admin':'guest';localStorage.setItem(KEY_ROLE,r);unlock(r);}else qs('#authErr').textContent='通行碼錯誤，請重新輸入';}
+  qs('#passBtn').addEventListener('click',login);qs('#passInput').addEventListener('keydown',function(e){if(e.key==='Enter'||e.keyCode===13)login();});
+  var sr=localStorage.getItem(KEY_ROLE);if(sr==='admin'||sr==='guest')unlock(sr);else qs('#authOverlay').style.display='flex';
 })();
 </script>
 </body>
