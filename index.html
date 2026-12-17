@@ -55,30 +55,21 @@ body.dark-mode .font-btn.active { background: #3B82F6; border-color: #3B82F6; }
   font-size: 0.85rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap; flex-shrink: 0;
 }
 .pill-btn.active { background: var(--bg-pill-active); color: #FFF; }
-.news-meta-bar {
-  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;
-  font-size: 0.76rem; color: var(--text-muted); margin-bottom: 10px; padding: 0 2px;
-}
-.unread-badge { background: var(--bg-pill-active); color: #FFF; padding: 2px 8px; border-radius: 999px; font-weight: 700; }
+
+
 .grid-auto { display: grid; grid-template-columns: 1fr; gap: 10px; }
 @media (min-width: 600px) { .grid-auto { grid-template-columns: repeat(2, 1fr); } }
 html.font-large .grid-auto, html.font-xlarge .grid-auto { grid-template-columns: 1fr !important; }
-.news-card {
-  background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px;
-  padding: 12px 14px; box-shadow: var(--shadow); cursor: pointer; transition: opacity 0.2s;
-}
+
 .news-card.is-read { opacity: 0.58; }
-.news-head { display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; margin-bottom: 5px; }
-.news-cat-tag { color: var(--text-brand); font-weight: 700; }
-.news-time { color: var(--text-muted); }
-.news-title { font-size: 0.96rem; font-weight: 700; color: var(--text-main); line-height: 1.4; }
-.news-drawer {
-  display: none; margin-top: 10px; padding: 10px 12px; border-radius: 8px;
-  background: var(--bg-drawer); border: 1px solid var(--border-color); font-size: 0.85rem;
-}
-.news-card.open .news-drawer { display: block; }
-.news-summary { font-weight: 700; color: var(--text-brand); margin-bottom: 6px; line-height: 1.45; }
-.news-points { margin: 0; padding-left: 18px; color: var(--text-sub); }
+
+
+
+
+
+.news-card.open 
+
+
 .news-points li { margin-bottom: 4px; }
 .tab-section { display: none; }
 .tab-section.active { display: block; }
@@ -102,6 +93,19 @@ html.font-large .grid-auto, html.font-xlarge .grid-auto { grid-template-columns:
 .auth-input { width: 100%; padding: 10px 12px; font-size: 1rem; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 12px; text-align: center; background: var(--bg-page); color: var(--text-main); }
 .auth-submit { width: 100%; padding: 10px; font-size: 0.95rem; font-weight: 700; border: none; border-radius: 8px; background: #1A73E8; color: #FFF; cursor: pointer; }
 .auth-err { color: #E53E3E; font-size: 0.8rem; margin-top: 8px; min-height: 1.2em; }
+.news-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; font-size:0.8em; color:var(--sub); }
+.unread-badge { background:var(--accent); color:#FFF; padding:2px 9px; border-radius:999px; font-weight:600; font-size:0.85em; }
+.news-card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; cursor:pointer; transition:opacity .25s ease, border-color .2s ease; align-self:start; }
+.news-card.is-read { opacity:0.52; }
+.news-meta { display:flex; justify-content:space-between; align-items:center; font-size:0.78em; color:var(--sub); margin-bottom:5px; }
+.news-cat { font-weight:700; color:var(--accent); }
+.news-status { font-size:0.9em; padding:1px 6px; border-radius:4px; background:var(--bg); }
+.news-title { font-weight:600; line-height:1.45; }
+.news-drawer { max-height:0; opacity:0; overflow:hidden; transition:max-height .32s ease, opacity .25s ease, margin-top .25s ease; }
+.news-card.open .news-drawer { max-height:520px; opacity:1; margin-top:10px; padding-top:10px; border-top:1px dashed var(--border); }
+.news-summary { font-weight:600; color:var(--accent); margin-bottom:6px; font-size:0.92em; line-height:1.45; }
+.news-points { padding-left:18px; font-size:0.88em; color:var(--text); }
+.news-points li { margin-bottom:4px; }
 </style>
 </head>
 <body>
@@ -132,19 +136,17 @@ html.font-large .grid-auto, html.font-xlarge .grid-auto { grid-template-columns:
 <section id="tab-2" class="tab-section"><div class="container" style="padding-top:12px;"><div class="empty-box">市場觀察容器就緒</div></div></section>
 
 <section id="tab-3" class="tab-section">
-  <div class="filter-bar" id="newsFilters">
-    <button type="button" class="pill-btn active" data-ncat="all">全部</button>
-    <button type="button" class="pill-btn" data-ncat="tw">台灣要聞</button>
-    <button type="button" class="pill-btn" data-ncat="intl">國際快譯</button>
-    <button type="button" class="pill-btn" data-ncat="yt">影音精華報</button>
+  <div id="newsFilters" class="pills">
+    <button type="button" class="pill active" data-ncat="all">全部</button>
+    <button type="button" class="pill" data-ncat="tw">台灣要聞</button>
+    <button type="button" class="pill" data-ncat="intl">國際快譯</button>
+    <button type="button" class="pill" data-ncat="yt">影音精華報</button>
   </div>
-  <div class="container">
-    <div class="news-meta-bar">
-      <span>72H 未讀保留池・已讀跨日自動清除</span>
-      <span id="newsUnreadBadge" class="unread-badge">未讀 0 則</span>
-    </div>
-    <div id="newsGrid" class="grid-auto"></div>
+  <div class="news-bar">
+    <span>72H 未讀保留池・已讀跨日自動清除</span>
+    <span id="newsUnreadBadge" class="unread-badge">未讀 0 則</span>
   </div>
+  <div id="newsGrid" class="grid-auto"></div>
 </section>
 
 <section id="tab-4" class="tab-section"><div class="container" style="padding-top:12px;"><div class="empty-box">私人助手容器就緒</div></div></section>
@@ -184,108 +186,108 @@ window.renderTab2 = window.renderTab2 || function(data) {};
     try { localStorage.setItem(KEY_READ, JSON.stringify(m)); } catch (e) {}
   }
 
-  window.renderTab3 = function(data) {
-    var list = (data && data.news) ? data.news : [];
-    var grid = qs('#newsGrid'), badge = qs('#nlewsUnreadBadge') || qs('#n1unread') || qs('#newsUnreadBadge');
+  (function() {
+  var currentNcat = 'all';
+  var cachedNews = [];
+  var CAT_MAP = { tw: '台灣要聞', intl: '國際快譯', yt: '影音精華報' };
+
+  function escHtml(s) {
+    return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function getReadMap() {
+    var raw = {};
+    try { raw = JSON.parse(localStorage.getItem(KEY_READ) || '{}'); } catch (e) { raw = {}; }
+    var today = todayStr();
+    var clean = {};
+    var changed = false;
+    for (var k in raw) {
+      if (raw.hasOwnProperty(k)) {
+        if (raw[k] === today) { clean[k] = today; } else { changed = true; }
+      }
+    }
+    if (changed) { try { localStorage.setItem(KEY_READ, JSON.stringify(clean)); } catch (e) {} }
+    return clean;
+  }
+  function drawNews() {
+    var grid = document.getElementById('newsGrid');
+    var badge = document.getElementById('newsUnreadBadge');
     if (!grid) return;
-    var readMap = getReadMap(), today = todayStr(), nowSec = Date.now() / 1000;
-    var catLabel = { tw: '\u53f0\u7634\u8981\u815e', intl: '\u570b\u969b\u5feb\u8b6f', yt: '\u5f71\u97f3\u7ebf\u87ef\u5831' };
-    var unread = [], readToday = [], totalUnread = 0;
-    for (var i = 0; i < list.length; i++) {
-      var n = list[i], nid = n.id || ('n'_ + i), readDay = readMap[nid];
-      if (readDay && readDay !== today) continue;
-      if (!readDay && n.ts && (nowSec - Number(n.ts)) > 259200) continue;
-      if (!readDay && !openNewsMap[nid]) totalUnread++;
-      if (currentNewsCat !== 'all' && n.cat !== currentNewsCat) continue;
-      if (readDay === today && !openNewsMap[nid]) readToday.push(n); else unread.push(n);
+    var readMap = getReadMap();
+    var nowSec = Math.floor(new Date().getTime() / 1000);
+    var cutoff = nowSec - 259200;
+    var unread = [], readList = [], unreadTotal = 0;
+
+    for (var i = 0; i < cachedNews.length; i++) {
+      var item = cachedNews[i];
+      if (!item || !item.id || (item.ts && item.ts < cutoff)) continue;
+      var isRead = !!readMap[item.id];
+      if (!isRead) unreadTotal++;
+      if (currentNcat !== 'all' && item.cat !== CAT_MAP[currentNcat]) continue;
+      if (isRead) { readList.push(item); } else { unread.push(item); }
     }
-    if (badge) badge.textContent = '\u672a\u8b80 ' + totalUnread + ' \u5247';
-    var merged = unread.concat(readToday);
-    if (merged.length === 0) { grid.innerHTML = '<div class="empty-box" style="grid-column:1/-1;">\u76ee\u524d\u6b64\u5206\u985e\u7121\u672a\u8b80\u8981\u815e</div>'; return; }
-    var html = '';
-    for (var j = 0; j < merged.length; j++) {
-      var item = merged[j], id = item.id || ('n_' + j), isOpen = !!openNewsMap[id], isRead = (readMap[id] === today) || isOpen;
-      var cls = 'news-card' + (isRead ? ' is-read' : '') + (isOpen ? ' open' : ''), pts = item.points || [];
-      html += '<article class="' + cls + '" data-nid="' + esc(id) + '"><div class="news-head"><span class="news-cat-tag">' + esc(catLabel[item.cat] || '\u8981\u815e') + '</span><span class="news-time">' + (isRead ? '[\u5ef2\u8b80] ' : '') + esc(item.time || '') + '</span></div><div class="news-title">' + esc(item.title || '') + '</div><div class="news-drawer"><div class="news-summary">' + esc(item.summary || item.title || '') + '</div>';
-      if (pts.length > 0) { html += '<ul class="news-points">'; for (var p = 0; p < pts.length; p++) html += '<li>' + esc(pts[p]) + '</li>'; html += '</ul>'; }
-      html += '</div></article>';
+    if (badge) badge.textContent = '未讀 ' + unreadTotal + ' 則';
+    var list = unread.concat(readList);
+    if (!list.length) {
+      grid.innerHTML = '<div class="news-card">目前無符合條件的 72 小時內要聞</div>';
+      return;
     }
-    grid.innerHTML = html;
-    var cards = grid.querySelectorAll('.news-card');
+    var html = [];
+    for (var j = 0; j < list.length; j++) {
+      var n = list[j];
+      var rFlag = !!readMap[n.id];
+      var pts = n.points || [];
+      var liHtml = '';
+      for (var p = 0; p < pts.length; p++) { liHtml += '<li>' + escHtml(pts[p]) + '</li>'; }
+      html.push(
+        '<div class="news-card' + (rFlag ? ' is-read' : '') + '" data-nid="' + escHtml(n.id) + '">' +
+          '<div class="news-meta"><span class="news-cat">' + escHtml(n.cat) + '</span><span>' + escHtml(n.time) + ' <b class="news-status">' + (rFlag ? '已讀' : '未讀') + '</b></span></div>' +
+          '<div class="news-title">' + escHtml(n.title) + '</div>' +
+          '<div class="news-drawer"><div class="news-summary">' + escHtml(n.summary) + '</div><ul class="news-points">' + liHtml + '</ul></div>' +
+        '</div>'
+      );
+    }
+    grid.innerHTML = html.join('');
+    var cards = grid.getElementsByClassName('news-card');
     for (var c = 0; c < cards.length; c++) {
-      cards[c].addEventListener('click', function() {
-        var el = this, cid = el.getAttribute('data-nid'), rm = getReadMap();
-        if (!openNewsMap[cid]) {
-          openNewsMap[cid] = true;
-          if (!rm[cid]) { rm[cid] = todayStr(); setReadMap(rm); }
-          el.classList.add('open'); el.classList.add('is-read');
-          var tm = el.querySelector('.news-time');
-          if (tm && tm.textContent.indexOf('\u5ef2\u8b80') === -1) tm.textContent = '[\u5ef2\u8b80] ' + tm.textContent;
-          var un = 0, cur = getReadMap(), ns = Date.now() / 1000;
-          for (var x = 0; x < list.length; x++) { var xi = list[x], xid = xi.id || ('n'_ + x); if (!cur[xid] && !(xi.ts && (ns - Number(xi.ts)) > 259200)) un++; }
-          if (badge) badge.textContent = '\u672a\u8b80 ' + un + ' \u5247';
-        } else {
-          delete openNewsMap[cid];
-          if (!rm[cid]) { rm[cid] = todayStr(); setReadMap(rm); }
-          el.classList.remove('open');
-          setTimeout(function() { window.renderTab3(window.APP_DATA) }, 340);
+      cards[c].onclick = function() {
+        var nid = this.getAttribute('data-nid');
+        if (!nid) return;
+        if (this.className.indexOf('open') === -1) { this.className += ' open'; }
+        else { this.className = this.className.replace(/\s*\bopen\b/g, ''); }
+        if (this.className.indexOf('is-read') === -1) {
+          this.className += ' is-read';
+          var st = this.getElementsByClassName('news-status')[0];
+          if (st) st.textContent = '已讀';
+          var rm = getReadMap();
+          rm[nid] = todayStr();
+          try { localStorage.setItem(KEY_READ, JSON.stringify(rm)); } catch (e) {}
+          var b = document.getElementById('newsUnreadBadge');
+          if (b) {
+            var cur = parseInt((b.textContent || '').replace(/\D/g, ''), 10) || 0;
+            if (cur > 0) b.textContent = '未讀 ' + (cur - 1) + ' 則';
+          }
         }
-      });
+      };
     }
+  }
+  var fBox = document.getElementById('newsFilters');
+  if (fBox) {
+    var btns = fBox.getElementsByTagName('button');
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].onclick = function() {
+        for (var k = 0; k < btns.length; k++) { btns[k].className = btns[k].className.replace(/\s*\bactive\b/g, ''); }
+        this.className += ' active';
+        currentNcat = this.getAttribute('data-ncat') || 'all';
+        drawNews();
+      };
+    }
+  }
+  window.renderTab3 = function(data) {
+    cachedNews = (data && data.news) ? data.news : [];
+    drawNews();
   };
+})();
 
-  var nPills = qsa('#newsFilters .pill-btn');
-  for (var np = 0; np < nPills.length; np++) {
-    nPills[np].addEventListener('click', function() {
-      for (var k = 0; k < nPills.length; k++) nPills[k].classList.remove('active');
-      this.classList.add('active');
-      currentNewsCat = this.getAttribute('data-ncat');
-      window.renderTab3(window.APP_DATA);
-    });
-  }
-
-  function applyTheme(isDark) {
-    document.body.classList[isDark ? 'add' : 'remove']('dark-mode');
-    qs('#themeBtn').textContent = isDark ? '🌙' : '☀️';
-  }
-  var savedTheme = localStorage.getItem(KEY_THEME);
-  if (savedTheme === 'dark' || savedTheme === 'light') applyTheme(savedTheme === 'dark');
-  else { var mins = new Date().getHours() * 60 + new Date().getMinutes(); applyTheme(mins >= 1110 || mins < 360); }
-  qs('#themeBtn').addEventListener('click', function() {
-    var next = !document.body.classList.contains('dark-mode');
-    localStorage.setItem(KEY_THEME, next ? 'dark' : 'light');
-    applyTheme(next);
-  });
-
-  function applyFont(sz) {
-    var h = document.documentElement;
-    h.classList.remove('font-large', 'font-xlarge');
-    if (sz === 'large') h.classList.add('font-large');
-    if (sz === 'xlarge') h.classList.add('font-xlarge');
-    var fb = qsa('.font-btn');
-    for (var i = 0; i < fb.length; i++) fb[i].classList[fb[i].getAttribute('data-size') === sz ? 'add' : 'remove']('active');
-    localStorage.setItem(KEY_FONT, sz);
-  }
-  applyFont(localStorage.getItem(KEY_FONT) || 'normal');
-  var fBtns = qsa('.font-btn');
-  for (var f = 0; f < fBtns.length; f++) fBtns[f].addEventListener('click', function() { applyFont(this.getAttribute('data-size')); });
-
-  var navs = qsa('.nav-item');
-  for (var n = 0; n < navs.length; n++) {
-    navs[n].addEventListener('click', function() {
-      var tid = this.getAttribute('data-tab');
-      for (var k = 0; k < navs.length; k++) navs[k].classList.remove('active');
-      this.classList.add('active');
-      var secs = qsa('.tab-section');
-      for (var s = 0; s < secs.length; s++) secs[s].classList.remove('active');
-      qs('#tab-' + tid).classList.add('active');
-      document.body.classList[tid === '4' ? 'add' : 'remove']('mode-b');
-      if (tid !== '4') document.body.style.height = '';
-    });
-  }
-
-  function loadData() {
-    var xhr = new XMLHttpRequest();
     xhr.open('GET', 'data.json?t=' + Date.now(), true);
     xhr.onreadystatechange = function() {
       if (xhr.readyState === 4 && xhr.status === 200) {
