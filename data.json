@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 16:33",
+  "updated_at": "2026/12/17 16:39",
   "indices": {
     "tse": {
       "val": "38,267.23",
@@ -17,12 +17,26 @@
   "stocks": [],
   "deals": [
     {
+      "id": "c34c6b1493",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "奶蓋雪糕買一送一",
+      "price": "$20 / 支",
+      "detail": "🏆 史低｜原價 $40 折後均價｜全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "🏆 史低",
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": true,
+      "url": ""
+    },
+    {
       "id": "b30aafd176",
       "cat": "cvs",
       "store": "全家",
       "title": "拿鐵買一送一",
       "price": "5折起",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -35,7 +49,20 @@
       "store": "美廉社",
       "title": "大罐洗碗精",
       "price": "$34 / 件",
-      "detail": "原價 $68｜史低 $34.0",
+      "detail": "原價 $68 折後均價｜全盈+PAY/LINE Pay再折5%",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "9912b4367b",
+      "cat": "cvs",
+      "store": "7-11",
+      "title": "咖啡買一送一",
+      "price": "5折起",
+      "detail": "活動折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -48,7 +75,7 @@
       "store": "萊爾富",
       "title": "咖啡第2杯5元",
       "price": "$48 / 杯",
-      "detail": "原價 $90｜史低 $33.0",
+      "detail": "原價 $90 折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -61,7 +88,7 @@
       "store": "7-11",
       "title": "美式拿鐵買一送一",
       "price": "5折起",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -74,7 +101,7 @@
       "store": "全家",
       "title": "茶葉蛋+咖啡",
       "price": "$39 / 餐",
-      "detail": "史低 $19.0",
+      "detail": "活動折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -87,7 +114,7 @@
       "store": "全家",
       "title": "霜淇淋買一送一",
       "price": "$29 / 支",
-      "detail": "原價 $58｜史低 $28.0",
+      "detail": "原價 $58 折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -100,7 +127,7 @@
       "store": "全家",
       "title": "UCC咖啡牛乳霜淇淋",
       "price": "$29 / 支",
-      "detail": "原價 $58｜史低 $29.0",
+      "detail": "原價 $58 折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -113,7 +140,7 @@
       "store": "全家",
       "title": "冰品",
       "price": "5折起",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -126,20 +153,7 @@
       "store": "全家",
       "title": "美式、拿鐵咖啡",
       "price": "5折起",
-      "detail": "免訂閱制・門市/活動優惠",
-      "tags": [
-        "全盈+PAY/LINE Pay再折5%"
-      ],
-      "is_atl": false,
-      "url": ""
-    },
-    {
-      "id": "c34c6b1493",
-      "cat": "cvs",
-      "store": "全家",
-      "title": "奶蓋雪糕買一送一",
-      "price": "$20 / 支",
-      "detail": "原價 $40｜史低 $20.0",
+      "detail": "活動折後均價｜全盈+PAY/LINE Pay再折5%",
       "tags": [
         "全盈+PAY/LINE Pay再折5%"
       ],
@@ -152,10 +166,10 @@
       "store": "限免情報",
       "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Epic Games 等五大平台限免遊戲",
       "price": "限時免費",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜免訂閱制",
       "tags": [],
       "is_atl": false,
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TWl9vN0pPS0RuUkhFRVdUamZWR0ZyV1BiM1JDeHFEVmdNdEZJQjhnRXk4NEZES28wbWJYTzNmaldvdnZLU1NoRkc3U2dqQm0xN3c?oc=5"
+      "url": "https://steampowered.com"
     },
     {
       "id": "1884a320f0",
@@ -163,10 +177,10 @@
       "store": "限免情報",
       "title": "Epic Games聖誕倒數限免活動回來了！本周《奇物齋》排除台灣 安卓可免費領手遊",
       "price": "限時免費",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜免訂閱制",
       "tags": [],
       "is_atl": false,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXgyNlVJdkl2OFhHSnBidHpVNktTdDhBUG10VzVlSjdwWERPRGRHeERRdUxDbUVSOFUyT19wSDU4WTlHUWVkRlU4X3ZLLU5kS19Dd3EySl9jeURNQUwtYUd1aTZTR0tQc0YycDVEVjNQWUl6R3FFcUNPU01SdVd4emt4eEtfZWdPR201OTF4cVZNdHhtZ1Z6MFM3WHZla0dqRXdubTZCQVdVdzVwbm82ZGx1eUJ4c2t5dVE?oc=5"
+      "url": "https://epicgames.com"
     },
     {
       "id": "faff212af7",
@@ -174,10 +188,10 @@
       "store": "限免情報",
       "title": "Steam/Epic 限免《又一個僵屍塔防 HD》《暗夜同行》等 8 款遊戲限時免費領取遊玩",
       "price": "限時免費",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜免訂閱制",
       "tags": [],
       "is_atl": false,
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xZVFWU19pTWtLRGhBMDkzTHZXZUs3MUQtWlpXaUFSMk1rRThiclNOYXE3V3hTcFJCNzFHcEJUZGZLaENWUDhQTlZGc0bSAVJBVV95cUxOZi1DU1lpM3VyQWRxTEdnS3ZOQWxBbUVlRTRKRnhQcXBDS09LOVZMVGgzZ2Jaek9PVHRRM1FjS2R0dDhsaE54U0xqRWdhWUtpenlR?oc=5"
+      "url": "https://steampowered.com"
     },
     {
       "id": "eda4afbe69",
@@ -185,10 +199,10 @@
       "store": "限免情報",
       "title": "5月Steam限時免費永久遊戲總整理！隨時更新當月必拿神作遊戲",
       "price": "限時免費",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜免訂閱制",
       "tags": [],
       "is_atl": false,
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EVGhoekZVRVY0Y1liS19xUG9MVUZyZHpZSGU0c05vWkxaU0hUNWVYXzNibEFHOHEwbnBiTVlqY2tCWVlaaTVnVnZJUmY5bnFyWmRPZTMxLUlLdw?oc=5"
+      "url": "https://steampowered.com"
     },
     {
       "id": "faff212af7",
@@ -196,10 +210,10 @@
       "store": "限免情報",
       "title": "Steam/Epic 限免《Radiant Exodus》《斯凱爾儀式》等 2 款好評射擊遊戲免費領",
       "price": "限時免費",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜免訂閱制",
       "tags": [],
       "is_atl": false,
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iZWpMU2JNQzFqWlRFU2JWYTZYNlZCcTkyMWFjX3p0WklBOVJ2RU94RGtSeGFTME1nSzhnT19Cb1lzNHpNbzJKTi10bnfSAVJBVV95cUxNOUQzNmhuczZKaGFNX2R5Mk5aMWpyT29DOVMta2gxajZySjA5TGhSX3lQNnVPSmxCSU41M1F1eFFrQXF0U1VrakdOT09uWVdFTzNB?oc=5"
+      "url": "https://steampowered.com"
     },
     {
       "id": "2d458bd0f5",
@@ -207,10 +221,10 @@
       "store": "限免情報",
       "title": "《Sorry We’re Closed》Epic限免下載！霓虹復古生存恐怖遊戲免費領",
       "price": "限時免費",
-      "detail": "免訂閱制・門市/活動優惠",
+      "detail": "活動折後均價｜免訂閱制",
       "tags": [],
       "is_atl": false,
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TMHpUck1PdllyN1RnS1ExUUxXQ0U0S2EwbDJfMXVfZWRJSlBhSlZBM0pUTlZ2Qy1FaFpJV0p2T21MTEJ5ZTFIc3haVUZ3em1KSGhudGRzUTRvX3VS?oc=5"
+      "url": "https://epicgames.com"
     }
   ],
   "news": [

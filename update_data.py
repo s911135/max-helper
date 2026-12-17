@@ -121,7 +121,7 @@ def fetch_market_low(kw, ref_u):
             t = requests.get(u, headers=hdr, timeout=5).text
             for m in re.findall(r'(?:"price"|data-price)\s*[:=]\s*["\']?(\d+(?:\.\d+)?)', t):
                 v = float(m)
-                if ref_u * 0.45 <= v <= ref_u * 2.5:
+                if ref_u * 0.55 <= v <= ref_u * 1.35:
                     ps.append(v)
         except Exception:
             pass
@@ -130,7 +130,7 @@ def fetch_market_low(kw, ref_u):
         for e in feed.entries[:4]:
             for m in re.findall(r"(\d{2,4})\s*元", e.title):
                 v = float(m)
-                if ref_u * 0.45 <= v <= ref_u * 2.5:
+                if ref_u * 0.55 <= v <= ref_u * 1.35:
                     ps.append(v)
     except Exception:
         pass
@@ -192,7 +192,7 @@ def fetch_deals(client):
             if cat not in ["free", "freebie"] and not any(k in title for k in ["買一送一", "買1送1", "5折", "半價", "6折", "優惠碼"]):
                 continue
             rid = hashlib.md5(title.encode()).hexdigest()[:12]
-            raw_lines.append({"id": rid, "cat": cat, "store": store, "title": title, "url": e.link if cat == "freebie" else ""})
+            raw_lines.append({"id": rid, "cat": cat, "store": store, "title": title, "url": ("https://steampowered.com" if "steam" in title.lower() else ("https://epicgames.com" if "epic" in title.lower() else ("https://apple.com" if "ios" in title.lower() or "app" in title.lower() else e.link))) if cat == "freebie" else ""})
     need_ai = [r for r in raw_lines if r["id"] not in DEAL_CACHE and r["cat"] != "freebie"][:18]
     if need_ai and client:
         try:
@@ -229,7 +229,7 @@ def fetch_deals(client):
         if isinstance(ai, dict) and ai.get("title"):
             st = ai.get("store") or r["store"]
             city = (ai.get("city") or "").strip() or detect_city(r["title"] + st)
-            cat = "local" if city else ("cvs" if st in ["7-11", "全家", "萊爾富", "OK超商"] else ("px" if "全聯" in st else r["cat"]))
+            cat = "local" if city else ("cvs" if any(x in st for x in ["7-11","全家","萊爾富","OK","美廉社","超商"]) else ("px" if any(x in st for x in ["全聯","家樂福","大潤發","愛買","好市多","賣場","超市"]) else r["cat"]))
             candidates.append({
                 "cat": cat, "city": city, "store": st, "title": ai["title"],
                 "orig": float(ai.get("orig") or 0), "unit": float(ai.get("unit") or 0),
@@ -272,10 +272,9 @@ def fetch_deals(client):
             tags.append("$0免任務")
 
         price_str = f"${unit:g} / {c['unit_name'] or '件'}" if unit > 0 else ("$0 免費領" if cat == "free" else ("限時免費" if cat == "freebie" else "5折起"))
-        det_parts = [f"原價 ${int(orig)}"] if orig > 0 else []
-        if hist_note:
-            det_parts.append(hist_note)
-        detail_str = "｜".join(det_parts) if det_parts else "免訂閱制・門市/活動優惠"
+        tip_txt = c["pay_tip"] or ("全支付再折4%" if cat=="px" else ("全盈+PAY/LINE Pay再折5%" if cat=="cvs" else ("外送卡再折5%" if cat=="delivery" else "免訂閱制")))
+        base_txt = f"原價 ${int(orig)} 折後均價" if orig > 0 else "活動折後均價"
+        detail_str = ("🏆 史低｜" if is_atl else "") + f"{base_txt}｜{tip_txt}"
 
         deals.append({
             "id": key, "cat": cat, "store": disp_store, "title": t,
