@@ -11,8 +11,8 @@ RSS_QUERIES = [
     ('cvs', '7-11 OR 全家 OR 星巴克 OR 85度C 買一送一 OR 5折 OR 半價'),
     ('delivery', 'Uber Eats OR foodpanda 優惠碼 OR 折扣 OR 買一送一'),
     ('free', '免費領 OR 0元 OR 免費兌換 優惠'),
-    ('gamefree', 'Steam OR Epic OR iOS 限免 OR 限時免費'),
-    ('local', '台中 OR 苗栗 OR 高雄 OR 台北 半價 OR 優惠券 OR 折抵')
+    ('local', '台中 OR 苗栗 OR 高雄 OR 台北 半價 OR 優惠券 OR 折抵'),
+    ('gamefree', 'iOS App Store 限免 OR 限時免費')
 ]
 
 def _load(p, d):
@@ -26,6 +26,13 @@ def _save(p, d):
     with open(p, 'w', encoding='utf-8') as f:
         json.dump(d, f, ensure_ascii=False, indent=2)
 
+def _get_json(url):
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        return json.loads(urllib.request.urlopen(req, timeout=12).read().decode('utf-8'))
+    except Exception:
+        return {}
+
 def _rss(q, limit=8):
     url = 'https://' + 'news.' + 'google.com' + '/rss/search?q=' + urllib.parse.quote(q) + '&hl=zh-TW&gl=TW&ceid=TW:zh-Hant'
     try:
@@ -33,6 +40,37 @@ def _rss(q, limit=8):
         return root.findall('.//item')[:limit]
     except Exception:
         return []
+
+def _fetch_official_stores():
+    out = []
+    epic_api = 'https://' + 'store-site-backend-static.' + 'ak.' + 'epicgames.com' + '/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW'
+    edata = _get_json(epic_api)
+    for el in edata.get('data', {}).get('Catalog', {}).get('searchStore', {}).get('elements', []):
+        tp = el.get('price', {}).get('totalPrice', {})
+        promos = (el.get('promotions') or {}).get('promotionalOffers') or []
+        if promos and tp.get('discountPrice') == 0 and tp.get('originalPrice', 0) > 0:
+            maps = (el.get('catalogNs') or {}).get('mappings') or []
+            slug = (maps[0].get('pageSlug') if maps else '') or el.get('productSlug') or el.get('urlSlug') or ''
+            if slug and '/' not in slug:
+                orig = int(tp.get('originalPrice', 0) / 100)
+                lnk = 'https://' + 'store.' + 'epicgames.com' + '/zh-Hant/p/' + slug
+                out.append({'category': 'gamefree', 'store': 'Epic Games', 'title': el.get('title', ''), 'unit_price': '$0 / 限時免費', 'tip': f'原價 NT${orig}｜點擊前往 Epic 官方商店免費領取', 'tags': ['Epic Games'], 'is_low': False, 'link': lnk})
+    steam_api = 'https://' + 'store.' + 'steampowered.com' + '/search/results/?query&maxprice=free&specials=1&json=1'
+    sdata = _get_json(steam_api)
+    for it in sdata.get('items', [])[:6]:
+        m = re.search(r'/apps/(\d+)/', it.get('logo', ''))
+        if m:
+            lnk = 'https://' + 'store.' + 'steampowered.com' + '/app/' + m.group(1)
+            out.append({'category': 'gamefree', 'store': 'Steam', 'title': it.get('name', ''), 'unit_price': '$0 / 限時免費', 'tip': 'Steam 官方限時免費保留｜點擊直達商店頁面', 'tags': ['Steam'], 'is_low': False, 'link': lnk})
+    return out
+def _resolve_ios_link(app_name):
+    api = 'https://' + 'itunes.' + 'apple.com' + '/search?term=' + urllib.parse.quote(app_name) + '&country=tw&entity=software&limit=1'
+    res = _get_json(api).get('results') or []
+    if res and res[0].get('price', 1) == 0:
+        url = res[0].get('trackViewUrl', '')
+        if 'apps.' + 'apple.com' in url:
+            return url
+    return ''
 
 def _tg(msg, cfg):
     tk, cid = cfg.get('tg_token', ''), cfg.get('tg_chat_id', '')
@@ -54,10 +92,10 @@ def _ai_clean_deals(items, api_key):
         return {}
     lines = [f'[{i}] 分類:{it["cat"]}｜標題:{it["raw"]}｜內文:{it["desc"]}' for i, it in enumerate(items)]
     prompt = (
-        '你是台灣精準省錢情報清洗專家。請逐筆檢視以下6大分類情報，【剔除】假半價(5折起)、抽獎、付費訂閱(Uber One/pandapro)或明確限外縣市(非台中)之外送，嚴禁生成「指定商品」等假字。'
-        '若是合輯文章但內文有明確單品優惠/限免遊戲，請直接萃取出該真實品名。'
-        '輸出 JSON 陣列，每筆含：id(整數)、valid(布林)、store(商家簡稱如全聯/家樂福/7-11/全家/星巴克/Uber Eats/Steam/Epic/iOS，local類僅寫純縣市簡稱如台中/苗栗)、'
-        'title(15字內純品名，勿重複商家名)、unit_price(依台灣常識原價實算之最小單位均價，如 $22.5 / 杯、$88 / 串、$0 / 份、$0 / 限時免費，禁把特價當原價再除2)、tip(20字內第4行攻略，外送僅寫優惠碼與門檻)。\n\n'
+        '你是台灣精準省錢情報清洗專家。請逐筆檢視以下情報，【剔除】假半價(5折起)、抽獎、付費訂閱(Uber One/pandapro)或明確限外縣市(非台中)之外送，嚴禁生成「指定商品」等假字。'
+        '若是gamefree(iOS限免)，title請僅填寫精準的「App英文或中文官方名稱」以便反查商店網址。'
+        '輸出 JSON 陣列，每筆含：id(整數)、valid(布林)、store(商家簡稱如全聯/7-11/星巴克/Uber Eats/iOS，local類僅寫純縣市簡稱如台中/苗栗)、'
+        'title(15字內純品名或App官方名)、unit_price(依常識原價實算之最小單位均價，如 $22.5 / 杯、$0 / 份、$0 / 限時免費)、tip(20字內第4行攻略，外送僅寫優惠碼與門檻)。\n\n'
         + '\n'.join(lines)
     )
     res = {}
@@ -81,7 +119,7 @@ def fetch_deals(history, cfg):
     now_ts = int(time.time())
     need_ai, seen = [], set()
     for cat, q in RSS_QUERIES:
-        cat_picked = 0
+        picked = 0
         for it in _rss(q, 8):
             raw = (it.findtext('title') or '').split(' - ')[0].strip()
             desc = re.sub(r'<[^>]+>', '', it.findtext('description') or '').strip()[:240]
@@ -91,16 +129,19 @@ def fetch_deals(history, cfg):
                 continue
             seen.add(raw)
             did = hashlib.md5((cat + '_' + raw).encode('utf-8')).hexdigest()[:12]
-            lnk = (it.findtext('link') or '').strip() if cat == 'gamefree' else ''
-            if did not in cache and cat_picked < 5:
-                need_ai.append({'id': did, 'cat': cat, 'raw': raw, 'desc': desc, 'link': lnk})
-                cat_picked += 1
+            if did not in cache and picked < 5:
+                need_ai.append({'id': did, 'cat': cat, 'raw': raw, 'desc': desc})
+                picked += 1
     ai_out = _ai_clean_deals(need_ai, cfg.get('gemini_api_key', ''))
     if ai_out:
         for i, it in enumerate(need_ai):
             obj = ai_out.get(i)
-            cache[it['id']] = {'valid': True, 'cat': it['cat'], 'link': it['link'], 'ts': now_ts, 'data': obj} if obj else {'valid': False, 'ts': now_ts}
-    deals = []
+            lnk = _resolve_ios_link(obj.get('title', '')) if (obj and it['cat'] == 'gamefree') else ''
+            if obj and (it['cat'] != 'gamefree' or lnk):
+                cache[it['id']] = {'valid': True, 'cat': it['cat'], 'link': lnk, 'ts': now_ts, 'data': obj}
+            else:
+                cache[it['id']] = {'valid': False, 'ts': now_ts}
+    deals = _fetch_official_stores()
     for k, v in list(cache.items()):
         if now_ts - v.get('ts', 0) > 172800:
             del cache[k]

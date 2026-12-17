@@ -1,24 +1,24 @@
 {
-  "updated_at": "12/18 01:48",
+  "updated_at": "12/18 01:52",
   "deals": [
     {
-      "category": "free",
-      "store": "珍煮丹",
-      "title": "復刻紅茶拿鐵",
-      "unit_price": "$25 / 杯",
-      "tip": "珍煮丹限時5天買一送一",
+      "category": "gamefree",
+      "store": "Steam",
+      "title": "World of Warships — Starter Pack: Ishizuchi",
+      "unit_price": "$0 / 限時免費",
+      "tip": "Steam 官方限時免費保留｜點擊直達商店頁面",
       "tags": [
-        "🏆 史低",
-        "珍煮丹"
+        "Steam"
       ],
-      "is_low": true
+      "is_low": false,
+      "link": "https://store.steampowered.com/app/844890"
     },
     {
       "category": "px",
       "store": "全聯",
       "title": "不倒翁拉麵",
       "unit_price": "$14 / 包",
-      "tip": "全聯雙12限時買一送一優惠",
+      "tip": "全聯門市單筆買一送一優惠",
       "tags": [
         "全聯"
       ],
@@ -26,12 +26,12 @@
     },
     {
       "category": "px",
-      "store": "全家",
-      "title": "半價餅乾",
-      "unit_price": "$15 / 包",
-      "tip": "全家限時5天特價優惠",
+      "store": "7-11",
+      "title": "指定商品",
+      "unit_price": "$0 / 件",
+      "tip": "7-11限時5天買一送一優惠",
       "tags": [
-        "全家"
+        "7-11"
       ],
       "is_low": false
     },
@@ -39,8 +39,8 @@
       "category": "cvs",
       "store": "星巴克",
       "title": "大杯飲料",
-      "unit_price": "$80 / 杯",
-      "tip": "週一限定好友分享日買一送一",
+      "unit_price": "$0 / 杯",
+      "tip": "星巴克好友分享日買一送一",
       "tags": [
         "星巴克"
       ],
@@ -50,8 +50,8 @@
       "category": "cvs",
       "store": "全家",
       "title": "美式咖啡",
-      "unit_price": "$22.5 / 杯",
-      "tip": "全家限時3天同品項買一送一",
+      "unit_price": "$0 / 杯",
+      "tip": "全家限時3天美式買一送一",
       "tags": [
         "全家"
       ],
@@ -59,49 +59,59 @@
     },
     {
       "category": "cvs",
-      "store": "85度C",
-      "title": "大杯咖啡",
-      "unit_price": "$45 / 杯",
-      "tip": "平安夜大杯咖啡第二杯30元",
-      "tags": [
-        "85度C"
-      ],
-      "is_low": false
-    },
-    {
-      "category": "cvs",
       "store": "星巴克",
-      "title": "太妃核果那堤",
-      "unit_price": "$75 / 杯",
-      "tip": "星巴克太妃核果那堤半價優惠",
+      "title": "咖啡飲品",
+      "unit_price": "$0 / 杯",
+      "tip": "星巴克限時1天買一送一",
       "tags": [
         "星巴克"
       ],
       "is_low": false
     },
     {
-      "category": "gamefree",
-      "store": "Epic",
-      "title": "沙石鎮時光",
-      "unit_price": "$0 / 個",
-      "tip": "Epic 24小時限時免費領取",
+      "category": "free",
+      "store": "珍煮丹",
+      "title": "復刻紅茶拿鐵",
+      "unit_price": "$0 / 杯",
+      "tip": "珍煮丹買一送一優惠",
       "tags": [
-        "Epic"
+        "珍煮丹"
       ],
-      "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMmswNTlXakgtWXlYMVlqb1h1YXpOSEI1RWtMTzd3WVIwaGJkc0gwdEs4RHk2bEJsb1BYQmo2M0wwRkVxVDNzdXAzd1RzUlZRZVBhU1l0ekFKb3JUU2R2TC1aYlhaS3E4QWFkTllBSC12N1lNZTBQZ0Zsd3NpNGdwS2NuOFJkcjBNdjJKTVZjODAzajB0dG1GMUxwUnRaWXp1S0tiOG50aG9jRnpaU2JyQkxWNmprZVFwNXEtUmlLd01QR25GQ3pvaA?oc=5"
+      "is_low": false
+    },
+    {
+      "category": "free",
+      "store": "基隆",
+      "title": "聖誕優惠",
+      "unit_price": "$0 / 份",
+      "tip": "基隆有愛店家加LINE免費領",
+      "tags": [
+        "基隆"
+      ],
+      "is_low": false
+    },
+    {
+      "category": "local",
+      "store": "台中",
+      "title": "國旅補助",
+      "unit_price": "$0 / 晚",
+      "tip": "台中市政府加碼國旅補助",
+      "tags": [
+        "台中"
+      ],
+      "is_low": false
     },
     {
       "category": "gamefree",
-      "store": "Epic",
-      "title": "怒海戰記 豪華版",
+      "store": "iOS",
+      "title": "YouPlay",
       "unit_price": "$0 / 個",
-      "tip": "Epic 限時免費領取",
+      "tip": "App Store限時免費下載",
       "tags": [
-        "Epic"
+        "iOS"
       ],
       "is_low": false,
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tX19iY3h5RGEwVGlaRUpLRklabDJNT3JNOGs2QjRyR3NYbGJKTGlEQ201Wmc2UW1OVmRscThZblhzNVZVU0psNGlfZFHSAVJBVV95cUxPaVhwVjhpQlRzUUszMkUySHpHQ1pwMTVSSVVkMGNTN1kxdGZEVVJPVldaam1QNVRuU3JNOV8tMThYRkJUTEdBblo5UXg5VnFsUnZ3?oc=5"
+      "link": "https://apps.apple.com/tw/app/youplay-%E5%BB%A3%E5%91%8A%E5%B0%81%E9%8E%96%E8%A6%96%E9%A0%BB%E7%80%8F%E8%A6%BD%E5%99%A8/id6751497996?uo=4"
     }
   ],
   "market": {},
