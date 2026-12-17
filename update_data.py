@@ -171,26 +171,26 @@ def parse_dm_images(client):
     return items
 
 def fetch_deals(client):
-    cache = load_json("deal_cache.json", [])
-    hist = load_json("history_prices.json", {})
-    qs = [("px","全聯 買一送一 OR 家樂福 買一送一"),("cvs","7-11 買一送一 OR 全家 買一送一 OR 星巴克 買一送一"),("free","LINE POINTS 免費領 OR 0元免費兌換"),("delivery","Uber Eats 買一送一 OR foodpanda 買一送一"),("local","台中 OR 苗栗 OR 台北 OR 高雄 平日 買一送一")]
+    cache = load_json('deal_cache.json', [])
+    hist = load_json('history_prices.json', {})
+    qs = [('px','全聯 買一送一 OR 家樂福 買一送一'),('cvs','7-11 買一送一 OR 全家 買一送一 OR 星巴克 買一送一'),('free','LINE POINTS 免費領 OR 0元免費兌換'),('delivery','Uber Eats 買一送一 OR foodpanda 買一送一'),('local','台中 OR 苗栗 OR 台北 OR 高雄 平日 買一送一'),('gamefree','Steam 限時免費 OR Epic 限免 OR App Store 限時免費')]
     raw = []
     for c, q in qs:
         for it in gnews_rss(q)[:8]:
-            t = it if isinstance(it, str) else it.get("title", "")
-            if not any(x in t for x in ["Uber One","pandapro","訂閱","菸","煙"]):
-                raw.append(f"[{c}] {t}")
+            t = it if isinstance(it, str) else it.get('title', '')
+            if not any(x in t for x in ['Uber One','pandapro','訂閱','菸','煙']):
+                raw.append(f'[{c}] {t}')
     deals = []
     if client and raw:
-        p = "提煉台灣真實優惠返回純JSON陣列。規則：1.cat僅限px/cvs/free/delivery/local；2.store實名，local標縣市簡稱(不加縣市二字，如台中｜北屯、苗栗)，禁用指定商家；3.title純品名刪買一送一冗字；4.price必須是具體單價(如$88/串、$22.5/杯、$0 免費領)，嚴禁5折起等模糊字，無法算出單價直接剔除；5.detail寫折扣明細，tags寫1~2短標籤。欄位:cat,store,title,price,unit_price(數字),detail,tags\n"+"\n".join(raw[:35])
+        p = '提煉台灣真實優惠與限免返回純JSON陣列。規則：1.cat僅限px/cvs/free/delivery/local/gamefree；2.store實名，local標縣市簡稱(如台中｜北屯、苗栗)，gamefree標Steam/Epic/iOS/Android；3.title純品名刪買一送一冗字；4.price寫具體單價(如$88/串、$22.5/杯、$0 限免)，標題未列金額則寫買一送一或5折；5.detail寫折扣明細或限免期限，tags寫1~2短標籤。欄位:cat,store,title,price,unit_price(數字無則0),detail,tags\n'+'\n'.join(raw[:42])
         try:
-            r = client.models.generate_content(model="gemini-3.5-flash-lite", contents=p).text.strip()
-            arr = json.loads(r[r.find("["):r.rfind("]")+1])
+            r = client.models.generate_content(model='gemini-3.5-flash-lite', contents=p).text.strip()
+            arr = json.loads(r[r.find('['):r.rfind(']')+1])
             for idx, it in enumerate(arr):
-                pr = str(it.get("price",""))
-                if not pr.startswith("$") or "折起" in pr: continue
+                pr = str(it.get('price',''))
+                if not pr or '折起' in pr: continue
                 k = f"{it.get('store')}_{it.get('title')}"
-                up = float(it.get("unit_price",0) or 0)
+                up = float(it.get('unit_price',0) or 0)
                 atl = False
                 if up > 0:
                     old = hist.get(k)
@@ -199,13 +199,13 @@ def fetch_deals(client):
                         if old is not None:
                             atl = True
                             send_tg(f"🏆 破史低\n{it.get('store')} {it.get('title')} {pr} (原${old})")
-                deals.append({"id":f"d_{idx}","cat":it.get("cat","px"),"store":it.get("store",""),"title":it.get("title",""),"price":pr,"detail":it.get("detail",""),"tags":it.get("tags",[])[:2],"is_atl":atl})
+                deals.append({'id':f'd_{idx}','cat':it.get('cat','px'),'store':it.get('store',''),'title':it.get('title',''),'price':pr,'detail':it.get('detail',''),'tags':it.get('tags',[])[:2],'is_atl':atl})
         except Exception as e:
-            print("DEAL_ERR:", e)
-    print("DEALS_COUNT:", len(deals))
+            print('DEAL_ERR:', e)
+    print('DEALS_COUNT:', len(deals))
     if deals:
-        save_json("deal_cache.json", deals)
-        save_json("history_prices.json", hist)
+        save_json('deal_cache.json', deals)
+        save_json('history_prices.json', hist)
     return deals or cache
 
 BLACK_NEWS = ["互嗆","砲轟","酸爆","怒批","網軍","側翼","穿搭","緋聞","写真","出軌"]
