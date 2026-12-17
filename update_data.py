@@ -214,7 +214,7 @@ def summarize_batch_gemini(items, api_key):
         + '\n'.join(lines)
     )
     res = {}
-    for mname in ['gemini-3.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.0-flash']:
+    for mname in ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']:
         try:
             r = client.models.generate_content(
                 model=mname,
@@ -237,7 +237,7 @@ def summarize_batch_gemini(items, api_key):
                 break
         except Exception as e:
             print(f'GEMINI_WARN_{mname}:{e}')
-            time.sleep(2)
+            time.sleep(4)
     return res
 
 def fetch_news(cfg, old_news, cache):
@@ -250,7 +250,7 @@ def fetch_news(cfg, old_news, cache):
     save_words = ['通過', '三讀', '新制', '辭職', '逝世', '辭世', '調查', '股價', '董事會', '國安', '併購', '財報']
     candidates = []
     for cat, q in queries:
-        for it in fetch_rss(q, limit=8):
+        for it in fetch_rss(q, limit=15):
             title = html.unescape(it.findtext('title') or '').strip()
             if len(title) < 10:
                 continue
