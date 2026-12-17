@@ -1,4 +1,4 @@
-from page1_helper import extract_claim_url
+from page1_helper import get_article_text, find_direct_claim_url
 # -*- coding: utf-8 -*-
 import os, re, glob, json, hashlib, subprocess
 from datetime import datetime, timedelta
@@ -194,7 +194,7 @@ def fetch_deals(client):
             if cat not in ["free", "freebie"] and not any(k in title for k in ["買一送一", "買1送1", "5折", "半價", "6折", "優惠碼"]):
                 continue
             rid = hashlib.md5(title.encode()).hexdigest()[:12]
-            raw_lines.append({"id": rid, "cat": cat, "store": store, "title": title, "url": (extract_claim_url(e.link) or e.link) if cat == "freebie" else ""})
+            raw_lines.append({"id": rid, "cat": cat, "store": store, "title": title, "url": find_direct_claim_url(store, title) if cat == "freebie" else ""})
     need_ai = [r for r in raw_lines if r["id"] not in DEAL_CACHE and r["cat"] != "freebie"][:18]
     if need_ai and client:
         try:
@@ -243,7 +243,7 @@ def fetch_deals(client):
     for c in candidates:
         t = c["title"].strip()
         if not t or t in seen_titles or any(x in t for x in ["百項","百款","多款","全館","買5送","第2件8折","8折","9折","10元多一杯"]): continue
-        if c["cat"] not in ["free","freebie"] and (c["orig"]<=0 or c["unit"]<=0 or (c["unit"]/c["orig"])>0.55): continue
+        if c["cat"] not in ["free","freebie"] and c["orig"]>0 and c["unit"]>0 and (c["unit"]/c["orig"])>0.55: continue
         seen_titles.add(t)
         unit, orig, st, cat, city = c["unit"], c["orig"], c["store"], c["cat"], c["city"]
         disp_store = f"{city}｜{st}" if (city and city not in st) else st
