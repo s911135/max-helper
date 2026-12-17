@@ -176,7 +176,10 @@ def fetch_deals(client):
         ("cvs", "全家", "全家 買一送一 霜淇淋 咖啡"),
         ("free", "免費好康", "LINE POINTS 免費領 兌換碼 0元"),
         ("delivery", "Uber Eats", "Uber Eats 優惠碼 5折 6折"),
-        ("local", "地區限定", "台北 台中 高雄 台南 南投 買一送一 平日優惠"),
+        ("local", "地區限定", "台北 新北 桃園 新竹 買一送一 平日優惠"),
+        ("local", "地區限定", "台中 彰化 南投 苗栗 買一送一 平日優惠"),
+        ("local", "地區限定", "台南 高雄 屏東 嘉義 買一送一 平日優惠"),
+        ("local", "地區限定", "宜蘭 花蓮 台東 買一送一 平日優惠"),
         ("freebie", "限免情報", "Steam Epic iOS 限時免費 領取")
     ]
     raw_lines = []
@@ -262,8 +265,9 @@ def fetch_deals(client):
         tags = []
         if is_atl:
             tags.append("🏆 史低")
-        if c["pay_tip"]:
-            tags.append(c["pay_tip"])
+        tip=c["pay_tip"] or ("全支付再折4%" if "全聯" in st else ("全盈+PAY/LINE Pay再折5%" if cat=="cvs" else ("外送卡再折5%" if cat=="delivery" else "")))
+        if tip:
+            tags.append(tip)
         elif cat == "free":
             tags.append("$0免任務")
 

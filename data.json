@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/17 16:32",
+  "updated_at": "2026/12/17 16:33",
   "indices": {
     "tse": {
       "val": "38,267.23",
@@ -17,65 +17,28 @@
   "stocks": [],
   "deals": [
     {
-      "id": "de869f3f5f",
-      "cat": "cvs",
-      "store": "美廉社",
-      "title": "大罐洗碗精",
-      "price": "$34 / 件",
-      "detail": "原價 $68｜破全市場史低 $55.0",
-      "tags": [
-        "🏆 史低"
-      ],
-      "is_atl": true,
-      "url": ""
-    },
-    {
-      "id": "6f07aed023",
-      "cat": "cvs",
-      "store": "全家",
-      "title": "金桔檸檬青茶",
-      "price": "$49 / 杯",
-      "detail": "原價 $98｜破全市場史低 $100.0",
-      "tags": [
-        "🏆 史低"
-      ],
-      "is_atl": true,
-      "url": ""
-    },
-    {
-      "id": "1f8432a66f",
-      "cat": "cvs",
-      "store": "全家",
-      "title": "UCC咖啡牛乳霜淇淋",
-      "price": "$29 / 支",
-      "detail": "原價 $58｜破全市場史低 $52.0",
-      "tags": [
-        "🏆 史低"
-      ],
-      "is_atl": true,
-      "url": ""
-    },
-    {
-      "id": "c34c6b1493",
-      "cat": "cvs",
-      "store": "全家",
-      "title": "奶蓋雪糕買一送一",
-      "price": "$20 / 支",
-      "detail": "原價 $40｜破全市場史低 $24.0",
-      "tags": [
-        "🏆 史低"
-      ],
-      "is_atl": true,
-      "url": ""
-    },
-    {
       "id": "b30aafd176",
       "cat": "cvs",
       "store": "全家",
       "title": "拿鐵買一送一",
       "price": "5折起",
       "detail": "免訂閱制・門市/活動優惠",
-      "tags": [],
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "de869f3f5f",
+      "cat": "cvs",
+      "store": "美廉社",
+      "title": "大罐洗碗精",
+      "price": "$34 / 件",
+      "detail": "原價 $68｜史低 $34.0",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
       "is_atl": false,
       "url": ""
     },
@@ -86,7 +49,9 @@
       "title": "咖啡第2杯5元",
       "price": "$48 / 杯",
       "detail": "原價 $90｜史低 $33.0",
-      "tags": [],
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
       "is_atl": false,
       "url": ""
     },
@@ -97,7 +62,22 @@
       "title": "美式拿鐵買一送一",
       "price": "5折起",
       "detail": "免訂閱制・門市/活動優惠",
-      "tags": [],
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "c39b1e1d71",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "茶葉蛋+咖啡",
+      "price": "$39 / 餐",
+      "detail": "史低 $19.0",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
       "is_atl": false,
       "url": ""
     },
@@ -108,7 +88,61 @@
       "title": "霜淇淋買一送一",
       "price": "$29 / 支",
       "detail": "原價 $58｜史低 $28.0",
-      "tags": [],
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "1f8432a66f",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "UCC咖啡牛乳霜淇淋",
+      "price": "$29 / 支",
+      "detail": "原價 $58｜史低 $29.0",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "1ae211b383",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "冰品",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "f03a83be9c",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "美式、拿鐵咖啡",
+      "price": "5折起",
+      "detail": "免訂閱制・門市/活動優惠",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
+      "is_atl": false,
+      "url": ""
+    },
+    {
+      "id": "c34c6b1493",
+      "cat": "cvs",
+      "store": "全家",
+      "title": "奶蓋雪糕買一送一",
+      "price": "$20 / 支",
+      "detail": "原價 $40｜史低 $20.0",
+      "tags": [
+        "全盈+PAY/LINE Pay再折5%"
+      ],
       "is_atl": false,
       "url": ""
     },
