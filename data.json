@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 08:30:13",
+  "updated_at": "2026-12-17 08:45:11",
   "deals": [
     {
       "store": "全聯",
@@ -90,17 +90,6 @@
       "price_text": "均價 $18.5 / 件"
     },
     {
-      "store": "7-11",
-      "cat": "cvs",
-      "name": "本週咖啡優惠＆新品懶人包！星巴克買一送一、麻古茶坊首度賣",
-      "unit_price": 0.0,
-      "pay_tag": "全支付/行動支付適用",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc1Y5bzh4dHV3akFWUlBYa0NrSXFFcUEtcnpzOUNWWW94eG1jM2pkdzhFNXVvRTRXZlBDZHFHcGZaZ1Y1aGw3WUZOaUtZM3d4V191cUFpcHhkNl9zbWlPNUxJM05hQzVfRUJrcURYZU9LdDFfSjBreER6ZXRUZmt2S0R1OC0tckFhYXhiZEcyeC1RbENJdFNBQ1BJeFcxUDVtMjBGbzVLWmtTYjBsUUNMU2hGVHR4VnEtZVBsejkwTDBVb3c?oc=5",
-      "is_atl": true,
-      "price_text": "門市/活動半價起"
-    },
-    {
       "store": "全家",
       "cat": "cvs",
       "name": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1",
@@ -125,17 +114,6 @@
     {
       "store": "全家",
       "cat": "cvs",
-      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
-      "unit_price": 13.8,
-      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
-      "cond_tag": "5折以下免訂閱",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXR4SllmUnM3R05RZ1ZkYTJDS1VMajJ5ZWxxc1lsM3FHM213c2IyOTBENENvMkptdm4wNjdqeDVub3l2QjBtbUx3akVfM1g2ZHJHY05iQ2psOGE0R0lybVRNbWdtMkx6Zjl1bmdKeV9Qc3c5RmhvNXJNd1YyV3NmT24zczJ0NVNacXBLQVNYRmYtQQ?oc=5",
-      "is_atl": true,
-      "price_text": "均價 $13.8 / 件"
-    },
-    {
-      "store": "全家",
-      "cat": "cvs",
       "name": "雙12超商優惠開搶！咖啡買12送12、冰品買一送一，全家",
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
@@ -143,6 +121,17 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WFcxcW5GaXl4OFlLUGJGbnNQZFpEa2x0SEY0WDBXUmFRbC1ZSktFVFZmYjQ1b1YzeDI4R1AySWhsR3VfbDd5WFd3N21ia0szUGs2Nw?oc=5",
       "is_atl": true,
       "price_text": "門市/活動半價起"
+    },
+    {
+      "store": "全家",
+      "cat": "cvs",
+      "name": "全家霜淇淋全新「咖啡牛乳霜淇淋」即日起天天晚上限定29元",
+      "unit_price": 13.8,
+      "pay_tag": "LINE Pay/全盈Pay 疊加5%",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXR4SllmUnM3R05RZ1ZkYTJDS1VMajJ5ZWxxc1lsM3FHM213c2IyOTBENENvMkptdm4wNjdqeDVub3l2QjBtbUx3akVfM1g2ZHJHY05iQ2psOGE0R0lybVRNbWdtMkx6Zjl1bmdKeV9Qc3c5RmhvNXJNd1YyV3NmT24zczJ0NVNacXBLQVNYRmYtQQ?oc=5",
+      "is_atl": true,
+      "price_text": "均價 $13.8 / 件"
     },
     {
       "store": "全家",
@@ -222,6 +211,17 @@
       "price_text": "門市/活動半價起"
     },
     {
+      "store": "7-11",
+      "cat": "cvs",
+      "name": "7-ELEVEN「咖啡買12送6優惠」12/13今天開賣",
+      "unit_price": 0.0,
+      "pay_tag": "全支付/行動支付適用",
+      "cond_tag": "5折以下免訂閱",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWFmb2NBQm9pSVd6bllDM3VHSU5mZFF2Z2RfODk2OVpxQ0tGNGRscFNVdG1UTkpMN194QXpEeHNhdzBmYm5wNGdsd20wVVB1WDVwaXl4dFZBQ2d2b3BNamZ5dUN0d2JxM0dkSkoyX25yR2FOUnJQbFNzajB6UF92REpqbTg0Tmw4V0JHdmV0WjQ4Zw?oc=5",
+      "is_atl": false,
+      "price_text": "門市/活動半價起"
+    },
+    {
       "store": "Uber Eats",
       "cat": "delivery",
       "name": "十月自取優惠！每週三 5 折順路點",
@@ -250,7 +250,7 @@
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JdU1aUUthdkhvakFTcUx4c3loUW4weDY5Mk5hcmMwYjRuN3c5cmU1dkFzbi12YnZlQmhsYWVORDdwc29LSGt4THo2bFFVRkZzVWxRdWF0SFAybGUt0gFiQVVfeXFMT0RuM2tvNXVLdzhsUG42UDhfNzM0RWgxOHB5dnhaQm9NQU1WZVFVZXZNampSVG5LdW5TZmJlN0E2YUpQWDBTX2thSGI5dERpYjdnM2d4YWRzMlRFbDVTbHMxTEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEhaREVvdVBBNGZublAxcWV6VThFaUIyQjNsamMwdTZzUEtON2J0czNocHFEOXFnZHQyX055SjRzRDMwZzEwT05lRkhqd0NVMXFjRXFlaGNtbGhQVDJHd0tYM2tJLVkyWVhldHNjdGlodUVRUjlObUFNREtMbGdkRkFR?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     },
@@ -261,7 +261,7 @@
       "unit_price": 0.0,
       "pay_tag": "全支付/行動支付適用",
       "cond_tag": "含運實算6折內",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR0dKMVNJVmJOZFo3ZzVLU3dyWVg4eFpWZ3dQV2VsOFptWjBodkd2S2VHNVBrMVlVd2hUU1d2QTNkMVNscWZKc1d3TDg2VTBZZ3JhejBhQjNVdmZ6LXVUT3BnRVBXb0Q3V3ZTcWpHcTh4VVVMdUxIT3RVV09PSFlKdm5LVVFKOHdkb2p1Nl9GNHBVajFjbE1jUDF5REtObG9DeC1zVW9BRThja3JyVW9Kd1ZBMnZuTHhJbEU4MDB6aUp3Z1VkX1ZRbktVYm5KVjk1T3BlbmlTamFGaG1EYmhPTDBuby1jcThwSG1NTEpSTmI5V1pyTC1pdTlxTVFFMTE3YnY0LU5hLS1NUnBoX1NobQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54U1NmeDJoVlJXRHNOLUtTNmJVODRhdmhsSmdNLTEyS1VZYi1oVGlmaXFpNHpQZDQ1NF9NRzBoeGN3VG1LV1dRclFWTFQ1NFFleUE?oc=5",
       "is_atl": false,
       "price_text": "門市/活動半價起"
     }
@@ -327,87 +327,87 @@
   ],
   "news": [
     {
-      "id": "n_6013885202830481806",
+      "id": "n_5921091509490974328",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:30 更新",
+      "time": "08:45 更新",
       "title": "藍營角力…總統人選共商不分區 黨中央有異見 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QVW5mcVF4RjhEOEppY0xiWHJCWEIxdXQ3VkRaYzEtc28zakN6dzA1Rk1xakd2b2JJSmNuTmhBT1lLZEViSFBsd2ZPNXFCLTVRUHU40gFYQVVfeXFMTnNrVTUxSk5hZGdSTFlyRGtMd0VQM1FSdFBKOWtqTExxYTNJeW1VbkRkUVVaVWpRRUVQSVJJZGJHU21JemVGc0ZRZnd5ekJxdmZUR3lBTkExdg?oc=5",
-      "oneliner": "國民黨內角力浮上檯面，總統人選跟不分區提名權吵翻天。",
+      "oneliner": "藍營內部為了2028總統跟不分區提名鬧意見，黨中央態度很冷淡。",
       "bullets": [
-        "鄭麗文跟盧秀燕密會快一小時，被外界猜測是在為2028鋪路。",
-        "有藍委想逼黨中央交出不分區提名權，但黨中央冷回照規定來。",
-        "黨內各山頭各有盤算，檯面下的鬥爭看來還有一陣子好戲。"
+        "藍委想主導不分區提名，黨中央冷回照規矩來。",
+        "藍營基層喊話2027年3月前要搞定藍白合。",
+        "盧秀燕動向備受關注，大家都看她下一步怎麼走。"
       ]
     },
     {
-      "id": "n_7494093429089861163",
+      "id": "n_4215207289272973862",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:30 更新",
+      "time": "08:45 更新",
       "title": "陶晶瑩主持雙城論壇挨轟！沈玉琳力挺「主持是她的工作」：錢到位婚喪喜慶都接 | 蕭宥宸 | 新聞 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xNUtRQkFqbE4zUzdGbmhsbzFnNVBfZExYYmItdnQybmxHaXIzaktlQzFtX0JWMXJkRG1ndTY0QjNpUEJwVTZjT05vQXdBdw?oc=5",
-      "oneliner": "陶晶瑩接雙城論壇主持被罵翻，沈玉琳跳出來力挺說是為賺錢。",
+      "oneliner": "陶晶瑩去主持雙城論壇被罵翻，沈玉琳跳出來挺說賺錢而已啦！",
       "bullets": [
-        "陶晶瑩接下雙城論壇主持棒慘遭網友出征，引起各界熱議。",
-        "沈玉琳直接力挺老搭檔，笑說只要錢到位連婚喪喜慶都能接。",
-        "陳沂則跳出來拿蔡康永做對比，認為兩件事根本不能混為一談。"
+        "陶晶瑩接雙城論壇主持遭到外界砲轟。",
+        "沈玉琳挺好友直言錢到位什麼局都接。",
+        "雙城論壇順利落幕，上海副市長也搭機回去了。"
       ]
     },
     {
-      "id": "n_8042939234437998054",
+      "id": "n_2668955595500767790",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:30 更新",
+      "time": "08:45 更新",
       "title": "今冬首波冷氣團來了！週日苗栗以北「低溫破8度」 最冷2時段曝光 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQbmQyNXV2aWRydGdOMF81MG1xTVBoUTdta2J4ZktfZmNJenFyaGRhSVI4cE9jazBVRlBoMFNxbGhDSUQ5Um5VUmJpbkhBMmpnT0p1MEdvYzNVdWRkMmZJdk9tSU9CWHk1aWUwOHhuazZYOGtadmNCQVNQVmxqeDFEeU8zNVg3WnVfZDNuQ214MXlzZDRQWDBEbDdISVZ0QXR3cDRHd2NzbWRWU0lONkRteU44UWM3dU92aXJpVmRaVWVrWFpYLVR4R0kxeTNqRWdxdXlJSFBfX2I0dmV4cDc1QnRtZkVUZl91WmFLUDhEYzl6NFU2cUJ1a1BiYUVDTWhJV3RaTkU1VHhjTHBndjBUQ3JaczUzXzVuWlYzdFEtMEVOR25nSU5ubjhvYjZyUzhuLUd6a3otVVpFY3NScmtwUGl3X3NHSTJxa3FXbmYzelI4RmZIZUFtSzNxRU01LUJOWUtjR1NocFpxWUhCNWtweFJxLXdYVVkxMXJQc2xfbmo4TV9vU2c?oc=5",
-      "oneliner": "今冬首波冷氣團準備殺到，週日苗栗以北低溫恐跌破8度！",
+      "oneliner": "今年第一波冷氣團週末要殺到了，苗栗以北低溫恐跌破8度！",
       "bullets": [
-        "這幾天水氣偏多又會變天，週末全台各地幾乎都會下雨。",
-        "最冷的時間點落在週日，苗栗以北低溫甚至會掉到8度以下。",
-        "提醒大家周末出門記得把厚外套跟保暖衣物準備好。"
+        "這兩天水氣增加，週末全台都有機會下雨。",
+        "週日起冷氣團南下，各地氣溫溜滑梯。",
+        "最冷的時間點要多穿點，小心別感冒了。"
       ]
     },
     {
-      "id": "n_8832183072827333882",
+      "id": "n_6967058000157809236",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:30 更新",
+      "time": "08:45 更新",
       "title": "民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標| 政治 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wR0dFTjk1ZG9WRkZjUkNwRUZyYTdhSEZlTTd2bXpwQ3RYZTAwSWl0X0FhY0FWWGlGTFNNM2hSRVdsaVZuZ092MGxsX1pROXQ3bTg0SGZLMUd1Z1BodTNJ?oc=5",
-      "oneliner": "民眾黨跑去查沈伯洋教職兼職資料，被轟根本是雙標行為。",
+      "oneliner": "民眾黨發函查沈伯洋兼職資料，被抓包雙標又挨酸是法盲。",
       "bullets": [
-        "民眾黨團發函台北大學要查沈伯洋的兼職紀錄，挨酸是秋後算帳。",
-        "沈伯洋痛批民眾黨自己不交兼職資料卻來查他，真的是雙標。",
-        "律師跟前黨員也看不下去，紛紛跳出來砲轟這做法很荒謬。"
+        "民眾黨發函台北大學調查沈伯洋任教兼職資料。",
+        "沈伯洋直接砲轟這舉動根本就是雙標。",
+        "律師跟前黨員也看不下去，狠酸這作法太誇張。"
       ]
     },
     {
-      "id": "n_5781997299008946267",
+      "id": "n_2773863563252453672",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:30 更新",
+      "time": "08:45 更新",
       "title": "LTN經濟通》台灣與歐洲命運相連？俄烏戰新啟發 - 自由財經",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkItMnVGU0c0QWRRMl9uYU5PNXJYcUpNRkNoYk9KbmQ5U0VUZkUwNHZGUW83VVVCNXR6U1dOb1RDY1NndEYzRzFEeHBzVEhPcWUtc2NFSVJrTjd2OHVj0gFkQVVfeXFMUHAwUG9GUkpqcVNmQnhHQWdyZ2dBZW84NXBiU0x4X2dzQ3FjTXJFaXVNTF9NOXhEckZaeE1IbXBsQlk5TWJzRDB6eHozWTJ1Z2FaZDN6b0hjUkRNVmxUcE82WU1xeg?oc=5",
-      "oneliner": "從俄烏戰爭的局勢來看，台灣跟歐洲的命運其實緊密相連。",
+      "oneliner": "俄烏戰爭給了大家新啟發，原來台灣跟歐洲的命運居然連在一起？",
       "bullets": [
-        "俄烏開打之後，讓大家重新思考台灣跟歐洲之間的安全關聯。",
-        "國際局勢變化很快，台灣在民主陣營中的角色也越來越關鍵。",
-        "專家認為歐洲的抗戰經驗，對台灣應對外部威脅很有參考價值。"
+        "俄烏衝突局勢發展牽動全球敏感神經。",
+        "專家分析歐洲經驗對台灣安全的實際啟發。",
+        "國際局勢瞬息萬變，台灣處境備受關注。"
       ]
     },
     {
-      "id": "n_7404595720201893464",
+      "id": "n_8737397987530446763",
       "cat": "tw",
       "source": "Google焦點",
-      "time": "08:30 更新",
+      "time": "08:45 更新",
       "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "oneliner": "川習晚宴達成合作共識，中方稱川普願意賣更多晶片給中國。",
+      "oneliner": "川習會達成合作共識，陸媒說川普願意賣更多晶片給中國。",
       "bullets": [
-        "川普跟習近平第四度會晤，雙方在晚宴中達成合作的共識。",
-        "中方宣稱川普願意賣更多晶片給中國，不過白宮還沒發布聲明。",
-        "陸委會痛批中共藉機操作對台錯誤敘事，學者也酸爆假消息。"
+        "川習晚宴談妥合作，傳出川普有意多賣晶片給陸方。",
+        "美方官員透露目前沒考慮讓賴清德訪美。",
+        "專家提醒要小心陸媒話術，背後其實別有用心。"
       ]
     }
   ]
