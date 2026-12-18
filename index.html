@@ -1,452 +1,318 @@
-﻿<!DOCTYPE html>
-<html lang="zh-TW">
+<!DOCTYPE html>
+<html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <title>MaX 隨身助手</title>
 <style>
 :root {
-  --bg-page: #F5F7FA; --bg-card: #FFFFFF; --bg-header: #FFFFFF;
-  --bg-pill: #EDF2F7; --bg-pill-active: #1A73E8;
-  --text-main: #1A202C; --text-sub: #4A5568; --text-muted: #64748B;
-  --text-brand: #1A73E8; --text-price: #E53E3E; --border-color: #E2E8F0;
-  --bg-drawer: #F8FAFC; --shadow: 0 1px 3px rgba(0,0,0,0.06);
+  --bg: #F5F7FA; --card: #FFFFFF; --text: #1E293B; --sub: #64748B;
+  --border: #E2E8F0; --accent: #2563EB; --red: #DC2626; --green: #16A34A;
+  --chip-bg: #E2E8F0; --chip-txt: #334155; --nav-bg: #FFFFFF;
 }
-body.dark-mode {
-  --bg-page: #0F172A; --bg-card: #1E293B; --bg-header: #1E293B;
-  --bg-pill: #334155; --bg-pill-active: #3B82F6;
-  --text-main: #F8FAFC; --text-sub: #E2E8F0; --text-muted: #CBD5E1;
-  --text-brand: #60A5FA; --text-price: #F87171; --border-color: #334155;
-  --bg-drawer: #0F172A; --shadow: 0 1px 3px rgba(0,0,0,0.3);
+body.dark {
+  --bg: #0F172A; --card: #1E293B; --text: #F1F5F9; --sub: #94A3B8;
+  --border: #334155; --accent: #3B82F6; --red: #F87171; --green: #4ADE80;
+  --chip-bg: #334155; --chip-txt: #CBD5E1; --nav-bg: #1E293B;
 }
-* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
 html { font-size: 16px; }
 html.font-large { font-size: 19.2px; }
 html.font-xlarge { font-size: 21.6px; }
 body {
-  margin: 0; padding: 0 0 calc(64px + env(safe-area-inset-bottom)) 0;
-  background: var(--bg-page); color: var(--text-main);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif; line-height: 1.45;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.45;
+  padding-bottom: calc(64px + env(safe-area-inset-bottom));
 }
-body.mode-b { height: 100dvh; overflow: hidden; padding-bottom: 0; display: flex; flex-direction: column; }
 .top-bar {
-  position: sticky; top: 0; z-index: 100; background: var(--bg-header);
-  border-bottom: 1px solid var(--border-color); padding: 10px 12px;
-  display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  position: sticky; top: 0; z-index: 50; background: var(--nav-bg);
+  border-bottom: 1px solid var(--border); padding: 10px 14px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
 }
-.title-wrap { display: flex; align-items: baseline; gap: 8px; min-width: 0; flex: 1; }
-.app-title { font-size: 1.05rem; font-weight: 800; white-space: nowrap; }
-.update-time { font-size: 0.75rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.controls-wrap { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
-.font-btn, .theme-btn {
-  border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-main);
-  font-size: 0.75rem; padding: 4px 7px; border-radius: 6px; cursor: pointer; white-space: nowrap;
+.top-left { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; overflow: hidden; }
+.app-title { font-size: 1.05rem; font-weight: 700; }
+.upd-time { font-size: 0.78rem; color: var(--sub); }
+.top-ctrl { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+.ctrl-btn {
+  border: 1px solid var(--border); background: var(--bg); color: var(--text);
+  border-radius: 6px; padding: 4px 7px; font-size: 0.75rem; cursor: pointer;
 }
-.font-btn.active { background: #1A202C; color: #FFF; border-color: #1A202C; }
-body.dark-mode .font-btn.active { background: #3B82F6; border-color: #3B82F6; }
-.container { padding: 0 12px 16px 12px; max-width: 1080px; margin: 0 auto; width: 100%; }
-.filter-bar { display: flex; gap: 6px; padding: 10px 12px; overflow-x: auto; max-width: 1080px; margin: 0 auto; }
-.filter-bar::-webkit-scrollbar { display: none; }
-.pill-btn {
-  border: none; background: var(--bg-pill); color: var(--text-sub);
-  font-size: 0.85rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap; flex-shrink: 0;
-}
-.pill-btn.active { background: var(--bg-pill-active); color: #FFF; }
-
-
-.grid-auto { display: grid; grid-template-columns: 1fr; gap: 10px; }
-@media (min-width: 600px) { .grid-auto { grid-template-columns: repeat(2, 1fr); } }
-html.font-large .grid-auto, html.font-xlarge .grid-auto { grid-template-columns: 1fr !important; }
-
-.news-card.is-read { opacity: 0.58; }
-/* === 分頁一：每日優惠專屬樣式 (.deal-*) === */
-.deal-filters {
-  display: flex; gap: 6px; padding: 10px 12px;
-  overflow-x: auto; max-width: 1080px; margin: 0 auto;
-}
-.deal-filters::-webkit-scrollbar { display: none; }
-.deal-pill {
-  border: none; background: var(--bg-pill); color: var(--text-sub);
-  font-size: 0.85rem; font-weight: 600; padding: 6px 12px;
-  border-radius: 999px; cursor: pointer; white-space: nowrap; flex-shrink: 0;
-}
-.deal-pill.active { background: var(--bg-pill-active); color: #FFF; }
-.deal-grid {
-  display: grid; grid-template-columns: 1fr; gap: 10px;
-  padding: 0 12px 16px 12px; max-width: 1080px; margin: 0 auto; width: 100%;
-}
-@media (min-width: 600px) {
-  .deal-grid { grid-template-columns: repeat(2, 1fr); }
-  .deal-grid.is-gamefree { grid-template-columns: 1fr; }
-}
-@media (min-width: 901px) {
-  .deal-grid { grid-template-columns: repeat(6, 1fr); }
-  html.font-large .deal-grid,
-  html.font-xlarge .deal-grid { grid-template-columns: repeat(3, 1fr); }
-  .deal-grid.is-gamefree,
-  html.font-large .deal-grid.is-gamefree,
-  html.font-xlarge .deal-grid.is-gamefree { grid-template-columns: repeat(2, 1fr); }
-}
-.deal-card {
-  display: flex; flex-direction: column; justify-content: space-between;
-  background: var(--bg-card); border: 1px solid var(--border-color);
-  border-radius: 10px; padding: 10px 11px; box-shadow: var(--shadow);
-  text-decoration: none; color: inherit; min-width: 0;
-}
-a.deal-card:hover { border-color: var(--text-brand); }
-.deal-store {
-  font-size: 0.78rem; font-weight: 700; color: var(--text-brand);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px;
-}
-.deal-title {
-  font-size: 0.9rem; font-weight: 700; color: var(--text-main);
-  line-height: 1.35; height: 2.7em; overflow: hidden;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
-  margin-bottom: 6px; word-break: break-word;
-}
-.deal-price {
-  font-size: 1.02rem; font-weight: 800; color: var(--text-price);
-  margin-bottom: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.deal-tip {
-  font-size: 0.74rem; color: var(--text-muted); line-height: 1.35;
-  padding-top: 6px; border-top: 1px dashed var(--border-color);
-  word-break: break-word;
-}
-.deal-low-badge {
-  display: inline-block; background: #FEF3C7; color: #B45309;
-  font-weight: 800; font-size: 0.7rem; padding: 1px 5px;
-  border-radius: 4px; margin-right: 4px; vertical-align: baseline;
-}
-body.dark-mode .deal-low-badge { background: #78350F; color: #FDE68A; }
-.deal-empty {
-  grid-column: 1 / -1; text-align: center; padding: 28px 12px;
-  background: var(--bg-card); border: 1px solid var(--border-color);
-  border-radius: 10px; color: var(--text-muted); font-size: 0.9rem;
-}
-
-
-
-
-
-.news-card.open 
-
-
-.news-points li { margin-bottom: 4px; }
+.ctrl-btn.active { background: var(--accent); color: #FFF; border-color: var(--accent); }
+.container { max-width: 1180px; margin: 0 auto; padding: 12px; }
 .tab-section { display: none; }
 .tab-section.active { display: block; }
-.empty-box {
-  background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px;
-  padding: 24px 16px; text-align: center; color: var(--text-muted); font-size: 0.9rem;
-}
-.bottom-nav {
-  position: fixed; bottom: 0; left: 0; right: 0; z-index: 100; background: var(--bg-header);
-  border-top: 1px solid var(--border-color); display: flex; justify-content: center;
-  height: calc(54px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
-}
-.bottom-nav-inner { display: flex; width: 100%; max-width: 1080px; }
-.nav-item {
-  flex: 1; border: none; background: transparent; color: var(--text-muted);
-  font-size: 0.88rem; font-weight: 700; cursor: pointer; border-top: 3px solid transparent;
-}
-.nav-item.active { color: var(--text-brand); border-top-color: var(--text-brand); }
-.auth-overlay { position: fixed; inset: 0; z-index: 999; background: var(--bg-page); display: flex; align-items: center; justify-content: center; padding: 20px; }
-.auth-box { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 24px 20px; width: 100%; max-width: 340px; text-align: center; box-shadow: var(--shadow); }
-.auth-input { width: 100%; padding: 10px 12px; font-size: 1rem; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 12px; text-align: center; background: var(--bg-page); color: var(--text-main); }
-.auth-submit { width: 100%; padding: 10px; font-size: 0.95rem; font-weight: 700; border: none; border-radius: 8px; background: #1A73E8; color: #FFF; cursor: pointer; }
-.auth-err { color: #E53E3E; font-size: 0.8rem; margin-top: 8px; min-height: 1.2em; }
-.news-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; font-size:0.8em; color:var(--sub); }
-.unread-badge { background:var(--accent); color:#FFF; padding:2px 9px; border-radius:999px; font-weight:600; font-size:0.85em; }
-.news-card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; cursor:pointer; transition:opacity .25s ease, border-color .2s ease; align-self:start; }
-.news-card.is-read { opacity:0.52; }
-.news-meta { display:flex; justify-content:space-between; align-items:center; font-size:0.78em; color:var(--sub); margin-bottom:5px; }
-.news-cat { font-weight:700; color:var(--accent); }
-.news-status { font-size:0.9em; padding:1px 6px; border-radius:4px; background:var(--bg); }
-.news-title { font-weight:600; line-height:1.45; }
-.news-drawer { max-height:0; opacity:0; overflow:hidden; transition:max-height .32s ease, opacity .25s ease, margin-top .25s ease; }
-.news-card.open .news-drawer { max-height:520px; opacity:1; margin-top:10px; padding-top:10px; border-top:1px dashed var(--border); }
-.news-summary { font-weight:600; color:var(--accent); margin-bottom:6px; font-size:0.92em; line-height:1.45; }
-.news-points { padding-left:18px; font-size:0.88em; color:var(--text); }
-.news-points li { margin-bottom:4px; }
 
-/* === Tab 1: Daily Deals (.deal-*) === */
+/* 分頁 1：每日優惠專屬樣式 */
 .deal-filters {
   display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px;
-  padding: 10px 12px; max-width: 1080px; margin: 0 auto;
-  -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  padding-bottom: 10px; margin-bottom: 6px; -webkit-overflow-scrolling: touch;
 }
 .deal-filters::-webkit-scrollbar { display: none; }
-.deal-pill {
-  flex: 0 0 auto; border: 1px solid var(--border-color); background: var(--bg-pill);
-  color: var(--text-sub); font-size: 0.86rem; font-weight: 600;
-  padding: 6px 13px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+.deal-chip {
+  flex: 0 0 auto; padding: 5px 12px; border-radius: 999px; border: none;
+  background: var(--chip-bg); color: var(--chip-txt); font-size: 0.85rem; font-weight: 600; cursor: pointer;
 }
-.deal-pill.active { background: var(--bg-pill-active); color: #FFF; border-color: var(--bg-pill-active); }
-.deal-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;
-  padding: 2px 12px 18px 12px; max-width: 1080px; margin: 0 auto; width: 100%;
-}
-html.font-large .deal-grid,
-html.font-xlarge .deal-grid,
-.deal-grid.is-gamefree { grid-template-columns: 1fr; }
-@media (min-width: 901px) {
-  .deal-grid { grid-template-columns: repeat(6, 1fr); gap: 12px; }
-  html.font-large .deal-grid,
-  html.font-xlarge .deal-grid { grid-template-columns: repeat(3, 1fr); }
-  .deal-grid.is-gamefree,
-  html.font-large .deal-grid.is-gamefree,
-  html.font-xlarge .deal-grid.is-gamefree { grid-template-columns: repeat(2, 1fr); }
+.deal-chip.active { background: var(--accent); color: #FFF; }
+.deal-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+html.font-large .deal-grid, html.font-xl .deal-grid, html.font-xlarge .deal-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.deal-grid.is-gf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 600px) {
+  .deal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  html.font-large .deal-grid, html.font-xlarge .deal-grid, .deal-grid.is-gf { grid-template-columns: 1fr; }
 }
 .deal-card {
-  display: flex; flex-direction: column; justify-content: space-between;
-  background: var(--bg-card); border: 1px solid var(--border-color);
-  border-radius: 12px; padding: 11px 12px 10px 12px; box-shadow: var(--shadow);
-  text-decoration: none; color: inherit; min-width: 0;
+  background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+  padding: 11px; display: flex; flex-direction: column; justify-content: space-between; gap: 5px;
 }
-a.deal-card:hover { border-color: var(--text-brand); }
-.deal-store {
-  font-size: 0.78rem; font-weight: 700; color: var(--text-brand);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px;
-}
+.deal-store { font-size: 0.8rem; font-weight: 700; color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deal-maker { font-size: 0.76rem; font-weight: 600; color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .deal-title {
-  font-size: 0.92rem; font-weight: 700; color: var(--text-main);
-  line-height: 1.38; height: 2.76em; overflow: hidden;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
-  margin-bottom: 7px; word-break: break-word;
+  font-size: 0.92rem; font-weight: 700; color: var(--text);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em;
 }
-.deal-price {
-  font-size: 1.08rem; font-weight: 900; color: var(--text-price);
-  margin-bottom: 7px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.deal-tip {
-  font-size: 0.75rem; color: var(--text-sub); line-height: 1.38;
-  padding-top: 6px; border-top: 1px dashed var(--border-color); word-break: break-word;
-}
-.deal-low-badge {
+.deal-price { font-size: 1.02rem; font-weight: 800; color: var(--red); }
+.deal-tip { font-size: 0.78rem; color: var(--sub); line-height: 1.35; }
+.deal-low {
   display: inline-block; background: #FEF3C7; color: #B45309;
-  font-weight: 800; font-size: 0.7rem; padding: 1px 5px;
-  border-radius: 4px; margin-right: 4px; vertical-align: baseline;
+  font-size: 0.72rem; font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-right: 4px;
 }
-body.dark-mode .deal-low-badge { background: #78350F; color: #FDE68A; }
-.deal-empty {
-  grid-column: 1 / -1; text-align: center; padding: 32px 14px;
-  background: var(--bg-card); border: 1px solid var(--border-color);
-  border-radius: 12px; color: var(--text-muted); font-size: 0.9rem;
+.deal-link {
+  display: inline-block; margin-top: 4px; padding: 5px 10px; border-radius: 6px;
+  background: var(--accent); color: #FFF; font-size: 0.8rem; font-weight: 600; text-decoration: none; text-align: center;
 }
+.deal-empty { grid-column: 1 / -1; text-align: center; color: var(--sub); padding: 36px 12px; background: var(--card); border-radius: 12px; border: 1px solid var(--border); }
 
-.news-card.open 
+/* 分頁 2：市場觀察樣式 */
+.mkt-board { background: #1E293B; color: #F8FAFC; border-radius: 14px; padding: 14px; margin-bottom: 12px; }
+.mkt-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+.mkt-sub { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; border-top: 1px solid #334155; padding-top: 10px; font-size: 0.82rem; }
+.stk-bar { display: flex; gap: 8px; margin-bottom: 10px; }
+.stk-in { flex: 1; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.9rem; }
+.stk-add { padding: 8px 14px; border-radius: 8px; border: none; background: var(--accent); color: #FFF; font-weight: 600; cursor: pointer; }
+.stk-row { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+html.font-large .stk-row, html.font-xlarge .stk-row { flex-direction: column; align-items: flex-start; gap: 6px; }
+.stk-del { margin-left: 8px; padding: 3px 8px; border: 1px solid var(--border); background: var(--bg); color: var(--sub); border-radius: 6px; font-size: 0.78rem; cursor: pointer; }
 
+/* 分頁 3：要聞速讀樣式（還原完整雙欄＋72H未讀池＋抽屜展開） */
+.news-head { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: var(--sub); margin-bottom: 8px; }
+.unread-badge { background: var(--accent); color: #FFF; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+.news-filters { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 10px; }
+.news-chip { flex: 0 0 auto; padding: 5px 12px; border-radius: 999px; border: none; background: var(--chip-bg); color: var(--chip-txt); font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.news-chip.active { background: var(--accent); color: #FFF; }
+.news-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+@media (min-width: 600px) { .news-grid { grid-template-columns: repeat(2, 1fr); } }
+html.font-large .news-grid, html.font-xlarge .news-grid { grid-template-columns: 1fr !important; }
+.news-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; cursor: pointer; align-self: start; transition: opacity .25s ease; }
+.news-card.is-read { opacity: 0.55; }
+.news-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--sub); margin-bottom: 5px; }
+.news-cat { font-weight: 700; color: var(--accent); }
+.news-status { font-size: 0.74rem; padding: 1px 6px; border-radius: 4px; background: var(--bg); }
+.news-title { font-size: 0.96rem; font-weight: 700; line-height: 1.45; }
+.news-drawer { display: none; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
+.news-card.open .news-drawer { display: block; }
+.news-sum { font-size: 0.88rem; color: var(--accent); font-weight: 600; margin-bottom: 6px; line-height: 1.45; }
+.news-pts { padding-left: 18px; font-size: 0.85rem; color: var(--text); }
+.news-pts li { margin-bottom: 4px; }
 
-.news-points li { margin-bottom: 4px; }
-.tab-section { display: none; }
-.tab-section.active { display: block; }
-.empty-box {
-  background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px;
-  padding: 24px 16px; text-align: center; color: var(--text-muted); font-size: 0.9rem;
-}
 .bottom-nav {
-  position: fixed; bottom: 0; left: 0; right: 0; z-index: 100; background: var(--bg-header);
-  border-top: 1px solid var(--border-color); display: flex; justify-content: center;
-  height: calc(54px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 50; background: var(--nav-bg);
+  border-top: 1px solid var(--border); display: flex; padding-bottom: env(safe-area-inset-bottom);
 }
-.bottom-nav-inner { display: flex; width: 100%; max-width: 1080px; }
-.nav-item {
-  flex: 1; border: none; background: transparent; color: var(--text-muted);
-  font-size: 0.88rem; font-weight: 700; cursor: pointer; border-top: 3px solid transparent;
+.nav-btn { flex: 1; border: none; background: transparent; color: var(--sub); padding: 10px 4px; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+.nav-btn.active { color: var(--accent); }
+#authOverlay {
+  position: fixed; inset: 0; z-index: 100; background: var(--bg);
+  display: flex; align-items: center; justify-content: center; padding: 20px;
 }
-.nav-item.active { color: var(--text-brand); border-top-color: var(--text-brand); }
-.auth-overlay { position: fixed; inset: 0; z-index: 999; background: var(--bg-page); display: flex; align-items: center; justify-content: center; padding: 20px; }
-.auth-box { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 24px 20px; width: 100%; max-width: 340px; text-align: center; box-shadow: var(--shadow); }
-.auth-input { width: 100%; padding: 10px 12px; font-size: 1rem; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 12px; text-align: center; background: var(--bg-page); color: var(--text-main); }
-.auth-submit { width: 100%; padding: 10px; font-size: 0.95rem; font-weight: 700; border: none; border-radius: 8px; background: #1A73E8; color: #FFF; cursor: pointer; }
-.auth-err { color: #E53E3E; font-size: 0.8rem; margin-top: 8px; min-height: 1.2em; }
-.news-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; font-size:0.8em; color:var(--sub); }
-.unread-badge { background:var(--accent); color:#FFF; padding:2px 9px; border-radius:999px; font-weight:600; font-size:0.85em; }
-.news-card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px; cursor:pointer; transition:opacity .25s ease, border-color .2s ease; align-self:start; }
-.news-card.is-read { opacity:0.52; }
-.news-meta { display:flex; justify-content:space-between; align-items:center; font-size:0.78em; color:var(--sub); margin-bottom:5px; }
-.news-cat { font-weight:700; color:var(--accent); }
-.news-status { font-size:0.9em; padding:1px 6px; border-radius:4px; background:var(--bg); }
-.news-title { font-weight:600; line-height:1.45; }
-.news-drawer { max-height:0; opacity:0; overflow:hidden; transition:max-height .32s ease, opacity .25s ease, margin-top .25s ease; }
-.news-card.open .news-drawer { max-height:520px; opacity:1; margin-top:10px; padding-top:10px; border-top:1px dashed var(--border); }
-.news-summary { font-weight:600; color:var(--accent); margin-bottom:6px; font-size:0.92em; line-height:1.45; }
-.news-points { padding-left:18px; font-size:0.88em; color:var(--text); }
-.news-points li { margin-bottom:4px; }
-
+.auth-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; width: 100%; max-width: 340px; text-align: center; }
+.auth-in { width: 100%; padding: 10px; margin: 14px 0; border: 1px solid var(--border); border-radius: 8px; text-align: center; font-size: 1.1rem; background: var(--bg); color: var(--text); }
+.auth-btn { width: 100%; padding: 10px; border: none; border-radius: 8px; background: var(--accent); color: #FFF; font-size: 1rem; font-weight: 700; cursor: pointer; }
+.auth-err { color: var(--red); font-size: 0.82rem; margin-top: 8px; min-height: 1.2em; }
 </style>
 </head>
 <body>
-<div id="authOverlay" class="auth-overlay" style="display:none;">
+
+<div id="authOverlay">
   <div class="auth-box">
-    <h2 style="margin:0 0 8px 0;font-size:1.15rem;">MaX 隨身助手</h2>
-    <p style="margin:0 0 16px 0;font-size:0.85rem;color:var(--text-muted);">請輸入通行碼進入系統</p>
-    <input id="passInput" class="auth-input" type="password" inputmode="numeric" placeholder="輸入通行碼">
-    <button id="passBtn" class="auth-submit" type="button">進入</button>
+    <h3>MaX 隨身助手</h3>
+    <p style="font-size:0.85rem;color:var(--sub);margin-top:6px;">請輸入通行碼解鎖</p>
+    <input id="pinInput" class="auth-in" type="password" inputmode="numeric" placeholder="輸入通行碼">
+    <button class="auth-btn" onclick="login()">進入系統</button>
     <div id="authErr" class="auth-err"></div>
   </div>
 </div>
 
 <header class="top-bar">
-  <div class="title-wrap">
+  <div class="top-left">
     <span class="app-title">MaX 隨身助手</span>
-    <span id="updateTime" class="update-time">載入中...</span>
+    <span id="updAt" class="upd-time">載入中...</span>
   </div>
-  <div class="controls-wrap">
-    <button type="button" class="font-btn active" data-size="normal">標準</button>
-    <button type="button" class="font-btn" data-size="large">大字</button>
-    <button type="button" class="font-btn" data-size="xlarge">特大</button>
-    <button type="button" id="themeBtn" class="theme-btn">☀️</button>
+  <div class="top-ctrl">
+    <button class="ctrl-btn active" data-font="normal" onclick="applyFont('normal')">標準</button>
+    <button class="ctrl-btn" data-font="large" onclick="applyFont('large')">大字</button>
+    <button class="ctrl-btn" data-font="xlarge" onclick="applyFont('xlarge')">特大</button>
+    <button class="ctrl-btn" id="themeBtn" onclick="toggleTheme()">日/夜</button>
   </div>
 </header>
 
-<section id="tab-1" class="tab-section active">
-  <div class="deal-filters" id="dealFilters">
-    <button type="button" class="deal-pill active" data-dcat="all">全部</button>
-    <button type="button" class="deal-pill" data-dcat="px">量販</button>
-    <button type="button" class="deal-pill" data-dcat="cvs">超商</button>
-    <button type="button" class="deal-pill" data-dcat="free">免費</button>
-    <button type="button" class="deal-pill" data-dcat="delivery">外送</button>
-    <button type="button" class="deal-pill" data-dcat="local">地區</button>
-    <button type="button" class="deal-pill" data-dcat="gamefree">限免</button>
-  </div>
-  <div class="deal-grid" id="dealGrid"></div>
-</section>
-<section id="tab-2" class="tab-section"><div class="container" style="padding-top:12px;"><div class="empty-box">市場觀察容器就緒</div></div></section>
+<main class="container">
+  <section id="tab-1" class="tab-section active">
+    <div id="dealFilters" class="deal-filters">
+      <button class="deal-chip active" data-cat="all">全部</button>
+      <button class="deal-chip" data-cat="px">量販</button>
+      <button class="deal-chip" data-cat="cvs">超商</button>
+      <button class="deal-chip" data-cat="free">免費</button>
+      <button class="deal-chip" data-cat="delivery">外送</button>
+      <button class="deal-chip" data-cat="local">地區</button>
+      <button class="deal-chip" data-cat="gamefree">限免</button>
+    </div>
+    <div id="dealGrid" class="deal-grid"></div>
+  </section>
 
-<section id="tab-3" class="tab-section">
-  <div id="newsFilters" class="pills">
-    <button type="button" class="pill active" data-ncat="all">全部</button>
-    <button type="button" class="pill" data-ncat="tw">台灣要聞</button>
-    <button type="button" class="pill" data-ncat="intl">國際快譯</button>
-    <button type="button" class="pill" data-ncat="yt">影音精華報</button>
-  </div>
-  <div class="news-bar">
-    <span>72H 未讀保留池・已讀跨日自動清除</span>
-    <span id="newsUnreadBadge" class="unread-badge">未讀 0 則</span>
-  </div>
-  <div id="newsGrid" class="grid-auto"></div>
-</section>
+  <section id="tab-2" class="tab-section">
+    <div id="mktBoard" class="mkt-board"></div>
+    <div class="stk-bar">
+      <input id="stkInput" class="stk-in" placeholder="輸入代號 (例: 2330)">
+      <button class="stk-add" onclick="addWatch()">新增</button>
+    </div>
+    <div id="stkList"></div>
+  </section>
 
-<section id="tab-4" class="tab-section"><div class="container" style="padding-top:12px;"><div class="empty-box">私人助手容器就緒</div></div></section>
+  <section id="tab-3" class="tab-section">
+    <div class="news-head">
+      <span>72H 未讀保留池・已讀跨日自動清除</span>
+      <span id="unreadBadge" class="unread-badge">未讀 0 則</span>
+    </div>
+    <div id="newsFilters" class="news-filters">
+      <button class="news-chip active" data-ncat="all">全部</button>
+      <button class="news-chip" data-ncat="tw">台灣要聞</button>
+      <button class="news-chip" data-ncat="intl">國際快譯</button>
+      <button class="news-chip" data-ncat="yt">影音精華報</button>
+    </div>
+    <div id="newsList" class="news-grid"></div>
+  </section>
 
-<nav class="bottom-nav" id="bottomNav">
-  <div class="bottom-nav-inner">
-    <button type="button" class="nav-item active" data-tab="1">每日優惠</button>
-    <button type="button" class="nav-item" data-tab="2">市場觀察</button>
-    <button type="button" class="nav-item" data-tab="3">要聞速讀</button>
-    <button type="button" class="nav-item" id="navAiBtn" data-tab="4" style="display:none;">私人助手</button>
-  </div>
+  <section id="tab-4" class="tab-section">
+    <div style="padding:20px;background:var(--card);border-radius:12px;border:1px solid var(--border);text-align:center;color:var(--sub);">私人 AI 隨身助手（管理員專屬）</div>
+  </section>
+</main>
+
+<nav class="bottom-nav">
+  <button class="nav-btn active" data-tab="tab-1">每日優惠</button>
+  <button class="nav-btn" data-tab="tab-2">市場觀察</button>
+  <button class="nav-btn" data-tab="tab-3">要聞速讀</button>
+  <button class="nav-btn" id="navTab4" data-tab="tab-4" style="display:none;">AI助手</button>
 </nav>
 
 <script>
-window.APP_DATA = null;
-window._dealsCache = [];
-window._dealCat = 'all';
+var KEY_ROLE = 'max_helper_role_v025';
+var KEY_FONT = 'max_helper_font_v025';
+var KEY_THEME = 'max_helper_theme_v025';
+var KEY_READ = 'max_helper_news_read_v025';
+window.APP_DATA = { deals: [], market: {}, news: [] };
 
-function escDealHtml(str) {
-  return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+function escHtml(s) {
+  return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
+/* 分頁 1 專屬邏輯（商家 - 品牌 - 商品三層結構） */
+var curDealCat = 'all';
 function drawDeals() {
   var grid = document.getElementById('dealGrid');
   if (!grid) return;
-  var cat = window._dealCat || 'all';
-  var list = window._dealsCache || [];
+  var list = (window.APP_DATA && window.APP_DATA.deals) ? window.APP_DATA.deals : [];
   var filtered = [];
-  var i, item;
-  for (i = 0; i < list.length; i++) {
-    item = list[i];
-    if (!item) continue;
-    if (cat === 'all') {
-      if (item.category !== 'gamefree') filtered.push(item);
-    } else if (item.category === cat) {
-      filtered.push(item);
+  for (var i = 0; i < list.length; i++) {
+    var it = list[i];
+    if (curDealCat === 'all') {
+      if (it.category !== 'gamefree') filtered.push(it);
+    } else if (it.category === curDealCat) {
+      filtered.push(it);
     }
   }
-  grid.className = (cat === 'gamefree') ? 'deal-grid is-gamefree' : 'deal-grid';
+  grid.className = (curDealCat === 'gamefree') ? 'deal-grid is-gf' : 'deal-grid';
   if (!filtered.length) {
     grid.innerHTML = '<div class="deal-empty">目前無符合嚴格門檻之新優惠</div>';
     return;
   }
-  var html = [];
-  for (i = 0; i < filtered.length; i++) {
-    item = filtered[i];
-    var isGame = (item.category === 'gamefree' && item.link);
-    var tagOpen = isGame ? '<a class="deal-card" href="' + escDealHtml(item.link) + '" target="_blank" rel="noopener noreferrer">' : '<div class="deal-card">';
-    var tagClose = isGame ? '</a>' : '</div>';
-    var badge = item.is_low ? '<span class="deal-low-badge">🏆 史低</span>' : '';
-    var storeTxt = escDealHtml(item.store || '');
-    var titleTxt = escDealHtml(item.title || '');
-    var priceTxt = escDealHtml(item.unit_price || '');
-    var tipTxt = escDealHtml(item.tip || '');
-    html.push(
-      tagOpen +
-      '<div>' +
-      '<div class="deal-store">' + storeTxt + '</div>' +
-      '<div class="deal-title">' + titleTxt + '</div>' +
-      '<div class="deal-price">' + priceTxt + '</div>' +
-      '</div>' +
-      '<div class="deal-tip">' + badge + tipTxt + '</div>' +
-      tagClose
-    );
+  var html = '';
+  for (var j = 0; j < filtered.length; j++) {
+    var d = filtered[j];
+    var lowTag = d.is_low ? '<span class="deal-low">🏆 史低</span>' : '';
+    var makerHtml = d.maker ? '<div class="deal-maker">' + escHtml(d.maker) + '</div>' : '';
+    var linkHtml = d.link ? '<a class="deal-link" href="' + escHtml(d.link) + '" target="_blank" rel="noopener">前往領取</a>' : '';
+    html += '<div class="deal-card">'
+      + '<div>'
+      + '<div class="deal-store">' + escHtml(d.store) + '</div>'
+      + makerHtml
+      + '<div class="deal-title">' + escHtml(d.title) + '</div>'
+      + '</div>'
+      + '<div>'
+      + '<div class="deal-price">' + escHtml(d.unit_price) + '</div>'
+      + '<div class="deal-tip">' + lowTag + escHtml(d.tip) + '</div>'
+      + linkHtml
+      + '</div>'
+      + '</div>';
   }
-  grid.innerHTML = html.join('');
+  grid.innerHTML = html;
 }
-
-window.renderTab1 = function(data) {
-  window._dealsCache = (data && data.deals && data.deals.length) ? data.deals : [];
-  var box = document.getElementById('dealFilters');
-  if (box && !box._bound) {
-    box._bound = true;
-    box.onclick = function(e) {
-      var btn = e.target || e.srcElement;
-      if (!btn || !btn.getAttribute) return;
-      var c = btn.getAttribute('data-dcat');
-      if (!c) return;
-      window._dealCat = c;
-      var pills = box.getElementsByClassName('deal-pill');
-      for (var j = 0; j < pills.length; j++) {
-        pills[j].className = (pills[j].getAttribute('data-dcat') === c) ? 'deal-pill active' : 'deal-pill';
-      }
-      drawDeals();
-    };
+window.renderTab1 = function() {
+  var bar = document.getElementById('dealFilters');
+  if (bar && !bar.getAttribute('data-bound')) {
+    bar.setAttribute('data-bound', '1');
+    var btns = bar.querySelectorAll('.deal-chip');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].onclick = function() {
+        for (var k = 0; k < btns.length; k++) btns[k].className = 'deal-chip';
+        this.className = 'deal-chip active';
+        curDealCat = this.getAttribute('data-cat') || 'all';
+        drawDeals();
+      };
+    }
   }
   drawDeals();
 };
-window.renderTab2 = window.renderTab2 || function(data) {};
 
-(function() {
-  var KEY_ROLE = 'max_helper_role_v025', KEY_FONT = 'max_helper_font_v025';
-  var KEY_THEME = 'max_helper_theme_v025', KEY_READ = 'max_helper_news_read_v025';
-  var currentNewsCat = 'all', openNewsMap = {};
-
-  function qs(s) { return document.querySelector(s); }
-  function qsa(s) { return document.querySelectorAll(s); }
-  function esc(str) {
-    return !str ? '' : String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+/* 分頁 2：市場觀察 */
+window.renderTab2 = function() {
+  var m = (window.APP_DATA && window.APP_DATA.market) || {};
+  var tse = m.tse || {};
+  var bd = document.getElementById('mktBoard');
+  if (bd) {
+    var up = (tse.chg || 0) >= 0;
+    var clr = up ? '#F87171' : '#4ADE80';
+    var arr = up ? '▲' : '▼';
+    bd.innerHTML = '<div class="mkt-top"><div>加權指數</div><div style="font-size:1.25rem;font-weight:800;color:' + clr + ';">'
+      + (tse.price || '--') + ' ' + arr + Math.abs(tse.chg || 0) + ' (' + (tse.pct || 0) + '%)</div></div>'
+      + '<div class="mkt-sub"><div>量能：' + (tse.vol || '--') + '</div><div>漲跌家：' + (tse.up_down || '--') + '</div><div>櫃買：' + (tse.otc_pct || 0) + '%</div></div>';
   }
+  var sl = document.getElementById('stkList');
+  if (sl) {
+    var stks = m.stocks || [];
+    var out = '';
+    for (var i = 0; i < stks.length; i++) {
+      var s = stks[i];
+      var sup = (s.chg || 0) >= 0;
+      var sclr = sup ? 'var(--red)' : 'var(--green)';
+      out += '<div class="stk-row"><div><b>' + escHtml(s.code) + '</b> ' + escHtml(s.name || '') + '</div>'
+        + '<div style="color:' + sclr + ';font-weight:700;">' + s.price + ' ' + (sup ? '▲' : '▼') + Math.abs(s.chg || 0) + ' (' + (s.pct || 0) + '%)</div></div>';
+    }
+    sl.innerHTML = out;
+  }
+};
+function addWatch() {}
+
+/* 分頁 3：要聞速讀（完整 72H 過濾＋跨日清除＋未讀置頂/已讀沉底） */
+(function() {
+  var curNcat = 'all';
+  var CAT_LABEL = { tw: '台灣要聞', intl: '國際快譯', yt: '影音精華報' };
+
   function todayStr() {
     var d = new Date();
     return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
-  }
-  function getReadMap() {
-    try { return JSON.parse(localStorage.getItem(KEY_READ) || '{}'); } catch (e) { return {}; }
-  }
-  function setReadMap(m) {
-    try { localStorage.setItem(KEY_READ, JSON.stringify(m)); } catch (e) {}
-  }
-
-  (function() {
-  var currentNcat = 'all';
-  var cachedNews = [];
-  var CAT_MAP = { tw: '台灣要聞', intl: '國際快譯', yt: '影音精華報' };
-
-  function escHtml(s) {
-    return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
   function getReadMap() {
     var raw = {};
@@ -463,99 +329,157 @@ window.renderTab2 = window.renderTab2 || function(data) {};
     return clean;
   }
   function drawNews() {
-    var grid = document.getElementById('newsGrid');
-    var badge = document.getElementById('newsUnreadBadge');
-    if (!grid) return;
-    var readMap = getReadMap();
+    var box = document.getElementById('newsList');
+    var badge = document.getElementById('unreadBadge');
+    if (!box) return;
+    var list = (window.APP_DATA && window.APP_DATA.news) || [];
+    var rmap = getReadMap();
     var nowSec = Math.floor((new Date()).getTime() / 1000);
     var cutoff = nowSec - 259200;
-    var catLabel = { tw: '台灣重聞', intl: '國際快譯', yt: '影音精華報' };
     var unread = [], readList = [], unreadTotal = 0;
-    for (var i = 0; i < cachedNews.length; i++) {
-      var item = cachedNews[i];
-      if (!item || !item.id || (item.ts && item.ts < cutoff)) continue;
-      var isRead = !!readMap[item.id];
+
+    for (var i = 0; i < list.length; i++) {
+      var n = list[i];
+      if (!n || !n.id || (n.ts && n.ts < cutoff)) continue;
+      var isRead = !!rmap[n.id];
       if (!isRead) unreadTotal++;
-      if (currentNcat !== 'all' && item.cat !== currentNcat && item.cat !== catLabel[currentNcat]) continue;
-      if (isRead) { readList.push(item); } else { unread.push(item); }
+      if (curNcat !== 'all' && n.cat !== curNcat && n.cat !== CAT_LABEL[curNcat]) continue;
+      if (isRead) { readList.push(n); } else { unread.push(n); }
     }
     if (badge) badge.textContent = '未讀 ' + unreadTotal + ' 則';
-    var list = unread.concat(readList);
-    if (!list.length) {
-      grid.innerHTML = '<div class="news-card">目前無符合墝件的 72 小時內要聞</div>';
+    var merged = unread.concat(readList);
+    if (!merged.length) {
+      box.innerHTML = '<div class="deal-empty">目前無符合條件的 72 小時內要聞</div>';
       return;
     }
-    var html = [];
-    for (var j = 0; j < list.length; j++) {
-      var n = list[j];
-      var rFlag = !!readMap[n.id];
-      var pts = n.bullets || n.bullets || [];
-      var liHtml = '';
-      for (var p = 0; p < pts.length; p++) { liHtml += '<li>' + escHtml(pts[p]) + '</li>'; }
-      var cText = catLabel[n.cat] || n.cat || '要聞';
-      html.push(
-        '<div class="news-card' + (rFlag ? ' is-read' : '') + '" data-nid="' + escHtml(n.id) + '">' +
-          '<div class="news-meta"><span class="news-cat">' + escHtml(cText) + '</span><span>' + escHtml(n.time) + ' <b class="news-status">' + (rFlag ? '嵲讀' : '木讠') + '</b></span></div>' +
-          '<div class="news-title">' + escHtml(n.title) + '</div>' +
-          '<div class="news-drawer"><div class="news-summary">' + escHtml(n.summary) + '</div><ul class="news-points">' + liHtml + '</ul></div>' +
-        '</div>'
-      );
+    var html = '';
+    for (var j = 0; j < merged.length; j++) {
+      var item = merged[j];
+      var rFlag = !!rmap[item.id];
+      var pts = '';
+      var arr = item.bullets || [];
+      for (var p = 0; p < arr.length; p++) pts += '<li>' + escHtml(arr[p]) + '</li>';
+      var cText = CAT_LABEL[item.cat] || item.cat || '要聞';
+      html += '<div class="news-card' + (rFlag ? ' is-read' : '') + '" data-nid="' + escHtml(item.id) + '">'
+        + '<div class="news-meta"><span class="news-cat">' + escHtml(cText) + '</span><span class="news-status">' + (rFlag ? '已讀' : '未讀') + '</span></div>'
+        + '<div class="news-title">' + escHtml(item.title) + '</div>'
+        + '<div class="news-drawer">'
+        + '<div class="news-sum">' + escHtml(item.summary) + '</div>'
+        + '<ul class="news-pts">' + pts + '</ul>'
+        + '</div>'
+        + '</div>';
     }
-    grid.innerHTML = html.join('');
-    var cards = grid.getElementsByClassName('news-card');
+    box.innerHTML = html;
+    var cards = box.querySelectorAll('.news-card');
     for (var c = 0; c < cards.length; c++) {
       cards[c].onclick = function() {
-        var nid = this.getAttribute('data-nid');
-        if (!nid) return;
-        if (this.className.indexOf('open') !== -1) {
+        var isOpen = this.className.indexOf('open') !== -1;
+        if (isOpen) {
           drawNews();
           return;
         }
         this.className += ' open';
-        if (this.className.indexOf('is-read') === -1) {
+        var nid = this.getAttribute('data-nid');
+        if (nid && this.className.indexOf('is-read') === -1) {
           this.className += ' is-read';
-          var st = this.getElementsByClassName('news-status')[0];
+          var st = this.querySelector('.news-status');
           if (st) st.textContent = '已讀';
-          var rm = getReadMap();
-          rm[nid] = todayStr();
-          try { localStorage.setItem(KEY_READ, JSON.stringify(rm)); } catch (e) {}
-          var b = document.getElementById('newsUnreadBadge');
-          if (b) {
-            var cur = parseInt((b.textContent || '').replace(/\D/g, ''), 10) || 0;
-            if (cur > 0) b.textContent = '未讠 ' + (cur - 1) + ' 則';
+          var m = getReadMap();
+          m[nid] = todayStr();
+          try { localStorage.setItem(KEY_READ, JSON.stringify(m)); } catch (e) {}
+          if (badge) {
+            var cur = parseInt((badge.textContent || '').replace(/\D/g, ''), 10) || 0;
+            if (cur > 0) badge.textContent = '未讀 ' + (cur - 1) + ' 則';
           }
         }
       };
     }
   }
-  var fBox = document.getElementById('newsFilters');
-  if (fBox) {
-    var btns = fBox.getElementsByTagName('button');
-    for (var b = 0; b < btns.length; b++) {
-      btns[b].onclick = function() {
-        for (var k = 0; k < btns.length; k++) { btns[k].className = btns[k].className.replace(/\s*\bactive\b/g, ''); }
-        this.className += ' active';
-        currentNcat = this.getAttribute('data-ncat') || 'all';
-        drawNews();
-      };
+  window.renderTab3 = function() {
+    var bar = document.getElementById('newsFilters');
+    if (bar && !bar.getAttribute('data-bound')) {
+      bar.setAttribute('data-bound', '1');
+      var btns = bar.querySelectorAll('.news-chip');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].onclick = function() {
+          for (var k = 0; k < btns.length; k++) btns[k].className = 'news-chip';
+          this.className = 'news-chip active';
+          curNcat = this.getAttribute('data-ncat') || 'all';
+          drawNews();
+        };
+      }
     }
-  }
-  window.renderTab3 = function(data) {
-    cachedNews = (data && data.news) ? data.news : [];
     drawNews();
   };
 })();
-  function applyTheme(d){document.body.classList[d?'add':'remove']('dark-mode');qs('#themeBtn').textContent=d?'🌙':'☀️';}
-  var st=localStorage.getItem(KEY_THEME);if(st==='dark'||st==='light')applyTheme(st==='dark');else{var m=new Date().getHours()*60+new Date().getMinutes();applyTheme(m>=1110||m<360);}
-  qs('#themeBtn').addEventListener('click',function(){var n=!document.body.classList.contains('dark-mode');localStorage.setItem(KEY_THEME,n?'dark':'light');applyTheme(n);});
-  function applyFont(sz){var h=document.documentElement;h.classList.remove('font-large','font-xlarge');if(sz==='large')h.classList.add('font-large');if(sz==='xlarge')h.classList.add('font-xlarge');var fb=qsa('.font-btn');for(var i=0;i<fb.length;i++)fb[i].classList[fb[i].getAttribute('data-size')===sz?'add':'remove']('active');localStorage.setItem(KEY_FONT,sz);}
-  applyFont(localStorage.getItem(KEY_FONT)||'normal');var fBtns=qsa('.font-btn');for(var f=0;f<fBtns.length;f++)fBtns[f].addEventListener('click',function(){applyFont(this.getAttribute('data-size'));});
-  var navs=qsa('.nav-item');for(var n=0;n<navs.length;n++)navs[n].addEventListener('click',function(){var tid=this.getAttribute('data-tab');for(var k=0;k<navs.length;k++)navs[k].classList.remove('active');this.classList.add('active');var secs=qsa('.tab-section');for(var j=0;j<secs.length;j++)secs[j].classList.remove('active');qs('#tab-'+tid).classList.add('active');document.body.classList[tid==='4'?'add':'remove']('mode-b');if(tid!=='4')document.body.style.height='';});
-  function loadData(){var xhr=new XMLHttpRequest();xhr.open('GET','data.json?t='+Date.now(),true);xhr.onreadystatechange=function(){if(xhr.readyState===4&&xhr.status===200){try{window.APP_DATA=JSON.parse(xhr.responseText);if(window.APP_DATA.updated_at)qs('#updateTime').textContent='更新 '+window.APP_DATA.updated_at;window.renderTab1(window.APP_DATA);window.renderTab2(window.APP_DATA);window.renderTab3(window.APP_DATA);}catch(e){qs('#updateTime').textContent='資料格式異常';}}};xhr.send();}
-  function unlock(r){qs('#authOverlay').style.display='none';qs('#navAiBtn').style.display=(r==='admin')?'block':'none';loadData();}
-  function login(){var v=(qs('#passInput').value||'').replace(/^\s+|\s+$/g,'');if(v==='9999'||v==='8888'){var r=(v==='9999')?'admin':'guest';localStorage.setItem(KEY_ROLE,r);unlock(r);}else qs('#authErr').textContent='通行碼錯誤，請重新輸入';}
-  qs('#passBtn').addEventListener('click',login);qs('#passInput').addEventListener('keydown',function(e){if(e.key==='Enter'||e.keyCode===13)login();});
-  var sr=localStorage.getItem(KEY_ROLE);if(sr==='admin'||sr==='guest')unlock(sr);else qs('#authOverlay').style.display='flex';
+
+/* 外殼全域控制（字級、日夜、登入驗證、資料載入） */
+function applyFont(sz) {
+  document.documentElement.className = sz === 'large' ? 'font-large' : (sz === 'xlarge' ? 'font-xlarge' : '');
+  localStorage.setItem(KEY_FONT, sz);
+  var btns = document.querySelectorAll('[data-font]');
+  for (var i = 0; i < btns.length; i++) btns[i].className = btns[i].getAttribute('data-font') === sz ? 'ctrl-btn active' : 'ctrl-btn';
+}
+function applyTheme(t) {
+  document.body.className = t === 'dark' ? 'dark' : '';
+  localStorage.setItem(KEY_THEME, t);
+}
+function toggleTheme() {
+  applyTheme(document.body.className === 'dark' ? 'light' : 'dark');
+}
+function unlock(role) {
+  document.getElementById('authOverlay').style.display = 'none';
+  if (role === 'admin') document.getElementById('navTab4').style.display = 'block';
+  loadData();
+}
+function login() {
+  var v = (document.getElementById('pinInput').value || '').replace(/^\s+|\s+$/g, '');
+  if (v === '9999' || v === '8888') {
+    var r = v === '9999' ? 'admin' : 'guest';
+    localStorage.setItem(KEY_ROLE, r);
+    unlock(r);
+  } else {
+    var err = document.getElementById('authErr');
+    if (err) err.textContent = '通行碼錯誤，請重新輸入';
+  }
+}
+function loadData() {
+  var xhr = new XMLHttpRequest();
+  xhr.open('GET', 'data.json?t=' + Date.now(), true);
+  xhr.onreadystatechange = function() {
+    if (xhr.readyState === 4 && xhr.status === 200) {
+      try {
+        window.APP_DATA = JSON.parse(xhr.responseText);
+        document.getElementById('updAt').textContent = '更新 ' + (window.APP_DATA.updated_at || '');
+        window.renderTab1(); window.renderTab2(); window.renderTab3();
+      } catch (e) {}
+    }
+  };
+  xhr.send();
+}
+var navs = document.querySelectorAll('.nav-btn');
+for (var i = 0; i < navs.length; i++) {
+  navs[i].onclick = function() {
+    for (var j = 0; j < navs.length; j++) navs[j].className = 'nav-btn';
+    this.className = 'nav-btn active';
+    var tid = this.getAttribute('data-tab');
+    var secs = document.querySelectorAll('.tab-section');
+    for (var s = 0; s < secs.length; s++) secs[s].className = secs[s].id === tid ? 'tab-section active' : 'tab-section';
+  };
+}
+document.getElementById('pinInput').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter' || e.keyCode === 13) login();
+});
+(function init() {
+  var f = localStorage.getItem(KEY_FONT); if (f) applyFont(f);
+  var th = localStorage.getItem(KEY_THEME);
+  if (th) applyTheme(th);
+  else {
+    var mins = new Date().getHours() * 60 + new Date().getMinutes();
+    if (mins >= 1110 || mins < 360) applyTheme('dark');
+  }
+  var role = localStorage.getItem(KEY_ROLE);
+  if (role === 'admin' || role === 'guest') unlock(role);
 })();
 </script>
 </body>

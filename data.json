@@ -1,27 +1,50 @@
 {
-  "updated_at": "12/19 01:31",
+  "updated_at": "12/19 02:06",
   "deals": [
     {
-      "category": "px",
-      "store": "全聯",
-      "title": "不倒翁金拉麵原味",
-      "unit_price": "$14 / 包",
-      "tip": "雙12活動期間",
+      "category": "local",
+      "store": "高雄",
+      "maker": "",
+      "title": "壽山動物園小虎12月20日歡度周歲！穿戴老虎裝扮免費入園",
+      "unit_price": "$0 / 人",
+      "tip": "活動日期：12月20日，穿戴老虎裝扮即可免費入園",
       "link": "",
       "is_low": false
     },
     {
-      "category": "px",
-      "store": "全聯",
-      "title": "盛香珍五香瓜子",
-      "unit_price": "$31 / 包",
-      "tip": "雙12活動期間",
+      "category": "cvs",
+      "store": "7-11",
+      "maker": "",
+      "title": "拿鐵6折",
+      "unit_price": "$27 / 杯",
+      "tip": "活動日期：五六日咖啡優惠",
       "link": "",
-      "is_low": false
+      "is_low": true
+    },
+    {
+      "category": "cvs",
+      "store": "7-11",
+      "maker": "",
+      "title": "奶茶買2送2",
+      "unit_price": "$30 / 杯",
+      "tip": "活動日期：五六日咖啡優惠",
+      "link": "",
+      "is_low": true
+    },
+    {
+      "category": "cvs",
+      "store": "全家",
+      "maker": "",
+      "title": "冬至全家寄杯買5送5",
+      "unit_price": "$22.5 / 杯",
+      "tip": "活動日期：冬至期間",
+      "link": "",
+      "is_low": true
     },
     {
       "category": "gamefree",
       "store": "Epic Games",
+      "maker": "",
       "title": "PlateUp!",
       "unit_price": "$0 / 永久領取",
       "tip": "Epic 官方限時免費・點擊直連領取",
@@ -31,6 +54,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
+      "maker": "",
       "title": "Train Simulator Classic",
       "unit_price": "$0 / 永久領取",
       "tip": "Steam 100% 限時免費・點擊直連入庫",
@@ -40,6 +64,17 @@
     {
       "category": "gamefree",
       "store": "Steam",
+      "maker": "",
+      "title": "HITMAN WOA - The Undying Pack",
+      "unit_price": "$0 / 永久領取",
+      "tip": "Steam 100% 限時免費・點擊直連入庫",
+      "link": "https://store.steampowered.com/app/2828470",
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "Steam",
+      "maker": "",
       "title": "《戰艦世界》— 入門包：Ishizuchi",
       "unit_price": "$0 / 永久領取",
       "tip": "Steam 100% 限時免費・點擊直連入庫",
@@ -49,6 +84,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
+      "maker": "",
       "title": "Vampire Party",
       "unit_price": "$0 / 永久領取",
       "tip": "Steam 100% 限時免費・點擊直連入庫",
@@ -58,6 +94,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
+      "maker": "",
       "title": "The Holiday Express",
       "unit_price": "$0 / 永久領取",
       "tip": "Steam 100% 限時免費・點擊直連入庫",
@@ -67,6 +104,7 @@
     {
       "category": "gamefree",
       "store": "Steam",
+      "maker": "",
       "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
       "unit_price": "$0 / 永久領取",
       "tip": "Steam 100% 限時免費・點擊直連入庫",

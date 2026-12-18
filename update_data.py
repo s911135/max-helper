@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 import os, re, json, time, hashlib, urllib.request, urllib.parse, requests
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
@@ -9,6 +9,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(BASE_DIR, 'data.json')
 HISTORY_FILE = os.path.join(BASE_DIR, 'history_prices.json')
 NEWS_CACHE_FILE = os.path.join(BASE_DIR, 'news_cache.json')
+DM_CACHE_FILE = os.path.join(BASE_DIR, 'dm_cache.json')
 CONFIG_FILE = os.path.join(BASE_DIR, 'config.json')
 
 NOISE_KW = ('5折起', '抽獎', '加價購', '開箱', '實測', '懶人包', '財報', '股價', '法說', '人事', '營收', 'Uber One', 'pandapro')
@@ -28,13 +29,13 @@ STD_PRICE_TABLE = {
     '衛生紙': 180, '抽取式衛生紙': 180, '洗衣精': 199, '鮮乳': 92, '牛奶': 92,
     '可樂': 35, '氣泡水': 29, '啤酒': 48, '雞胸肉': 59
 }
-RSS_QUERIES = [
-    '全聯 買一送一 OR 5折', '萬家福 OR 樂家康 OR 家樂福 買一送一 OR 5折',
-    '大全聯 OR 愛買 OR 美廉社 買一送一 OR 5折', '7-11 OR 全家 買一送一 OR 5折',
-    '星巴克 OR 路易莎 OR 85度C 買一送一', 'Uber Eats OR foodpanda 優惠碼 6折 OR 5折',
-    '免費 兌換 OR 領取 0元', 'site:' + 'ptt' + '.cc/bbs/Lifeismoney 情報 OR 省錢',
-    'site:' + 'threads' + '.net 買一送一 OR 5折', '生活 優惠 5折 OR 買一送一 台灣'
-]
+RSS_GROUPS = {
+    'px': ['全聯 買一送一 OR 5折', '萬家福 OR 樂家康 OR 家樂福 買一送一 OR 5折', '大全聯 OR 愛買 OR 美廉社 買一送一 OR 5折'],
+    'cvs': ['7-11 OR 全家 買一送一 OR 5折', '星巴克 OR 路易莎 OR 85度C 買一送一'],
+    'delivery': ['Uber Eats OR foodpanda 優惠碼 6折 OR 5折'],
+    'free': ['免費 兌換 OR 領取 0元'],
+    'local': ['site:' + 'ptt' + '.cc/bbs/Lifeismoney 情報 OR 省錢', 'site:' + 'threads' + '.net 買一送一 OR 5折', '生活 優惠 5折 OR 買一送一 台灣']
+}
 
 def load_json(path, default):
     if not os.path.exists(path):
@@ -75,7 +76,7 @@ def norm_brand(raw_store):
     return BRAND_ALIAS.get(s, next((v for k, v in BRAND_ALIAS.items() if k in s), s))
 
 def fetch_official_gamefree():
-    items, seen, hdr = [], set(), {'User-Agent': 'Mozilla/5.0'}
+    items, seen, hdr = [], set(), {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
     for cc in ('TW', 'US'):
         try:
             u1 = 'https://' + 'store-site-backend-static.' + 'ak.' + 'epicgames.com' + '/freeGamesPromotions?locale=zh-Hant&country=' + cc + '&allowCountries=' + cc
@@ -90,18 +91,37 @@ def fetch_official_gamefree():
                     ms = (e.get('catalogNs') or {}).get('mappings') or []
                     sg = (ms[0].get('pageSlug', '') if ms else (e.get('productSlug') or e.get('urlSlug') or '')).split('/')[0]
                     lk = ('https://' + 'store.' + 'epicgames.com' + '/zh-Hant/p/' + sg) if sg else ('https://' + 'store.' + 'epicgames.com' + '/zh-Hant/free-games')
-                    items.append({'category': 'gamefree', 'store': 'Epic Games', 'title': t, 'unit_price': '$0 / 永久領取', 'tip': 'Epic 官方限時免費・點擊直連領取', 'link': lk, 'is_low': False})
+                    items.append({'category': 'gamefree', 'store': 'Epic Games', 'maker': '', 'title': t, 'unit_price': '$0 / 永久領取', 'tip': 'Epic 官方限時免費・點擊直連領取', 'link': lk, 'is_low': False})
         except Exception as ex:
             print('[限免] Epic_' + cc + ' 略過:', ex)
     try:
-        u2 = 'https://' + 'store.' + 'steampowered.com' + '/search/results/?query&start=0&count=20&maxprice=free&specials=1&cc=tw&l=tchinese&json=1'
+        u2 = 'https://' + 'store.' + 'steampowered.com' + '/search/results/?query&start=0&count=25&maxprice=free&specials=1&cc=tw&l=tchinese&json=1'
         for sp in requests.get(u2, headers=hdr, timeout=15).json().get('items', []):
+            t = (sp.get('name') or '').strip()
             m = re.search(r'/apps/(\d+)/', sp.get('logo') or '')
-            if sp.get('name') and m:
-                items.append({'category': 'gamefree', 'store': 'Steam', 'title': sp['name'].strip(), 'unit_price': '$0 / 永久領取', 'tip': 'Steam 100% 限時免費・點擊直連入庫', 'link': 'https://' + 'store.' + 'steampowered.com' + '/app/' + m.group(1), 'is_low': False})
+            if t and m and t not in seen:
+                seen.add(t)
+                items.append({'category': 'gamefree', 'store': 'Steam', 'maker': '', 'title': t, 'unit_price': '$0 / 永久領取', 'tip': 'Steam 100% 限時免費・點擊直連入庫', 'link': 'https://' + 'store.' + 'steampowered.com' + '/app/' + m.group(1), 'is_low': False})
     except Exception as ex:
         print('[限免] Steam 略過:', ex)
+    try:
+        u3 = 'https://' + 'feeds.' + 'feedburner.com' + '/appshopper/ios/free'
+        r3 = requests.get(u3, headers=hdr, timeout=12)
+        if r3.status_code == 200 and r3.content:
+            root3 = ET.fromstring(r3.content)
+            for it in root3.findall('.//item')[:12]:
+                raw_t = (it.findtext('title') or '').strip()
+                lk = (it.findtext('link') or '').strip()
+                desc = re.sub(r'<[^>]+>', ' ', it.findtext('description') or '')
+                pm = re.search(r'\$(\d+(?:\.\d+)?)\s*->\s*Free', raw_t + ' ' + desc, re.I)
+                clean_t = re.sub(r'\s*\([^)]*\)\s*$', '', raw_t).strip()
+                if clean_t and pm and float(pm.group(1)) > 0 and clean_t not in seen:
+                    seen.add(clean_t)
+                    items.append({'category': 'gamefree', 'store': 'iOS / Mac', 'maker': '', 'title': clean_t, 'unit_price': '$0 / 原價 US$' + pm.group(1), 'tip': 'App Store 限時轉免費・點擊前往查看', 'link': lk, 'is_low': False})
+    except Exception as ex:
+        print('[限免] iOS 來源略過:', ex)
     return items
+
 def lookup_unit_price(title, raw_unit):
     u = str(raw_unit or '').strip()
     if re.match(r'^\$\d+(?:\.\d+)?\s*/', u):
@@ -114,27 +134,144 @@ def lookup_unit_price(title, raw_unit):
                 return f'${round(bp * 0.75, 1):g} / 件'
     return ''
 
+def is_not_expired(tip_text):
+    today = datetime.now().date()
+    m = re.findall(r'(?:(\d{4})[/-])?(\d{1,2})[/-](\d{1,2})', str(tip_text or ''))
+    if not m:
+        return True
+    last = m[-1]
+    try:
+        yr = int(last[0]) if last[0] else today.year
+        dt = datetime(yr, int(last[1]), int(last[2])).date()
+        if not last[0] and (dt - today).days < -180:
+            dt = datetime(yr + 1, int(last[1]), int(last[2])).date()
+        return dt >= today
+    except Exception:
+        return True
+
+def fetch_ptt_lifeismoney(limit=15):
+    posts = []
+    ptt_url = 'https://' + 'www.' + 'ptt.cc' + '/atom/Lifeismoney.xml'
+    hdr = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36', 'Cookie': 'over18=1'}
+    proto = 'http'
+    try:
+        r = requests.get(ptt_url, headers=hdr, timeout=12)
+        if r.status_code != 200:
+            return posts
+        root = ET.fromstring(r.content)
+        ns = {'a': proto + '://www.w3.org/2005/Atom'}
+        img_pat = re.compile(r'(' + proto + r's?://[^\s"<>]+?\.(?:jpg|jpeg|png|webp))', re.I)
+        for ent in root.findall('a:entry', ns)[:limit]:
+            t = (ent.findtext('a:title', default='', namespaces=ns) or '').strip()
+            if not t or any(nk in t for nk in NOISE_KW) or '[公告]' in t or '[問題]' in t:
+                continue
+            lk_el = ent.find('a:link', ns)
+            lk = lk_el.attrib.get('href', '') if lk_el is not None else ''
+            c_raw = ent.findtext('a:content', default='', namespaces=ns) or ''
+            imgs = []
+            for iu in img_pat.findall(c_raw):
+                iu_clean = iu.rstrip("'")
+                if iu_clean not in imgs:
+                    imgs.append(iu_clean)
+            txt = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', c_raw)).strip()
+            posts.append({'title': t, 'desc': txt[:360], 'link': lk, 'imgs': imgs[:3]})
+    except Exception as ex:
+        print('[PTT直連] 略過:', ex)
+    return posts
+
+def fetch_dm_ocr_deals(px_posts, client, dm_cache):
+    today_str = datetime.now().strftime('%Y-%m-%d')
+    out = []
+    hdr = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
+    for art in px_posts[:4]:
+        title = art.get('title', '')
+        img_urls = art.get('imgs') or []
+        if not img_urls:
+            continue
+        aid = hashlib.md5(title.encode('utf-8')).hexdigest()[:12]
+        cached = dm_cache.get(aid)
+        if cached and cached.get('date') == today_str:
+            out.extend(cached.get('items', []))
+            continue
+        img_parts = []
+        for iu in img_urls:
+            try:
+                ir = requests.get(iu, headers=hdr, timeout=10)
+                ct = ir.headers.get('Content-Type', 'image/jpeg').split(';')[0].strip()
+                if ir.status_code == 200 and len(ir.content) >= 35000 and ct.startswith('image/'):
+                    img_parts.append(types.Part.from_bytes(data=ir.content, mime_type=ct))
+            except Exception:
+                pass
+        if not img_parts:
+            continue
+        dm_prompt = (
+            f'今天日期是 {today_str}。請直接讀取圖片中的賣場 DM 或優惠截圖情報，嚴格遵守：'
+            '1.只提取圖片上明確寫出「買一送一」或「5折」且活動截止日 >= 今天的商品（上限15筆），若活動已過期或無商品請回傳空陣列 []。'
+            '2.家樂福一律改「萬家福」(超市改「樂家康」)、大潤發改「大全聯」。'
+            '3.照抄圖片上的製造品牌(maker)與完整商品名稱規格(title)，嚴禁推測圖片沒寫的字。'
+            '4.unit_price 必須換算為最小單件紅字均價「$數字 / 單位」，tip 必須寫出圖片上的活動日期與條件。'
+            '輸出純JSON陣列：[{"cat":"px","store":"通路商","maker":"製造品牌","title":"完整品名規格","unit_price":"$數字 / 單位","tip":"活動日期與條件"}]'
+        )
+        parsed = []
+        for idx_m, m in enumerate(['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']):
+            try:
+                res = client.models.generate_content(model=m, contents=[dm_prompt] + img_parts, config=types.GenerateContentConfig(response_mime_type='application/json'))
+                arr = json.loads(res.text or '[]')
+                if isinstance(arr, list):
+                    parsed = arr[:15]
+                    break
+            except Exception as ex:
+                print(f'[DM視覺] {m} 重試:', ex)
+                if idx_m == 1:
+                    time.sleep(4)
+        dm_cache[aid] = {'date': today_str, 'items': parsed}
+        out.extend(parsed)
+    return out
+
 def fetch_deals(history, cfg):
     gf = fetch_official_gamefree()
-    pool, seen = [], set()
-    for q in RSS_QUERIES:
-        for it in fetch_rss(q, limit=10):
-            t = (it.findtext('title') or '').strip()
-            if not t or t in seen or any(nk in t for nk in NOISE_KW):
-                continue
-            seen.add(t)
-            desc = re.sub(r'<[^>]+>', '', it.findtext('description') or '')[:320]
-            pool.append({'title': t, 'desc': desc})
+    dm_cache = load_json(DM_CACHE_FILE, {})
+    ptt_posts = fetch_ptt_lifeismoney(limit=15)
+    buckets = {k: [] for k in RSS_GROUPS}
+    seen = set()
+    for p in ptt_posts:
+        seen.add(p['title'])
+        buckets['px'].append(p)
+    for cat_key, q_list in RSS_GROUPS.items():
+        for q in q_list:
+            for it in fetch_rss(q, limit=8):
+                t = (it.findtext('title') or '').strip()
+                if not t or t in seen or any(nk in t for nk in NOISE_KW):
+                    continue
+                seen.add(t)
+                desc = re.sub(r'<[^>]+>', '', it.findtext('description') or '')[:320]
+                lk = (it.findtext('link') or '').strip()
+                buckets[cat_key].append({'title': t, 'desc': desc, 'link': lk, 'imgs': []})
+    pool = []
+    for idx in range(8):
+        for cat_key in ('px', 'cvs', 'delivery', 'free', 'local'):
+            if idx < len(buckets[cat_key]):
+                pool.append({'title': buckets[cat_key][idx]['title'], 'desc': buckets[cat_key][idx]['desc']})
+    api_key = cfg.get('gemini_api_key', '')
+    if not api_key:
+        print('[分頁1警告] config.json 缺少 gemini_api_key，略過 AI 解析')
+        return gf
+    client = genai.Client(api_key=api_key, http_options={'timeout': 60000})
+    dm_raw = fetch_dm_ocr_deals([x for x in ptt_posts if x.get('imgs')], client, dm_cache)
+    save_json(DM_CACHE_FILE, dm_cache)
+    today_str = datetime.now().strftime('%Y-%m-%d')
     prompt = (
-        '你是台灣省錢情報精算師。從以下標題與內文摘要篩選符合門檻的真實優惠輸出JSON陣列：'
+        f'今天日期是 {today_str}。你是台灣省錢情報精算師，請從以下情報篩選符合門檻且未過期的真實優惠輸出JSON陣列：'
         '1.量販(px)與超商(cvs)限5折或買一送一 2.免費(free)限$0好康 3.外送(delivery)含運費實付6折以下(註明優惠碼與台中可使用) 4.地區(local)純縣市簡稱(如台中、苗栗)。'
-        '規則：家樂福改「萬家福」(超市改「樂家康」)、大潤發改「大全聯」；嚴格規定 title 必須寫出「商品製造品牌＋完整品名與口味」(如「盛香珍五香瓜子」、「不倒翁金拉麵原味」)，若內文沒寫出具體品牌或口味則直接捨棄該筆！'
-        'unit_price 必須是「$數字 / 單位」(如 $22.5 / 杯)，嚴禁寫「5折 / 件」；tip 須寫出活動日期或支付條件。'
-        '格式：[{"cat":"px|cvs|free|delivery|local","store":"商家或純縣市","title":"製造品牌＋完整品名口味","unit_price":"$數字 / 單位","tip":"活動日期或支付明細"}]\n情報清單：\n'
-        + json.dumps(pool[:24], ensure_ascii=False)
+        '【規則】：'
+        'A.家樂福改「萬家福」(超市改「樂家康」)、大潤發改「大全聯」。'
+        'B.maker 填寫製造品牌(如「CITY CAFE」「星巴克」，無獨立品牌填空字串 "")，嚴禁推測未出現在原文的品牌。'
+        'C.title 照抄原文出現的真實商品或優惠活動名稱（如「特大杯美式買一送一」「全品項好友分享日買一送一」），嚴禁寫「指定商品」等空泛字眼。'
+        'D.活動日期若已早於今天直接捨棄；unit_price 必須是「$數字 / 單位」(如 $22.5 / 杯)，tip 須寫出活動日期或支付/優惠碼條件。'
+        '格式：[{"cat":"px|cvs|free|delivery|local","store":"商家或純縣市","maker":"製造品牌或空字串","title":"真實商品或活動名稱","unit_price":"$數字 / 單位","tip":"活動日期與攻略條件"}]\n情報清單：\n'
+        + json.dumps(pool[:30], ensure_ascii=False)
     )
     ai_items = []
-    client = genai.Client(api_key=cfg.get('gemini_api_key', ''), http_options={'timeout': 60000})
     for idx_m, m in enumerate(['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']):
         try:
             res = client.models.generate_content(model=m, contents=prompt, config=types.GenerateContentConfig(response_mime_type='application/json'))
@@ -143,17 +280,23 @@ def fetch_deals(history, cfg):
                 ai_items = d
                 break
         except Exception as ex:
-            print(f'[優惠AI] {m} 重試:', ex)
+            print(f'[優惠AI] {m} 錯誤:', ex)
             if idx_m == 1:
                 time.sleep(4)
-    valid = []
+    valid, seen_cards = [], set()
     ban_sub = ('指定商品', '暢銷飲品', '特選飲品', '精選商品', '部分商品')
     ban_exact = ('咖啡', '汽水', '餅乾', '洗衣精', '泡麵', '拉麵', '零食', '瓜子', '五香瓜子', '氣泡水', '啤酒', '鮮乳', '牛奶', '不倒翁拉麵')
-    for d in ai_items:
-        cat, store, title, tip = str(d.get('cat', '')).strip(), norm_brand(d.get('store', '')), str(d.get('title', '')).strip(), str(d.get('tip', '')).strip()
+    for d in (dm_raw + ai_items):
+        cat = str(d.get('cat', '')).strip()
+        store = norm_brand(d.get('store', ''))
+        maker = str(d.get('maker', '')).strip()
+        title = str(d.get('title', '')).strip()
+        tip = str(d.get('tip', '')).strip()
         if cat not in ('px', 'cvs', 'free', 'delivery', 'local') or not store or not title:
             continue
         if title in ban_exact or any(b in title for b in ban_sub) or any(nk in (title + tip) for nk in NOISE_KW):
+            continue
+        if not is_not_expired(tip):
             continue
         if cat == 'local':
             store = next((c for c in TW_CITIES if c in store), '')
@@ -164,17 +307,22 @@ def fetch_deals(history, cfg):
             continue
         if cat == 'delivery' and '台中' not in tip:
             tip = (tip + '・台中地區可使用').strip('・')
+        dedup_k = f'{cat}_{store}_{maker}_{title[:14]}'
+        if dedup_k in seen_cards:
+            continue
+        seen_cards.add(dedup_k)
         nm = re.search(r'(\d+(?:\.\d+)?)', up)
         pv = float(nm.group(1)) if nm else 0.0
         key = f'{store}_{title[:12]}'
-        prev = history.get(key)
+        old_key = key.replace('萬家福_', '家樂福_').replace('樂家康_', '家樂福超市_').replace('大全聯_', '大潤發_')
+        prev = history.get(key) if key in history else history.get(old_key)
         is_low = False
         if pv > 0 and (prev is None or pv < float(prev)):
             history[key] = pv
             is_low = True
-            send_tg(cfg, f'🏆 史低快報｜{store}\n{title}\n均價：{up}\n攻略：{tip}')
-        valid.append({'category': cat, 'store': store, 'title': title, 'unit_price': up, 'tip': tip, 'link': '', 'is_low': is_low})
-    print(f'[分頁1日誌] 限免:{len(gf)} 筆 | RSS原始:{len(pool)} 筆 | AI初篩:{len(ai_items)} 筆 | 守門員放行:{len(valid)} 筆')
+            send_tg(cfg, f'🏆 史低快報｜{store}\n{maker + " " if maker else ""}{title}\n均價：{up}\n攻略：{tip}')
+        valid.append({'category': cat, 'store': store, 'maker': maker, 'title': title, 'unit_price': up, 'tip': tip, 'link': '', 'is_low': is_low})
+    print(f'[分頁1日誌] 限免:{len(gf)} 筆 | PTT直連:{len(ptt_posts)} 筆 | RSS池:{len(pool)} 筆 | DM視覺:{len(dm_raw)} 筆 | 文字AI:{len(ai_items)} 筆 | 守門員放行:{len(valid)} 筆')
     return valid + gf
 
 def fetch_market(cfg, old_mkt):
@@ -261,7 +409,7 @@ def fetch_news(cfg, old_news, cache):
                 ts = int(email.utils.parsedate_to_datetime(it.findtext('pubDate') or '').timestamp())
             except Exception:
                 pass
-            candidates.append({'id': nid, 'category': cat, 'title': title, 'body': desc[:200], 'ts': ts})
+            candidates.append({'id': nid, 'cat': cat, 'title': title, 'body': desc[:200], 'ts': ts})
     batch = candidates[:15]
     ai_map = summarize_batch_gemini(batch, cfg.get('gemini_api_key', ''))
     new_items = []
