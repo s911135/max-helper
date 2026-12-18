@@ -215,6 +215,180 @@ def norm_brand(raw_store):
 
 def fetch_official_gamefree():
     items = []
+    hdr = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
+    try:
+        u1 = 'https://' + 'store-site-backend-static-ipv4.' + 'ak.' + 'epicgames.com' + '/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW'
+        r1 = requests.get(u1, headers=hdr, timeout=15).json()
+        els = r1.get('data', {}).get('Catalog', {}).get('searchStore', {}).get('elements', [])
+        for e in els:
+            pr = e.get('price', {}).get('totalPrice', {})
+            promos = (e.get('promotions') or {}).get('promotionalOffers') or []
+            is_free_now = (pr.get('discountPrice') == 0 and pr.get('originalPrice', 0) > 0)
+            if not is_free_now and promos:
+                for p_grp in promos:
+                    for off in p_grp.get('promotionalOffers', []):
+                        if off.get('discountSetting', {}).get('discountPercentage') == 0:
+                            is_free_now = True
+            if is_free_now:
+                slug = ''
+                mappings = (e.get('catalogNs') or {}).get('mappings') or []
+                if mappings:
+                    slug = mappings[0].get('pageSlug', '')
+                if not slug:
+                    slug = e.get('productSlug') or e.get('urlSlug') or ''
+                slug = slug.split('/')[0]
+                link = ('https://' + 'store.' + 'epicgames.com' + '/zh-Hant/p/' + slug) if slug else ('https://' + 'store.' + 'epicgames.com' + '/zh-Hant/free-games')
+                items.append({'category': 'gamefree', 'store': 'Epic Games', 'title': e.get('title', '').strip(), 'unit_price': '$0 / 永久領取', 'tip': 'Epic 官方限時免費・點擊直連領取', 'link': link, 'is_low': False})
+    except Exception as ex:
+        print('[限免] Epic 抓取略過:', ex)
+    try:
+        u2 = 'https://' + 'store.' + 'steampowered.com' + '/api/featuredcategories/?cc=tw&l=tchinese'
+        r2 = requests.get(u2, headers=hdr, timeout=15).json()
+        for sp in r2.get('specials', {}).get('items', []):
+            if sp.get('discount_percent') == 100 or (sp.get('original_price', 0) > 0 and sp.get('final_price') == 0):
+                appid = str(sp.get('id', ''))
+                link = 'https://' + 'store.' + 'steampowered.com' + '/app/' + appid
+                items.append({'category': 'gamefree', 'store': 'Steam', 'title': sp.get('name', '').strip(), 'unit_price': '$0 / 永久領取', 'tip': 'Steam 官方 100% 限免・點擊直連入庫', 'link': link, 'is_low': False})
+    except Exception as ex:
+        print('[限免] Steam 抓取略過:', ex)
+    try:
+        u3 = 'https://' + 'rss.' + 'applemarketingtools.com' + '/api/v2/tw/apps/top-free/10/apps.json'
+        r3 = requests.get(u3, headers=hdr, timeout=15).json()
+        for ap in r3.get('feed', {}).get('results', [])[:4]:
+            ap_url = ap.get('url', '')
+            if 'apps.' + 'apple.com' in ap_url:
+                items.append({'category': 'gamefree', 'store': 'App Store', 'title': ap.get('name', '').strip(), 'unit_price': '$0 / 免費下載', 'tip': 'iOS 台灣區官方直連・點擊前往下載', 'link': ap_url, 'is_low': False})
+    except Exception as ex:
+        print('[限免] App Store 抓取略過:', ex)
+    return items
+
+def lookup_unit_price(title, desc, p_cache):
+    p, u = extract_regex_price(title + ' ' + desc)
+    if p > 0:
+        return p, u
+    clean_k = re.sub(r'(買一送一|買1送1|5折|半價|優惠|特價|限量|活動|今日|限時|[^\w\u4e00-\u9fff])', '', title)[:12]
+    if len(clean_k) < 3:
+        return 0, u
+    if clean_k in p_cache:
+        return p_cache[clean_k][0], p_cache[clean_k][1]
+    for it in fetch_rss(clean_k + ' 原價 元', 4):
+        txt = (it.findtext('title') or '') + ' ' + (it.findtext('description') or '')
+        rp, ru = extract_regex_price(txt)
+        if rp > 0:
+            p_cache[clean_k] = [rp, ru if ru != '份' else u]
+            return p_cache[clean_k][0], p_cache[clean_k][1]
+    return 0, u
+
+def fetch_dm_deals(cfg, dm_cache):
+    week_key = datetime.now().strftime('%Y-W%W')
+    if dm_cache.get('week') == week_key and isinstance(dm_cache.get('items'), list):
+        return dm_cache['items']
+    dm_raw = []
+    for sq in ('全聯 檔期 DM 買一送一', '家樂福 檔期 DM 買一送一'):
+        for it in fetch_rss(sq, 6):
+            t = (it.findtext('title') or '').split(' - ')[0].strip()
+            d = re.sub(r'<[^>]+>', '', it.findtext('description') or '')[:120]
+            if t:
+                dm_raw.append(t + '：' + d)
+    api_key = cfg.get('gemini_api_key', '')
+    if not dm_raw or not api_key:
+        return dm_cache.get('items', [])
+    try:
+        from google import genai
+        from google.genai import types
+        client = genai.Client(api_key=api_key)
+        prompt = '從以下量販檔期資訊提取嚴格符合買一送一或5折的真實商品（上限15筆，無則回傳[]），禁用指定商品等假字。回傳JSON陣列含store、title、orig_price(整數)、unit：\n' + '\n'.join(dm_raw[:8])
+        for mname in ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']:
+            try:
+                r = client.models.generate_content(model=mname, contents=prompt, config=types.GenerateContentConfig(response_mime_type='application/json'))
+                arr = json.loads((r.text or '').strip())
+                if isinstance(arr, list) and arr:
+                    dm_cache['week'] = week_key
+                    dm_cache['items'] = arr[:15]
+                    return dm_cache['items']
+            except Exception:
+                time.sleep(4)
+    except Exception:
+        pass
+    return dm_cache.get('items', [])
+
+def build_deal_card(cat, store, title, raw_p, unit, desc, history, cfg, link=''):
+    val = 0.0
+    if cat == 'free':
+        price_str = '$0 / 份'
+    elif cat == 'gamefree':
+        price_str = '$0 / 限時免費'
+    elif any(k in title for k in ('買一送一', '買1送1', '5折', '半價')) and raw_p > 0:
+        val = round(raw_p / 2.0, 1)
+        price_str = '$' + (str(int(val)) if val.is_integer() else str(val)) + ' / ' + unit
+    elif cat == 'delivery' and raw_p > 0:
+        val = round(raw_p * 0.6, 1)
+        price_str = '$' + (str(int(val)) if val.is_integer() else str(val)) + ' / ' + unit
+    else:
+        return None
+    if cat == 'delivery':
+        cm = re.search(r'(?:優惠碼|折扣碼|輸入)[：:\s「『]*([A-Za-z0-9]{4,16})', title + ' ' + desc)
+        tm = re.search(r'(滿\d+折\d+|滿\d+享\d+折|實付\d+折)', title + ' ' + desc)
+        tip = (('優惠碼：' + cm.group(1)) if cm else '結帳套用APP限時折扣碼') + '｜' + (tm.group(1) if tm else '含運與服務費實付6折以下')
+    elif cat == 'gamefree':
+        tip = '限時免費截止前登入官方帳號領取永久保留'
+    else:
+        tips = {'全聯': '搭配全支付／PX Pay結帳回饋', '家樂福': '刷家樂福聯名卡／OPEN錢包更省', '7-11': 'OPEN錢包綁指定卡享加碼', '全家': '全盈+PAY／台新Pay結帳優惠', '星巴克': '星禮程或LINE Pay結帳適用'}
+        tip = tips.get(store, '搭配高回饋行動支付結帳更划算')
+    tags, is_low = [store], False
+    if val > 0:
+        h_key = store + '_' + title[:12]
+        old_v = history.get(h_key)
+        if old_v is None or val < old_v:
+            history[h_key] = val
+            if old_v is not None:
+                is_low = True
+                tags.insert(0, '🏆 史低')
+                send_tg('🏆 史低警報：' + store + ' - ' + title + ' (' + price_str + ')', cfg)
+    out = {'category': cat, 'store': store, 'title': title, 'unit_price': price_str, 'tip': tip, 'tags': tags, 'is_low': is_low}
+    if link:
+        out['link'] = link
+    return out
+def parse_deal_item(cat, raw, desc, history, cfg, p_cache, link=''):
+    full_txt = raw + ' ' + desc
+    if any(nk in full_txt for nk in NOISE_KW):
+        return None
+    if cat in ('px', 'cvs') and not any(k in raw for k in ('買一送一', '買1送1', '5折', '半價')):
+        return None
+    if cat == 'free' and not any(k in raw for k in ('0元', '免費', '$0')):
+        return None
+    if cat == 'delivery':
+        if any(c in full_txt for c in ('台北限定', '新北限定', '高雄限定', '台南限定', '桃園限定')) and '台中' not in full_txt:
+            return None
+        if not any(k in full_txt for k in ('買一送一', '5折', '6折', '半價', '折抵', '優惠碼')):
+            return None
+    if cat == 'gamefree' and any(g in full_txt.lower() for g in ('google play', 'android', '安卓')):
+        return None
+    store = '精選優惠'
+    if cat == 'local':
+        store = next((c for c in TW_CITIES if c in raw), '全台')
+    elif cat == 'free':
+        store = 'LINE' if 'LINE' in raw.upper() else '免費好康'
+    else:
+        for b_name, kws in BRAND_MAP.get(cat, []):
+            if any(k.lower() in raw.lower() for k in kws):
+                store = b_name
+                break
+    title = re.sub(r'【[^】]+】|\[[^\]]+\]|(快衝|限時|今起|連續\d+天|僅此一天|大放送|快搶)[！!：:，,]*', '', raw).strip()
+    raw_p, unit = lookup_unit_price(title, desc, p_cache)
+    return build_deal_card(cat, store, title, raw_p, unit, desc, history, cfg, link)
+
+def norm_brand(raw_store):
+    s = str(raw_store or '').strip()
+    if s in BRAND_ALIAS:
+        return BRAND_ALIAS[s]
+    for k, v in BRAND_ALIAS.items():
+        if k in s:
+            return v
+    return s
+
+def fetch_official_gamefree():
+    items = []
     hdr = {'User-Agent': 'Mozilla/5.0'}
     try:
         u1 = 'https://' + 'store-site-backend-static-ipv4.' + 'ak.' + 'epicgames.com' + '/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW'

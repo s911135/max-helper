@@ -1,75 +1,111 @@
 {
-  "updated_at": "12/19 00:43",
+  "updated_at": "12/19 00:56",
   "deals": [
     {
       "category": "px",
       "store": "全聯",
-      "title": "不倒翁拉麵",
-      "unit_price": "$14 / 包",
-      "tip": "雙12檔期",
+      "title": "雙12全聯買一送一！不倒翁拉麵14元、五香瓜子31元 橙子每顆13元 |",
+      "unit_price": "$17.5 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
       "link": "",
       "is_low": false
     },
     {
       "category": "px",
       "store": "全聯",
-      "title": "五香瓜子",
-      "unit_price": "$31 / 包",
-      "tip": "雙12檔期",
+      "title": "全聯140項商品買一送一！咖啡14元、氣泡水12元，萬聖節糖果、衛生紙必",
+      "unit_price": "$25 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
       "link": "",
       "is_low": false
     },
     {
       "category": "px",
       "store": "全聯",
-      "title": "咖啡",
-      "unit_price": "$14 / 杯",
-      "tip": "買一送一優惠活動",
+      "title": "全聯限時買一送一！洗髮精、保健品都有　萬家福零食泡麵5折 - ETtod",
+      "unit_price": "$17.5 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
       "link": "",
       "is_low": true
     },
     {
       "category": "px",
       "store": "全聯",
-      "title": "氣泡水",
-      "unit_price": "$12 / 瓶",
-      "tip": "買一送一優惠活動",
+      "title": "健康幣換咖啡買1送1！7-11、全家、全聯都可用：雞胸肉、豆漿特價 |",
+      "unit_price": "$25 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
+      "link": "",
+      "is_low": true
+    },
+    {
+      "category": "px",
+      "store": "萬家福",
+      "title": "咖啡粉、橄欖油「買1送1」　萬家福義大利新品超過40款 - ETtoda",
+      "unit_price": "$25 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
       "link": "",
       "is_low": true
     },
     {
       "category": "px",
       "store": "全聯",
-      "title": "汽水",
-      "unit_price": "$14 / 瓶",
-      "tip": "週末買一送一活動",
+      "title": "五省級／激省！全聯買1送1 萬家福1元換史努比便當盒 - 東森新聞",
+      "unit_price": "$44.5 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
+      "link": "",
+      "is_low": true
+    },
+    {
+      "category": "px",
+      "store": "美廉社",
+      "title": "限5天！7-11買一送一 全家半價餅乾15元、美廉社大罐洗碗精34元 |",
+      "unit_price": "$19.5 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
       "link": "",
       "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "星巴克",
+      "title": "限時1天！85℃大杯咖啡30元　星巴克買1送1活動倒數 - 三立新聞",
+      "unit_price": "$25 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
+      "link": "",
+      "is_low": true
     },
     {
       "category": "cvs",
       "store": "全家",
-      "title": "餅乾",
-      "unit_price": "$15 / 包",
-      "tip": "限時5天半價優惠",
+      "title": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1、拿鐵、 金桔揪",
+      "unit_price": "$22.5 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
       "link": "",
       "is_low": true
     },
     {
       "category": "cvs",
-      "store": "美廉社",
-      "title": "洗碗精",
-      "unit_price": "$34 / 罐",
-      "tip": "限時5天半價優惠",
+      "store": "全家",
+      "title": "雙12超商優惠！全家買1送1、小7特大美式買12送12 - TVBS新聞",
+      "unit_price": "$22.5 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
       "link": "",
       "is_low": true
     },
     {
       "category": "cvs",
-      "store": "美廉社",
-      "title": "炊粉",
-      "unit_price": "$19 / 包",
-      "tip": "限時5天半價優惠",
+      "store": "全家",
+      "title": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒",
+      "unit_price": "$25 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
+      "link": "",
+      "is_low": true
+    },
+    {
+      "category": "cvs",
+      "store": "7-11",
+      "title": "本周咖啡優惠！7-11買一送一、茶飲18元寄杯 全家美式拿鐵10元+1",
+      "unit_price": "$22.5 / 件",
+      "tip": "門市優惠活動・依現場公告為準",
       "link": "",
       "is_low": true
     },
