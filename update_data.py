@@ -75,24 +75,27 @@ def norm_brand(raw_store):
     return BRAND_ALIAS.get(s, next((v for k, v in BRAND_ALIAS.items() if k in s), s))
 
 def fetch_official_gamefree():
-    items, hdr = [], {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
-    try:
-        u1 = 'https://' + 'store-site-backend-static-ipv4.' + 'ak.' + 'epicgames.com' + '/freeGamesPromotions?locale=zh-Hant&country=TW&allowCountries=TW'
-        r1 = requests.get(u1, headers=hdr, timeout=15).json()
-        for e in r1.get('data', {}).get('Catalog', {}).get('searchStore', {}).get('elements', []):
-            pr = e.get('price', {}).get('totalPrice', {})
-            pm = (e.get('promotions') or {}).get('promotionalOffers') or []
-            if pr.get('discountPrice') == 0 and (pr.get('originalPrice', 0) > 0 or len(pm) > 0):
-                ms = (e.get('catalogNs') or {}).get('mappings') or []
-                sg = (ms[0].get('pageSlug', '') if ms else (e.get('productSlug') or e.get('urlSlug') or '')).split('/')[0]
-                lk = ('https://' + 'store.' + 'epicgames.com' + '/zh-Hant/p/' + sg) if sg else ('https://' + 'store.' + 'epicgames.com' + '/zh-Hant/free-games')
-                items.append({'category': 'gamefree', 'store': 'Epic Games', 'title': e.get('title', '').strip(), 'unit_price': '$0 / 永久領取', 'tip': 'Epic 官方限時免費・點擊直連領取', 'link': lk, 'is_low': False})
-    except Exception as ex:
-        print('[限免] Epic 略過:', ex)
+    items, seen, hdr = [], set(), {'User-Agent': 'Mozilla/5.0'}
+    for cc in ('TW', 'US'):
+        try:
+            u1 = 'https://' + 'store-site-backend-static.' + 'ak.' + 'epicgames.com' + '/freeGamesPromotions?locale=zh-Hant&country=' + cc + '&allowCountries=' + cc
+            els = requests.get(u1, headers=hdr, timeout=15).json().get('data', {}).get('Catalog', {}).get('searchStore', {}).get('elements', [])
+            for e in els:
+                t = (e.get('title') or '').strip()
+                if not t or t in seen or 'Mystery Game' in t:
+                    continue
+                pr = e.get('price', {}).get('totalPrice', {})
+                if pr.get('discountPrice') == 0 and (pr.get('originalPrice', 0) > 0 or (e.get('promotions') or {}).get('promotionalOffers')):
+                    seen.add(t)
+                    ms = (e.get('catalogNs') or {}).get('mappings') or []
+                    sg = (ms[0].get('pageSlug', '') if ms else (e.get('productSlug') or e.get('urlSlug') or '')).split('/')[0]
+                    lk = ('https://' + 'store.' + 'epicgames.com' + '/zh-Hant/p/' + sg) if sg else ('https://' + 'store.' + 'epicgames.com' + '/zh-Hant/free-games')
+                    items.append({'category': 'gamefree', 'store': 'Epic Games', 'title': t, 'unit_price': '$0 / 永久領取', 'tip': 'Epic 官方限時免費・點擊直連領取', 'link': lk, 'is_low': False})
+        except Exception as ex:
+            print('[限免] Epic_' + cc + ' 略過:', ex)
     try:
         u2 = 'https://' + 'store.' + 'steampowered.com' + '/search/results/?query&start=0&count=20&maxprice=free&specials=1&cc=tw&l=tchinese&json=1'
-        r2 = requests.get(u2, headers=hdr, timeout=15).json()
-        for sp in r2.get('items', []):
+        for sp in requests.get(u2, headers=hdr, timeout=15).json().get('items', []):
             m = re.search(r'/apps/(\d+)/', sp.get('logo') or '')
             if sp.get('name') and m:
                 items.append({'category': 'gamefree', 'store': 'Steam', 'title': sp['name'].strip(), 'unit_price': '$0 / 永久領取', 'tip': 'Steam 100% 限時免費・點擊直連入庫', 'link': 'https://' + 'store.' + 'steampowered.com' + '/app/' + m.group(1), 'is_low': False})
@@ -206,6 +209,7 @@ def fetch_market(cfg, old_mkt):
                 api.logout()
             except Exception:
                 pass
+
 def summarize_batch_gemini(items, api_key):
     if not items or not api_key:
         return {}

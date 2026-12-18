@@ -1,23 +1,32 @@
 {
-  "updated_at": "12/19 01:12",
+  "updated_at": "12/19 01:31",
   "deals": [
     {
       "category": "px",
       "store": "全聯",
       "title": "不倒翁金拉麵原味",
       "unit_price": "$14 / 包",
-      "tip": "雙12活動",
+      "tip": "雙12活動期間",
       "link": "",
-      "is_low": true
+      "is_low": false
     },
     {
       "category": "px",
       "store": "全聯",
       "title": "盛香珍五香瓜子",
       "unit_price": "$31 / 包",
-      "tip": "雙12活動",
+      "tip": "雙12活動期間",
       "link": "",
-      "is_low": true
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "Epic Games",
+      "title": "PlateUp!",
+      "unit_price": "$0 / 永久領取",
+      "tip": "Epic 官方限時免費・點擊直連領取",
+      "link": "https://store.epicgames.com/zh-Hant/p/plateup-a99631",
+      "is_low": false
     },
     {
       "category": "gamefree",
