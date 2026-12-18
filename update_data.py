@@ -26,8 +26,10 @@ BRAND_MAP = {
 }
 STD_PRICE_TABLE = {
     '美式': 45, '拿鐵': 55, '大美式': 45, '大拿鐵': 55, '特大美式': 60, '特大拿鐵': 70,
-    '珍珠奶茶': 60, '霜淇淋': 49, '茶葉蛋': 13, '衛生紙': 180, '抽取式衛生紙': 180,
-    '洗衣精': 199, '鮮乳': 92, '牛奶': 92, '可樂': 35, '氣泡水': 29, '啤酒': 48, '雞胸肉': 59
+    '咖啡': 50, '珍珠奶茶': 60, '手搖': 55, '霜淇淋': 49, '冰淇淋': 49, '茶葉蛋': 13,
+    '泡麵': 35, '拉麵': 35, '零食': 39, '餅乾': 39, '洋芋片': 39, '便當': 89,
+    '衛生紙': 180, '抽取式衛生紙': 180, '洗衣精': 199, '鮮乳': 92, '牛奶': 92,
+    '可樂': 35, '氣泡水': 29, '啤酒': 48, '雞胸肉': 59
 }
 RSS_QUERIES = [
     '全聯 買一送一 OR 5折',
@@ -236,6 +238,12 @@ def fetch_official_gamefree():
                 items.append({'category': 'gamefree', 'store': 'Steam', 'title': sp.get('name', '').strip(), 'unit_price': '$0 / 永久領取', 'tip': 'Steam 100% 限時免費・直接入庫', 'link': link, 'is_low': False})
     except Exception as ex:
         print('[限免] Steam 抓取略過:', ex)
+    if not items:
+        for it in fetch_rss('限時免費 App OR iOS OR Steam 免費領取', limit=6):
+            gt = (it.findtext('title') or '').strip()
+            gl = (it.findtext('link') or '').strip()
+            if gt and ('限免' in gt or '免費' in gt) and '抽' not in gt:
+                items.append({'category': 'gamefree', 'store': '限時免費', 'title': gt[:40], 'unit_price': '$0 / 限時領取', 'tip': '限時免費活動・點擊前往領取', 'link': gl, 'is_low': False})
     return items
 
 def lookup_unit_price(title, raw_unit):
@@ -258,7 +266,7 @@ def clean_deals_with_ai(raw_list, cfg):
         '門檻：1.量販(px)與超商(cvs)限5折或買一送一 2.免費(free)限$0好康 3.外送(delivery)含運費實付6折以下(須註明優惠碼與台中地區可使用) 4.地區(local)純縣市簡稱(如台中、苗栗，嚴禁區名或縣市字樣)。\n'
         '規則：家樂福統一改名「萬家福」(超市改「樂家康」)，大潤發改「大全聯」；嚴禁「指定商品/暢銷飲品」等假字；煙酒放行；排除5折起、抽獎、加價購、訂閱制。\n'
         '格式：[{"cat":"px|cvs|free|delivery|local","store":"商家或純縣市簡稱","title":"真實品名","unit_price":"換算最小單位均價如$22.5 / 杯","tip":"支付工具或優惠碼明細"}]\n'
-        '原始標題清單：\n' + json.dumps([x['title'] for x in raw_list[:12]], ensure_ascii=False)
+        '規則補充：unit_price 必須是「$數字 / 單位」(如 $22.5 / 杯)，嚴禁寫「5折 / 件」；tip 須包含活動日期或支付/優惠碼條件。\n原始標題清單：\n' + json.dumps([x['title'] for x in raw_list[:35]], ensure_ascii=False)
     )
     models = ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']
     client = genai.Client(api_key=cfg.get('gemini_api_key', ''), http_options={'timeout': 60000})
@@ -318,7 +326,7 @@ def fetch_deals(history, cfg):
             if not store:
                 continue
         unit_p = '$0 / 免費' if cat == 'free' else lookup_unit_price(title, d.get('unit_price', ''))
-        if not unit_p:
+        if not unit_p or not re.match(r'^\$\d+(?:\.\d+)?\s*/', unit_p):
             continue
         if cat == 'delivery' and '台中' not in tip:
             tip = (tip + '・台中地區可使用').strip('・')

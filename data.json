@@ -1,12 +1,12 @@
 {
-  "updated_at": "12/19 00:38",
+  "updated_at": "12/19 00:43",
   "deals": [
     {
       "category": "px",
       "store": "全聯",
       "title": "不倒翁拉麵",
       "unit_price": "$14 / 包",
-      "tip": "買一送一",
+      "tip": "雙12檔期",
       "link": "",
       "is_low": false
     },
@@ -15,7 +15,25 @@
       "store": "全聯",
       "title": "五香瓜子",
       "unit_price": "$31 / 包",
-      "tip": "買一送一",
+      "tip": "雙12檔期",
+      "link": "",
+      "is_low": false
+    },
+    {
+      "category": "px",
+      "store": "全聯",
+      "title": "咖啡",
+      "unit_price": "$14 / 杯",
+      "tip": "買一送一優惠活動",
+      "link": "",
+      "is_low": true
+    },
+    {
+      "category": "px",
+      "store": "全聯",
+      "title": "氣泡水",
+      "unit_price": "$12 / 瓶",
+      "tip": "買一送一優惠活動",
       "link": "",
       "is_low": true
     },
@@ -24,18 +42,90 @@
       "store": "全聯",
       "title": "汽水",
       "unit_price": "$14 / 瓶",
-      "tip": "買一送一",
+      "tip": "週末買一送一活動",
+      "link": "",
+      "is_low": false
+    },
+    {
+      "category": "cvs",
+      "store": "全家",
+      "title": "餅乾",
+      "unit_price": "$15 / 包",
+      "tip": "限時5天半價優惠",
       "link": "",
       "is_low": true
     },
     {
-      "category": "px",
-      "store": "萬家福",
-      "title": "零食泡麵",
-      "unit_price": "5折 / 件",
-      "tip": "限時5折",
+      "category": "cvs",
+      "store": "美廉社",
+      "title": "洗碗精",
+      "unit_price": "$34 / 罐",
+      "tip": "限時5天半價優惠",
       "link": "",
       "is_low": true
+    },
+    {
+      "category": "cvs",
+      "store": "美廉社",
+      "title": "炊粉",
+      "unit_price": "$19 / 包",
+      "tip": "限時5天半價優惠",
+      "link": "",
+      "is_low": true
+    },
+    {
+      "category": "gamefree",
+      "store": "限時免費",
+      "title": "Steam限時免費！《幻獸帕魯》、《方舟》不用錢 還有DLC永久領 | 遊戲 |",
+      "unit_price": "$0 / 限時領取",
+      "tip": "限時免費活動・點擊前往領取",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJUnF0MXJEX3NKSEV6cGtyaG1EZ0lxcGRwazd2bkFvRXBkNWNvSm4tUy1uby1xdHBROUFfUTJ4SXl2RF9kbmxpMGQ2YjQ?oc=5",
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "限時免費",
+      "title": "Epic Games 2026 聖誕假期連續送開跑！一日限免神秘遊戲名單（持續更",
+      "unit_price": "$0 / 限時領取",
+      "tip": "限時免費活動・點擊前往領取",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuRjRUTjdUcHZiV1YtVE1GeDd0TlVrUXV0LW01TjhGbU9fYTVJZ1hmWklVX1pkcmItQ2xYc3VhZHdiYkZUNXlfY3dTRGLSAVJBVV95cUxQbU5EcnZrVmZFblRrbVc4SktlMmZiNlZTMUc2bjhnaU1GQng0RUZSV1BJOGZKV043R21QazZDTlJ4SlN1UU5WczFySW00THBFVnV3?oc=5",
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "限時免費",
+      "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Ep",
+      "unit_price": "$0 / 限時領取",
+      "tip": "限時免費活動・點擊前往領取",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TWl9vN0pPS0RuUkhFRVdUamZWR0ZyV1BiM1JDeHFEVmdNdEZJQjhnRXk4NEZES28wbWJYTzNmaldvdnZLU1NoRkc3U2dqQm0xN3c?oc=5",
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "限時免費",
+      "title": "Steam限免：鐵道模擬《Train Simulator Classic》付費D",
+      "unit_price": "$0 / 限時領取",
+      "tip": "限時免費活動・點擊前往領取",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdVVYNnc3a29nblYtRnNkZ19jTDdpVXlvVFhTQTJaZTNRem0zbFhDdUdwMVhDMVFMZ3VfQmdsQkk5R2F6YmlJSDU3T3Bhb25kbmFiM2ktcF81eVZFLWhWeldUZkVNcUlmTV9FemVuRzd1VkZ2Ti00enpKUXRZTzk4bzVQU3BRRkQ1OV9JMU94VUxzeExqbV85eEY0bURkSS1vcmE0dlg2ZXh3RXNVczVtSEpGeHZGTm9JVmhNaXFZc1ZqR3o5ckk1aVRFMlYtbDR1V2NXS0t5ZVJRR3V1LVFFVDNiQ3hCWE4yQnpzVA?oc=5",
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "限時免費",
+      "title": "硬核擬真鐵道神作《Train Simulator Classic》Steam 限",
+      "unit_price": "$0 / 限時領取",
+      "tip": "限時免費活動・點擊前往領取",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qeXlPWk9pOEpTQ25QUEZpbENYSjZlblE4Wmt5SFlRN3h6dGNBUDFZUnM4dEJyZDVIOXVVRTRvbXd3SDFlYXN0UW1lekt0c2hZaU52alp6OTE5dUNKMlNIcGJKM2YxWUtpTlpIbjdLLVJraDJlOXppb3RB?oc=5",
+      "is_low": false
+    },
+    {
+      "category": "gamefree",
+      "store": "限時免費",
+      "title": "《荒野雙蛟龍槍手》Steam限時免費送！極度好評西部射擊大作永久收藏 - 瘋先生",
+      "unit_price": "$0 / 限時領取",
+      "tip": "限時免費活動・點擊前往領取",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwMGFQcHYyQ1l0Qk1PdUxwaWNrVEg2RjN2UEhDOTVDLUtJVmo5YUlSU3loZUthNXM0MmtsVldrb2hIdHBlUDVUTUxHSnhkeGkzWFhQbW1mRmRMY1RqZk5yU2RmY0FvVTVoSVZv?oc=5",
+      "is_low": false
     }
   ],
   "market": {},
