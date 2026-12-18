@@ -1,166 +1,67 @@
 {
-  "updated_at": "12/19 00:56",
+  "updated_at": "12/19 01:12",
   "deals": [
     {
       "category": "px",
       "store": "全聯",
-      "title": "雙12全聯買一送一！不倒翁拉麵14元、五香瓜子31元 橙子每顆13元 |",
-      "unit_price": "$17.5 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "全聯140項商品買一送一！咖啡14元、氣泡水12元，萬聖節糖果、衛生紙必",
-      "unit_price": "$25 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": false
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "全聯限時買一送一！洗髮精、保健品都有　萬家福零食泡麵5折 - ETtod",
-      "unit_price": "$17.5 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
+      "title": "不倒翁金拉麵原味",
+      "unit_price": "$14 / 包",
+      "tip": "雙12活動",
       "link": "",
       "is_low": true
     },
     {
       "category": "px",
       "store": "全聯",
-      "title": "健康幣換咖啡買1送1！7-11、全家、全聯都可用：雞胸肉、豆漿特價 |",
-      "unit_price": "$25 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": true
-    },
-    {
-      "category": "px",
-      "store": "萬家福",
-      "title": "咖啡粉、橄欖油「買1送1」　萬家福義大利新品超過40款 - ETtoda",
-      "unit_price": "$25 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": true
-    },
-    {
-      "category": "px",
-      "store": "全聯",
-      "title": "五省級／激省！全聯買1送1 萬家福1元換史努比便當盒 - 東森新聞",
-      "unit_price": "$44.5 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": true
-    },
-    {
-      "category": "px",
-      "store": "美廉社",
-      "title": "限5天！7-11買一送一 全家半價餅乾15元、美廉社大罐洗碗精34元 |",
-      "unit_price": "$19.5 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": false
-    },
-    {
-      "category": "cvs",
-      "store": "星巴克",
-      "title": "限時1天！85℃大杯咖啡30元　星巴克買1送1活動倒數 - 三立新聞",
-      "unit_price": "$25 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": true
-    },
-    {
-      "category": "cvs",
-      "store": "全家",
-      "title": "全家「咖啡買1送1」12/14開賣，限時3天美式買1送1、拿鐵、 金桔揪",
-      "unit_price": "$22.5 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": true
-    },
-    {
-      "category": "cvs",
-      "store": "全家",
-      "title": "雙12超商優惠！全家買1送1、小7特大美式買12送12 - TVBS新聞",
-      "unit_price": "$22.5 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": true
-    },
-    {
-      "category": "cvs",
-      "store": "全家",
-      "title": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒",
-      "unit_price": "$25 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
-      "link": "",
-      "is_low": true
-    },
-    {
-      "category": "cvs",
-      "store": "7-11",
-      "title": "本周咖啡優惠！7-11買一送一、茶飲18元寄杯 全家美式拿鐵10元+1",
-      "unit_price": "$22.5 / 件",
-      "tip": "門市優惠活動・依現場公告為準",
+      "title": "盛香珍五香瓜子",
+      "unit_price": "$31 / 包",
+      "tip": "雙12活動",
       "link": "",
       "is_low": true
     },
     {
       "category": "gamefree",
-      "store": "限時免費",
-      "title": "Steam限時免費！《幻獸帕魯》、《方舟》不用錢 還有DLC永久領 | 遊戲 |",
-      "unit_price": "$0 / 限時領取",
-      "tip": "限時免費活動・點擊前往領取",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJUnF0MXJEX3NKSEV6cGtyaG1EZ0lxcGRwazd2bkFvRXBkNWNvSm4tUy1uby1xdHBROUFfUTJ4SXl2RF9kbmxpMGQ2YjQ?oc=5",
+      "store": "Steam",
+      "title": "Train Simulator Classic",
+      "unit_price": "$0 / 永久領取",
+      "tip": "Steam 100% 限時免費・點擊直連入庫",
+      "link": "https://store.steampowered.com/app/24010",
       "is_low": false
     },
     {
       "category": "gamefree",
-      "store": "限時免費",
-      "title": "Epic Games 2026 聖誕假期連續送開跑！一日限免神秘遊戲名單（持續更",
-      "unit_price": "$0 / 限時領取",
-      "tip": "限時免費活動・點擊前往領取",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuRjRUTjdUcHZiV1YtVE1GeDd0TlVrUXV0LW01TjhGbU9fYTVJZ1hmWklVX1pkcmItQ2xYc3VhZHdiYkZUNXlfY3dTRGLSAVJBVV95cUxQbU5EcnZrVmZFblRrbVc4SktlMmZiNlZTMUc2bjhnaU1GQng0RUZSV1BJOGZKV043R21QazZDTlJ4SlN1UU5WczFySW00THBFVnV3?oc=5",
+      "store": "Steam",
+      "title": "《戰艦世界》— 入門包：Ishizuchi",
+      "unit_price": "$0 / 永久領取",
+      "tip": "Steam 100% 限時免費・點擊直連入庫",
+      "link": "https://store.steampowered.com/app/844890",
       "is_low": false
     },
     {
       "category": "gamefree",
-      "store": "限時免費",
-      "title": "Free Game Claimer 免費擴充功能，自動幫你領取 Steam、Ep",
-      "unit_price": "$0 / 限時領取",
-      "tip": "限時免費活動・點擊前往領取",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TWl9vN0pPS0RuUkhFRVdUamZWR0ZyV1BiM1JDeHFEVmdNdEZJQjhnRXk4NEZES28wbWJYTzNmaldvdnZLU1NoRkc3U2dqQm0xN3c?oc=5",
+      "store": "Steam",
+      "title": "Vampire Party",
+      "unit_price": "$0 / 永久領取",
+      "tip": "Steam 100% 限時免費・點擊直連入庫",
+      "link": "https://store.steampowered.com/app/5711280",
       "is_low": false
     },
     {
       "category": "gamefree",
-      "store": "限時免費",
-      "title": "Steam限免：鐵道模擬《Train Simulator Classic》付費D",
-      "unit_price": "$0 / 限時領取",
-      "tip": "限時免費活動・點擊前往領取",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdVVYNnc3a29nblYtRnNkZ19jTDdpVXlvVFhTQTJaZTNRem0zbFhDdUdwMVhDMVFMZ3VfQmdsQkk5R2F6YmlJSDU3T3Bhb25kbmFiM2ktcF81eVZFLWhWeldUZkVNcUlmTV9FemVuRzd1VkZ2Ti00enpKUXRZTzk4bzVQU3BRRkQ1OV9JMU94VUxzeExqbV85eEY0bURkSS1vcmE0dlg2ZXh3RXNVczVtSEpGeHZGTm9JVmhNaXFZc1ZqR3o5ckk1aVRFMlYtbDR1V2NXS0t5ZVJRR3V1LVFFVDNiQ3hCWE4yQnpzVA?oc=5",
+      "store": "Steam",
+      "title": "The Holiday Express",
+      "unit_price": "$0 / 永久領取",
+      "tip": "Steam 100% 限時免費・點擊直連入庫",
+      "link": "https://store.steampowered.com/app/222621",
       "is_low": false
     },
     {
       "category": "gamefree",
-      "store": "限時免費",
-      "title": "硬核擬真鐵道神作《Train Simulator Classic》Steam 限",
-      "unit_price": "$0 / 限時領取",
-      "tip": "限時免費活動・點擊前往領取",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qeXlPWk9pOEpTQ25QUEZpbENYSjZlblE4Wmt5SFlRN3h6dGNBUDFZUnM4dEJyZDVIOXVVRTRvbXd3SDFlYXN0UW1lekt0c2hZaU52alp6OTE5dUNKMlNIcGJKM2YxWUtpTlpIbjdLLVJraDJlOXppb3RB?oc=5",
-      "is_low": false
-    },
-    {
-      "category": "gamefree",
-      "store": "限時免費",
-      "title": "《荒野雙蛟龍槍手》Steam限時免費送！極度好評西部射擊大作永久收藏 - 瘋先生",
-      "unit_price": "$0 / 限時領取",
-      "tip": "限時免費活動・點擊前往領取",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwMGFQcHYyQ1l0Qk1PdUxwaWNrVEg2RjN2UEhDOTVDLUtJVmo5YUlSU3loZUthNXM0MmtsVldrb2hIdHBlUDVUTUxHSnhkeGkzWFhQbW1mRmRMY1RqZk5yU2RmY0FvVTVoSVZv?oc=5",
+      "store": "Steam",
+      "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+      "unit_price": "$0 / 永久領取",
+      "tip": "Steam 100% 限時免費・點擊直連入庫",
+      "link": "https://store.steampowered.com/app/4680240",
       "is_low": false
     }
   ],
