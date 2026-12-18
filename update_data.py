@@ -55,16 +55,16 @@ def save_json(path, data):
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-def send_tg(msg, cfg):
-    token, chat_id = cfg.get('tg_token', ''), cfg.get('tg_chat_id', '')
-    if not token or not chat_id:
+def send_tg(a, b=None):
+    cfg, msg = (a, b) if isinstance(a, dict) else (b, a)
+    if not isinstance(cfg, dict) or not msg:
         return
-    try:
-        url = 'https://' + 'api.' + 'telegram.org' + '/bot' + token + '/sendMessage'
-        data = urllib.parse.urlencode({'chat_id': chat_id, 'text': msg}).encode('utf-8')
-        urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=10)
-    except Exception:
-        pass
+    token, chat_id = cfg.get('tg_token', ''), cfg.get('tg_chat_id', '')
+    if token and chat_id:
+        try:
+            requests.post('https://' + 'api.' + 'telegram.org' + '/bot' + str(token) + '/sendMessage', json={'chat_id': chat_id, 'text': str(msg)}, timeout=10)
+        except Exception:
+            pass
 
 def fetch_rss(query, limit=12):
     base = 'https://' + 'news.' + 'google.com' + '/rss/search?q='
@@ -258,10 +258,10 @@ def clean_deals_with_ai(raw_list, cfg):
         '門檻：1.量販(px)與超商(cvs)限5折或買一送一 2.免費(free)限$0好康 3.外送(delivery)含運費實付6折以下(須註明優惠碼與台中地區可使用) 4.地區(local)純縣市簡稱(如台中、苗栗，嚴禁區名或縣市字樣)。\n'
         '規則：家樂福統一改名「萬家福」(超市改「樂家康」)，大潤發改「大全聯」；嚴禁「指定商品/暢銷飲品」等假字；煙酒放行；排除5折起、抽獎、加價購、訂閱制。\n'
         '格式：[{"cat":"px|cvs|free|delivery|local","store":"商家或純縣市簡稱","title":"真實品名","unit_price":"換算最小單位均價如$22.5 / 杯","tip":"支付工具或優惠碼明細"}]\n'
-        '原始清單：\n' + json.dumps(raw_list[:25], ensure_ascii=False)
+        '原始標題清單：\n' + json.dumps([x['title'] for x in raw_list[:12]], ensure_ascii=False)
     )
     models = ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']
-    client = genai.Client(api_key=cfg.get('gemini_api_key', ''), http_options={'timeout': 60})
+    client = genai.Client(api_key=cfg.get('gemini_api_key', ''), http_options={'timeout': 60000})
     for idx, m in enumerate(models):
         try:
             res = client.models.generate_content(
@@ -289,6 +289,19 @@ def fetch_deals(history, cfg):
             desc = re.sub(r'<[^>]+>', '', it.findtext('description') or '')[:160]
             raw_pool.append({'title': t, 'desc': desc})
     ai_items = clean_deals_with_ai(raw_pool, cfg)
+    if not ai_items:
+        for item in raw_pool:
+            t = item['title']
+            st = next((b for b in BRAND_MAP if b in t or any(k in t for k in BRAND_ALIAS)), '')
+            st = norm_brand(st)
+            if not st:
+                continue
+            cat_fb = BRAND_MAP.get(st, 'px')
+            up_fb = lookup_unit_price(t, '')
+            if up_fb:
+                ai_items.append({'cat': cat_fb, 'store': st, 'title': t[:36], 'unit_price': up_fb, 'tip': '門市優惠活動・依現場公告為準'})
+                if len(ai_items) >= 12:
+                    break
     valid_deals = []
     banned_words = ('指定商品', '暢銷飲品', '特選飲品', '精選商品', '部分商品')
     for d in ai_items:
